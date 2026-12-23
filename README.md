@@ -53,10 +53,9 @@ own. If several people test on one machine at once, give each run its own port, 
 results folder:
 `E2E_PORT=4201 E2E_OUT_DIR=dist-me E2E_RESULTS=test-results-me npx playwright test`.
 
-**Nothing is committed to git yet.** The repository has no commits: every file, including the
-generated content (`src/content/*.json`, `public/audio`, `public/hanzi`), is still untracked. The
-generated content is meant to be committed together with the code in the first commit, so that
-`npm install && npm run dev` works without running the content pipeline (which needs network).
+The generated content (`src/content/*.json`, `public/audio`, `public/hanzi`) is committed together
+with the code, so that `npm install && npm run dev` works without running the content pipeline
+(which needs network).
 
 ### Install it on a phone
 
@@ -106,8 +105,8 @@ of text written for this app. The app only reads static JSON files.
 ```
 content-src/            what people edit: sources, lessons, foundation units, overrides
 scripts/content/        the pipeline (fetch → words → characters → sentences → audio → credits → validate)
-src/content/*.json      generated, to be committed: words, characters, lessons, foundation, credits, coverage
-public/audio, public/hanzi   generated, to be committed: recordings and stroke data
+src/content/*.json      generated, committed: words, characters, lessons, foundation, credits, coverage
+public/audio, public/hanzi   generated, committed: recordings and stroke data
 ```
 
 `npm run content:build` downloads each source at the pinned revision in
