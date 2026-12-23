@@ -75,6 +75,29 @@ The offline service worker only runs in a production build served over HTTPS, or
 The app then starts from the home screen and works without a network. When a new version is
 deployed, the app offers a *Reload*. It never replaces itself in the middle of a lesson.
 
+### One command: `./run.sh`
+
+`./run.sh` does the steps above on this computer: it installs dependencies if needed, builds,
+serves the production build in a tmux session named `echinesez`, and opens a Cloudflare quick
+tunnel, then prints the local and the public HTTPS address. It needs `tmux` and `cloudflared`
+(`brew install tmux cloudflared`).
+
+| | |
+|---|---|
+| Start (build, serve, tunnel) | `./run.sh` |
+| Local only | `./run.sh --no-tunnel` |
+| Dev server with hot reload | `./run.sh --dev` |
+| Addresses and health | `./run.sh status` |
+| Look inside (detach with Ctrl-b d) | `./run.sh attach` |
+| Stop everything | `./run.sh stop` |
+
+A quick tunnel gets a new random address on every start, and anyone who has the address can
+open the app while it runs. Learning progress is stored in the browser **per address**, so
+progress made at one tunnel address is not there at the next: export a backup in Settings
+before stopping, or use a named tunnel with a fixed hostname
+(`TUNNEL_NAME=… TUNNEL_HOSTNAME=… ./run.sh`) or a static host. Stop it (`./run.sh stop`) before
+running the end-to-end tests, which use the same port.
+
 ## How the content is made
 
 Everything the app teaches is generated at build time from open datasets, plus a small amount
