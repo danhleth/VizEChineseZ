@@ -1,0 +1,60 @@
+{
+  "title": "Từ vựng",
+  "total": "{{count}} từ HSK 1",
+  "search": {
+    "label": "Tìm từ",
+    "placeholder": "Tìm chữ Hán, pinyin hoặc nghĩa"
+  },
+  "filter": {
+    "label": "Lọc theo trạng thái",
+    "all": "Tất cả",
+    "notStarted": "Chưa học",
+    "learned": "Đã học",
+    "learning": "Đang học",
+    "wellKnown": "Đã thuộc"
+  },
+  "results": {
+    "all_other": "{{count}} từ",
+    "match_other": "{{count}} từ khớp với “{{query}}”",
+    "parts": "Không có từ nào khớp đúng với “{{query}}”. HSK 1 dạy cụm này qua từng từ riêng:",
+    "none": "Không có từ nào khớp với “{{query}}”.",
+    "noneHint": "Hãy thử pinyin không dấu, ví dụ xuexi, hoặc nghĩa bằng tiếng Anh hay tiếng Việt.",
+    "noneInFilter": "Không có từ nào ở trạng thái này khớp với “{{query}}”.",
+    "showAll": "Tìm trong tất cả các từ"
+  },
+  "empty": {
+    "learned": {
+      "title": "Bạn chưa học từ nào",
+      "body": "Học xong một bài, các từ của bài sẽ hiện ở đây."
+    },
+    "wellKnown": {
+      "title": "Chưa có từ nào đã thuộc",
+      "body": "Một từ được tính là đã thuộc sau khoảng ba tuần ôn tập tốt."
+    },
+    "notStarted": {
+      "title": "Bạn đã bắt đầu học mọi từ",
+      "body": "Tất cả các từ HSK 1 đều đã có trong phần ôn tập."
+    },
+    "toLessons": "Đến các bài học"
+  },
+  "lessonHits": "Bài học",
+  "detail": {
+    "back": "Từ vựng",
+    "reviewTitle": "Tình trạng ôn tập",
+    "status": {
+      "learning": "Bạn đang học từ này",
+      "wellKnown": "Bạn đã thuộc từ này"
+    },
+    "dueToday": "Cần ôn hôm nay",
+    "dueNow": "Cần ôn ngay",
+    "first": "Lần ôn đầu: {{when}}",
+    "next": "Lần ôn tới: {{when}}",
+    "locked": "Chưa mở — sẽ mở khi phần “{{previous}}” được ôn cách nhau từ một tuần trở lên",
+    "taughtIn": "Được dạy trong {{lesson}}",
+    "lessonN": "Bài {{n}}",
+    "notLearned": "Chưa học — từ này nằm trong {{lesson}}",
+    "openLesson": "Mở {{lesson}}",
+    "today": "hôm nay",
+    "tomorrow": "ngày mai"
+  }
+}

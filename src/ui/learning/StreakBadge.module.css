@@ -1,0 +1,26 @@
+.streak {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.title {
+  font-family: var(--font-gloss);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  color: var(--c-ink);
+}
+
+.sentence {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}

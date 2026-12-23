@@ -1,0 +1,15 @@
+{
+  "title": "Progress",
+  "ofHsk": "of HSK 1",
+  "learned": "{{learned}} of {{total}} words learned, {{known}} of them well known",
+  "firstRun": "Finish Lesson 1 to start filling this sheet.",
+  "startLesson": "Start {{lesson}}",
+  "currentStreak": "Current streak, days",
+  "bestStreak": "Best streak, days",
+  "accuracyNone": "Review accuracy: after your first reviews",
+  "accuracyPending": "Review accuracy: counted once words come back a day or more later",
+  "characters": "Characters practised",
+  "accuracy_one": "Review accuracy, {{count}} review a day or more apart",
+  "accuracy_other": "Review accuracy, {{count}} reviews a day or more apart",
+  "wellKnownHint": "A word counts as well known after about three weeks of good reviews."
+}

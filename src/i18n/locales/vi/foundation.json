@@ -1,0 +1,81 @@
+{
+  "back": "Học",
+  "completed": "Bạn đã hoàn thành phần này.",
+  "notSaved": "Không lưu được trên thiết bị này.",
+  "tones": {
+    "intro": "Mỗi âm tiết có một đường cao độ riêng. Cùng âm, khác thanh là khác từ. Chạm vào từng dòng để nghe “ma” với thanh đó, rồi nghe lần lượt để so sánh.",
+    "about": "Thanh điệu hoạt động thế nào",
+    "rowLabel": "{{name}}, {{pinyin}}: {{description}}. Phát",
+    "example": {
+      "1": "mẹ",
+      "2": "cây gai dầu",
+      "3": "ngựa",
+      "4": "mắng",
+      "5": "mẹ"
+    },
+    "practise": "Luyện tập: nghe và chọn thanh"
+  },
+  "sounds": {
+    "instruction": "Chạm vào một âm để nghe. Mẹo phát âm hiện ở bên dưới.",
+    "tileLabel": "Phát {{label}}, như trong {{example}}",
+    "hintEmpty": "Chạm vào một âm để nghe.",
+    "noHint": "Hãy nghe, rồi đọc to theo.",
+    "asIn": "như trong",
+    "groups": {
+      "lips": "Môi",
+      "tongueTip": "Đầu lưỡi",
+      "back": "Cuống lưỡi",
+      "flat": "Mặt lưỡi, môi dẹt",
+      "curled": "Uốn lưỡi",
+      "teeth": "Đầu lưỡi sau răng",
+      "vowels": "Vần đơn",
+      "pairs": "Vần ghép",
+      "endN": "Kết thúc bằng -n",
+      "endNg": "Kết thúc bằng -ng",
+      "iGlide": "Bắt đầu bằng i",
+      "uGlide": "Bắt đầu bằng u",
+      "üGlide": "Bắt đầu bằng ü",
+      "other": "Âm khác"
+    }
+  },
+  "unit": {
+    "doneNext": "Xong — tiếp theo: {{title}}",
+    "done": "Xong",
+    "saving": "Đang lưu…"
+  },
+  "drillUnit": {
+    "length": "{{count}} câu, chọn ngẫu nhiên từ {{pool}} câu mỗi lần.",
+    "lastScore": "Kết quả gần nhất: {{correct}}/{{total}}",
+    "bestScore": "Cao nhất: {{correct}}/{{total}}",
+    "never": "Bạn chưa làm bài luyện này.",
+    "start": "Bắt đầu luyện"
+  },
+  "drill": {
+    "exit": "Rời bài luyện",
+    "progress": "{{current}}/{{total}}",
+    "promptTone": "Bạn nghe thấy thanh nào?",
+    "promptSyllable": "Bạn nghe thấy âm tiết nào?",
+    "playAgain": "Nghe lại",
+    "skip": "Không nghe được lúc này — bỏ qua",
+    "skipDrill": "Bỏ qua bài luyện này",
+    "answer": "Bạn vừa nghe <0>{{answer}}</0> — bạn đã chọn <1>{{picked}}</1>.",
+    "compare": "Nghe từng âm để so sánh:",
+    "options": "Các đáp án",
+    "saving": "Đang lưu điểm…"
+  },
+  "result": {
+    "title": "Hoàn thành bài luyện",
+    "score": "{{correct}}/{{total}}",
+    "right": "câu đúng",
+    "skipped_other": "Bỏ qua {{count}} câu",
+    "saved": "Điểm của bạn đã được lưu và phần này được đánh dấu hoàn thành.",
+    "notSaved": "Không lưu được điểm trên thiết bị này.",
+    "nothing": "Bạn đã bỏ qua tất cả các câu nên lần này không có điểm.",
+    "misses": "Nghe lại",
+    "missLine": "Bạn vừa nghe <0>{{answer}}</0> — bạn đã chọn <1>{{picked}}</1>",
+    "perfect": "Không sai câu nào. Giỏi lắm!",
+    "tryAgain": "Làm lại",
+    "next": "Tiếp theo: {{title}}",
+    "backToLearn": "Quay lại Học"
+  }
+}

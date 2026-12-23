@@ -1,0 +1,24 @@
+{
+  "title": "Nguồn dữ liệu và giấy phép",
+  "back": "Cài đặt",
+  "intro": "EChineseZ được xây dựng từ dữ liệu mở và phần mềm mã nguồn mở do nhiều người chia sẻ. Dưới đây là từng nguồn, chúng tôi dùng nó vào việc gì và giấy phép chia sẻ của nó.",
+  "sourcesLabel": "Các nguồn",
+  "count_other": "{{count}} nguồn",
+  "usedFor": "Dùng cho",
+  "licence": "Giấy phép",
+  "attribution": "Ghi công",
+  "project": "Trang dự án",
+  "projectNone": "Viết riêng cho ứng dụng này; không có trang dự án riêng.",
+  "modified": "Đã điều chỉnh: ứng dụng dùng một phần trích hoặc bản chuyển đổi từ bản gốc.",
+  "newTab": "(mở trong thẻ mới)",
+  "markers": {
+    "title": "Ý nghĩa các dấu trong ứng dụng",
+    "intro": "Nghĩa và ghi chú trong EChineseZ đến từ nhiều nguồn khác nhau; hai dấu sau giúp bạn phân biệt.",
+    "mtTitle": "Nghĩa dịch máy",
+    "mtBody": "Nghĩa có dấu này lấy từ CVDICT, một từ điển tiếng Việt được dịch phần lớn bằng máy và chỉ một phần được kiểm tra thủ công. Phần lớn là đúng, nhưng có thể có nghĩa chưa tự nhiên, quá hẹp hoặc sai.",
+    "mtAdvice": "Hãy xem chúng như một gợi ý hữu ích: đối chiếu với nghĩa tiếng Anh và câu ví dụ, và khi thấy điều gì chưa ổn, hãy tin theo giáo viên hoặc một từ điển đáng tin cậy.",
+    "authoredTitle": "Do nhóm EChineseZ viết",
+    "authoredBody": "Các ghi chú có đường kẻ xanh bên trái, tên và thứ tự bài học, cùng phần giải thích âm và thanh điệu được nhóm EChineseZ viết riêng cho ứng dụng này với sự hỗ trợ của AI. Nội dung này luôn có thể được góp ý và chỉnh sửa.",
+    "example": "Ví dụ"
+  }
+}

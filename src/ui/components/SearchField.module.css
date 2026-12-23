@@ -1,0 +1,106 @@
+.search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 52px;
+  padding: 0 var(--space-1) 0 var(--space-3);
+  background: var(--c-sheet);
+  border: var(--border-w-strong) solid var(--c-rule-strong);
+  border-radius: var(--radius-control);
+}
+
+.search:focus-within {
+  border-color: var(--c-ink);
+  outline: var(--focus-w) solid var(--c-focus);
+  outline-offset: var(--focus-offset);
+}
+
+.icon {
+  color: var(--c-ink-2);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--c-ink);
+  font-family: var(--font-ui);
+  font-size: var(--text-lg);
+  line-height: 1.3;
+  outline: none;
+  appearance: none;
+}
+
+/* The field's ring is drawn on the wrapper (focus-within). */
+.input:focus-visible {
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--c-ink-3);
+  opacity: 1;
+}
+
+.input::-webkit-search-cancel-button,
+.input::-webkit-search-decoration {
+  appearance: none;
+}
+
+.clear {
+  margin: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  border: var(--border-w) solid var(--c-rule-strong);
+  color: var(--c-ink);
+  font-size: var(--text-sm);
+  line-height: 1.25;
+  white-space: nowrap;
+  transition: background-color var(--dur-quick) var(--ease-standard);
+}
+
+/* Extends the hit area to 48 px without changing the 44 px visual. */
+.chip::after {
+  content: '';
+  position: absolute;
+  inset: -2px 0;
+}
+
+.chip:hover {
+  border-color: var(--c-ink);
+}
+
+.chip[aria-pressed='true'] {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+  border-color: var(--c-ink);
+  --status-border: var(--c-on-ink);
+  --status-fill: var(--c-on-ink);
+}

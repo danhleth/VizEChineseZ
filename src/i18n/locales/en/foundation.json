@@ -1,0 +1,82 @@
+{
+  "back": "Learn",
+  "completed": "You’ve completed this unit.",
+  "notSaved": "This couldn’t be saved on this device.",
+  "tones": {
+    "intro": "Every syllable has a pitch shape. Same sounds, different tone, different word. Tap a row to hear ma in that tone, and play them one after another to compare.",
+    "about": "How the tones work",
+    "rowLabel": "{{name}}, {{pinyin}}: {{description}}. Play",
+    "example": {
+      "1": "mother",
+      "2": "hemp",
+      "3": "horse",
+      "4": "to scold",
+      "5": "mum"
+    },
+    "practise": "Practise: hear and pick the tone"
+  },
+  "sounds": {
+    "instruction": "Tap a sound to hear it. Its tip shows below the grid.",
+    "tileLabel": "Play {{label}}, as in {{example}}",
+    "hintEmpty": "Tap a sound to hear it.",
+    "noHint": "Listen, then say it out loud.",
+    "asIn": "as in",
+    "groups": {
+      "lips": "Lips",
+      "tongueTip": "Tongue tip",
+      "back": "Back of the tongue",
+      "flat": "Flat tongue, lips spread",
+      "curled": "Tongue curled back",
+      "teeth": "Tongue tip behind the teeth",
+      "vowels": "Single vowels",
+      "pairs": "Vowel pairs",
+      "endN": "Ending in -n",
+      "endNg": "Ending in -ng",
+      "iGlide": "Starting with i",
+      "uGlide": "Starting with u",
+      "üGlide": "Starting with ü",
+      "other": "More sounds"
+    }
+  },
+  "unit": {
+    "doneNext": "Done — next: {{title}}",
+    "done": "Done",
+    "saving": "Saving…"
+  },
+  "drillUnit": {
+    "length": "{{count}} questions, picked at random from {{pool}} each time.",
+    "lastScore": "Last result: {{correct}} of {{total}}",
+    "bestScore": "Best: {{correct}} of {{total}}",
+    "never": "You haven’t done this drill yet.",
+    "start": "Start the drill"
+  },
+  "drill": {
+    "exit": "Leave the drill",
+    "progress": "{{current}} of {{total}}",
+    "promptTone": "Which tone did you hear?",
+    "promptSyllable": "Which syllable did you hear?",
+    "playAgain": "Play again",
+    "skip": "Can’t listen now — skip",
+    "skipDrill": "Skip this drill",
+    "answer": "You heard <0>{{answer}}</0> — you picked <1>{{picked}}</1>.",
+    "compare": "Listen to each and compare:",
+    "options": "Answers",
+    "saving": "Saving your score…"
+  },
+  "result": {
+    "title": "Drill complete",
+    "score": "{{correct}} of {{total}}",
+    "right": "right",
+    "skipped_one": "{{count}} skipped",
+    "skipped_other": "{{count}} skipped",
+    "saved": "Your score is saved and this unit is marked complete.",
+    "notSaved": "Your score couldn’t be saved on this device.",
+    "nothing": "You skipped every question, so there is no score this time.",
+    "misses": "Listen again",
+    "missLine": "You heard <0>{{answer}}</0> — you picked <1>{{picked}}</1>",
+    "perfect": "No misses. Well done!",
+    "tryAgain": "Try again",
+    "next": "Next: {{title}}",
+    "backToLearn": "Back to Learn"
+  }
+}

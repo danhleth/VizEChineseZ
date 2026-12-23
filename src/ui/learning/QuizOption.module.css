@@ -1,0 +1,177 @@
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Three options (syllable drill): the third spans the row on phones, so nothing sits alone in a
+   half-empty row; one row of three where there is room. Four options stay 2 × 2. */
+.grid > :last-child:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 480px) {
+  .grid:has(> :last-child:nth-child(3)) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid > :last-child:nth-child(3) {
+    grid-column: auto;
+  }
+}
+
+.option {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: center;
+  width: 100%;
+  min-height: var(--target-primary);
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  border: var(--border-w-strong) solid var(--c-rule-strong);
+  border-radius: var(--radius-control);
+  transition:
+    background-color var(--dur-quick) var(--ease-standard),
+    border-color var(--dur-quick) var(--ease-standard),
+    transform var(--dur-instant) var(--ease-standard);
+}
+
+.grid .option {
+  min-height: 96px;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  text-align: center;
+  padding: var(--space-3) var(--space-2);
+}
+
+.option:hover:not(:disabled) {
+  border-color: var(--c-ink);
+}
+
+.option:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.selected {
+  border-color: var(--c-ink);
+  border-width: 2px;
+}
+
+.correct {
+  background: var(--c-correct-bg);
+  border-color: var(--c-correct-border);
+  border-width: 2px;
+}
+
+.wrong {
+  background: var(--c-wrong-bg);
+  border-color: var(--c-wrong-border);
+  border-width: 2px;
+}
+
+.rest {
+  color: var(--c-ink-2);
+}
+
+.content {
+  min-width: 0;
+}
+
+.key {
+  display: none;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: var(--border-w) solid var(--c-rule-strong);
+  border-radius: 6px;
+  font-size: var(--text-xs);
+  color: var(--c-ink-2);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .option:has(.key) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .key {
+    display: grid;
+  }
+
+  .grid .option:has(.key) {
+    position: relative;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .grid .key {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+  }
+}
+
+.state {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  white-space: nowrap;
+}
+
+.stateCorrect {
+  color: var(--c-correct);
+}
+
+.stateWrong {
+  color: var(--c-wrong);
+}
+
+.hanziOpt {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.pinyinOpt {
+  font-family: var(--font-pinyin);
+  font-size: 1.75rem;
+  line-height: 1.3;
+  letter-spacing: var(--tracking-pinyin);
+  white-space: nowrap;
+}
+
+.toneOpt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.toneName {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.correct .toneName,
+.wrong .toneName {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .option:active:not(:disabled) {
+    transform: none;
+  }
+}

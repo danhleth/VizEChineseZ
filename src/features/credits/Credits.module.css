@@ -1,0 +1,139 @@
+/* Credits (design.md §6 "/credits"): plain text blocks separated by hairlines, no cards. */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sources {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.source {
+  padding: var(--space-4) 0;
+  border-top: var(--border-w) solid var(--c-rule);
+}
+
+.source:last-child {
+  border-bottom: var(--border-w) solid var(--c-rule);
+}
+
+.name {
+  font-weight: var(--weight-bold);
+  font-size: var(--text-md);
+  line-height: var(--leading-tight);
+  overflow-wrap: break-word;
+}
+
+.facts {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.facts > div {
+  display: grid;
+  gap: 2px;
+}
+
+@media (min-width: 600px) {
+  .facts > div {
+    grid-template-columns: 9rem minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+}
+
+.facts dt {
+  color: var(--c-ink-2);
+}
+
+.facts dd {
+  margin: 0;
+  color: var(--c-ink);
+  overflow-wrap: anywhere;
+}
+
+.attribution {
+  font-family: var(--font-gloss);
+}
+
+.link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.link:hover {
+  color: var(--c-ink);
+  text-decoration-thickness: 2px;
+}
+
+.modified {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.markers {
+  margin-top: var(--space-6);
+}
+
+.markersTitle {
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-2);
+}
+
+.markerTitle {
+  margin-top: var(--space-5);
+  font-weight: var(--weight-bold);
+}
+
+.body {
+  margin-top: var(--space-2);
+  max-width: 38em;
+  font-family: var(--font-gloss);
+  font-size: var(--text-md);
+  line-height: var(--leading-body);
+  color: var(--c-ink-2);
+}
+
+.example {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.exampleLabel {
+  font-size: var(--text-sm);
+  color: var(--c-ink-3);
+}
+
+.exampleHanzi {
+  font-family: var(--font-hanzi);
+  font-size: var(--text-xl);
+  line-height: 1;
+}
+
+.noteExample {
+  margin-top: var(--space-2);
+}
+
+.noteExample > div {
+  margin-top: var(--space-1);
+}

@@ -1,0 +1,115 @@
+/* Base element styles (T007). Tokens come from tokens.css; component styles are CSS modules.
+   design.md §2 (type), §3 (colour, light/dark), §4 (motion), §9 (focus). */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  /* Page background reaches the overscroll area too. */
+  background: var(--c-paper);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--c-paper);
+  color: var(--c-ink);
+  font-family: var(--font-ui);
+  font-size: var(--text-md);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-ui);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd) {
+  margin: 0;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  font-size: inherit;
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+
+:where(ul[role='list'], ol[role='list']) {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+:where(button) {
+  cursor: pointer;
+}
+
+:where(button:disabled) {
+  cursor: default;
+}
+
+:where(a) {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+:where(img, svg) {
+  display: block;
+  max-width: 100%;
+}
+
+:where(svg) {
+  flex: none;
+}
+
+/* Chinese text. design.md §2.2 rule 1: lang="zh-Hans" goes on the element that holds hanzi and
+   ONLY that element, so Latin and Vietnamese text never inherits the CJK stack (which garbles
+   stacked Vietnamese diacritics). Pinyin elements carry lang="zh-Latn-pinyin", which does not
+   match this selector and stays on the Andika stack. */
+:lang(zh-Hans) {
+  font-family: var(--font-hanzi);
+  line-height: var(--leading-hanzi);
+}
+
+/* Matched substrings in search results (design.md §5 Search field). */
+mark {
+  background: var(--c-learning-bg);
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+hr {
+  height: 1px;
+  margin: var(--space-5) 0;
+  border: 0;
+  background: var(--c-rule);
+}
+
+/* Focus is visible everywhere (design.md §9): 3 px focus ring, 2 px offset. Never removed. */
+:focus-visible {
+  outline: var(--focus-w) solid var(--c-focus);
+  outline-offset: var(--focus-offset);
+}
+
+::selection {
+  background: var(--c-new-bg);
+  color: var(--c-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

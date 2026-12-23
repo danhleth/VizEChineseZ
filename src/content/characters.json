@@ -1,0 +1,2800 @@
+{
+  "characters": [
+    {
+      "char": "爱",
+      "strokeData": "/hanzi/爱.json",
+      "strokeCount": 10,
+      "radical": "爫",
+      "decomposition": "⿱⿱爫冖友",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "To bring a friend 友 into one's house 冖",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-爱"
+      ]
+    },
+    {
+      "char": "八",
+      "strokeData": "/hanzi/八.json",
+      "strokeCount": 2,
+      "radical": "八",
+      "decomposition": null,
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two bent lines meaning \"to divide\"",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-八"
+      ]
+    },
+    {
+      "char": "爸",
+      "strokeData": "/hanzi/爸.json",
+      "strokeCount": 8,
+      "radical": "父",
+      "decomposition": "⿱父巴",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "father",
+        "semantic": "父",
+        "phonetic": "巴"
+      },
+      "words": [
+        "w-爸爸"
+      ]
+    },
+    {
+      "char": "杯",
+      "strokeData": "/hanzi/杯.json",
+      "strokeCount": 8,
+      "radical": "木",
+      "decomposition": "⿰木不",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "tree",
+        "semantic": "木",
+        "phonetic": "不"
+      },
+      "words": [
+        "w-杯子"
+      ]
+    },
+    {
+      "char": "子",
+      "strokeData": "/hanzi/子.json",
+      "strokeCount": 3,
+      "radical": "子",
+      "decomposition": "⿻了一",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A child in a wrap, with outstretched arms but bundled legs",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-杯子",
+        "w-儿子",
+        "w-椅子",
+        "w-桌子"
+      ]
+    },
+    {
+      "char": "北",
+      "strokeData": "/hanzi/北.json",
+      "strokeCount": 5,
+      "radical": "匕",
+      "decomposition": "⿰？匕",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Two people 匕 sitting back-to-back; phonetic loan for \"north\"",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-北京"
+      ]
+    },
+    {
+      "char": "京",
+      "strokeData": "/hanzi/京.json",
+      "strokeCount": 8,
+      "radical": "亠",
+      "decomposition": "⿳亠口小",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A capital building on a hill",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-北京"
+      ]
+    },
+    {
+      "char": "本",
+      "strokeData": "/hanzi/本.json",
+      "strokeCount": 5,
+      "radical": "木",
+      "decomposition": "⿻木一",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A tree 木 with its roots highlighted",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-本"
+      ]
+    },
+    {
+      "char": "不",
+      "strokeData": "/hanzi/不.json",
+      "strokeCount": 4,
+      "radical": "一",
+      "decomposition": "⿱一？",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A bird flying toward the sky 一",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-不",
+        "w-不客气",
+        "w-对不起"
+      ]
+    },
+    {
+      "char": "客",
+      "strokeData": "/hanzi/客.json",
+      "strokeCount": 9,
+      "radical": "宀",
+      "decomposition": "⿱宀各",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A person 各 welcomed under one's roof 宀; 各 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-不客气"
+      ]
+    },
+    {
+      "char": "气",
+      "strokeData": "/hanzi/气.json",
+      "strokeCount": 4,
+      "radical": "气",
+      "decomposition": "⿱亻？",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A person 亻 breathing air",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-不客气",
+        "w-天气"
+      ]
+    },
+    {
+      "char": "菜",
+      "strokeData": "/hanzi/菜.json",
+      "strokeCount": 11,
+      "radical": "艹",
+      "decomposition": "⿱艹采",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "plant",
+        "semantic": "艹",
+        "phonetic": "采"
+      },
+      "words": [
+        "w-菜"
+      ]
+    },
+    {
+      "char": "茶",
+      "strokeData": "/hanzi/茶.json",
+      "strokeCount": 9,
+      "radical": "艹",
+      "decomposition": "⿱艹⿱人木",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "plant",
+        "semantic": "艹",
+        "phonetic": null
+      },
+      "words": [
+        "w-茶"
+      ]
+    },
+    {
+      "char": "吃",
+      "strokeData": "/hanzi/吃.json",
+      "strokeCount": 6,
+      "radical": "口",
+      "decomposition": "⿰口乞",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "乞"
+      },
+      "words": [
+        "w-吃"
+      ]
+    },
+    {
+      "char": "出",
+      "strokeData": "/hanzi/出.json",
+      "strokeCount": 5,
+      "radical": "凵",
+      "decomposition": "⿱屮凵",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A sprout 屮 growing out of a container 凵",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-出租车"
+      ]
+    },
+    {
+      "char": "租",
+      "strokeData": "/hanzi/租.json",
+      "strokeCount": 10,
+      "radical": "禾",
+      "decomposition": "⿰禾且",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Regularly paid 且 tribute in grain 禾",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-出租车"
+      ]
+    },
+    {
+      "char": "车",
+      "strokeData": "/hanzi/车.json",
+      "strokeCount": 4,
+      "radical": "车",
+      "decomposition": "⿻七十",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Simplified form of 車, a cart with two wheels, seen from above",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-出租车",
+        "w-火车站"
+      ]
+    },
+    {
+      "char": "打",
+      "strokeData": "/hanzi/打.json",
+      "strokeCount": 5,
+      "radical": "扌",
+      "decomposition": "⿰扌丁",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "hand",
+        "semantic": "扌",
+        "phonetic": "丁"
+      },
+      "words": [
+        "w-打电话"
+      ]
+    },
+    {
+      "char": "电",
+      "strokeData": "/hanzi/电.json",
+      "strokeCount": 5,
+      "radical": "曰",
+      "decomposition": "⿻曰乚",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Simplified form of 電; lightning 申 from a storm cloud 雨",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-打电话",
+        "w-电脑",
+        "w-电视",
+        "w-电影"
+      ]
+    },
+    {
+      "char": "话",
+      "strokeData": "/hanzi/话.json",
+      "strokeCount": 8,
+      "radical": "讠",
+      "decomposition": "⿰讠舌",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A spoken 讠 tongue 舌; 舌 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-打电话",
+        "w-说话"
+      ]
+    },
+    {
+      "char": "大",
+      "strokeData": "/hanzi/大.json",
+      "strokeCount": 3,
+      "radical": "大",
+      "decomposition": "⿻一人",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A man 人 with outstretched arms",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-大"
+      ]
+    },
+    {
+      "char": "的",
+      "strokeData": "/hanzi/的.json",
+      "strokeCount": 8,
+      "radical": "白",
+      "decomposition": "⿰白勺",
+      "etymology": null,
+      "words": [
+        "w-的"
+      ]
+    },
+    {
+      "char": "点",
+      "strokeData": "/hanzi/点.json",
+      "strokeCount": 9,
+      "radical": "灬",
+      "decomposition": "⿱占灬",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "fire",
+        "semantic": "灬",
+        "phonetic": "占"
+      },
+      "words": [
+        "w-点"
+      ]
+    },
+    {
+      "char": "脑",
+      "strokeData": "/hanzi/脑.json",
+      "strokeCount": 10,
+      "radical": "⺼",
+      "decomposition": "⿰⺼⿱亠凶",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "flesh",
+        "semantic": "⺼",
+        "phonetic": null
+      },
+      "words": [
+        "w-电脑"
+      ]
+    },
+    {
+      "char": "视",
+      "strokeData": "/hanzi/视.json",
+      "strokeCount": 8,
+      "radical": "见",
+      "decomposition": "⿰礻见",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "see",
+        "semantic": "见",
+        "phonetic": "礻"
+      },
+      "words": [
+        "w-电视"
+      ]
+    },
+    {
+      "char": "影",
+      "strokeData": "/hanzi/影.json",
+      "strokeCount": 15,
+      "radical": "彡",
+      "decomposition": "⿰景彡",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "sunlight",
+        "semantic": "彡",
+        "phonetic": "景"
+      },
+      "words": [
+        "w-电影"
+      ]
+    },
+    {
+      "char": "东",
+      "strokeData": "/hanzi/东.json",
+      "strokeCount": 5,
+      "radical": "一",
+      "decomposition": "⿻七小",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Simplified form of 東, the sun 日 rising behind a tree 木",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-东西"
+      ]
+    },
+    {
+      "char": "西",
+      "strokeData": "/hanzi/西.json",
+      "strokeCount": 6,
+      "radical": "西",
+      "decomposition": "⿻兀囗",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A bird settling into its nest, representing sunset; compare 東",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-东西"
+      ]
+    },
+    {
+      "char": "都",
+      "strokeData": "/hanzi/都.json",
+      "strokeCount": 10,
+      "radical": "阝",
+      "decomposition": "⿰者阝",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "city",
+        "semantic": "阝",
+        "phonetic": "者"
+      },
+      "words": [
+        "w-都"
+      ]
+    },
+    {
+      "char": "读",
+      "strokeData": "/hanzi/读.json",
+      "strokeCount": 10,
+      "radical": "讠",
+      "decomposition": "⿰讠卖",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "To show off 卖 one's literacy 讠",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-读"
+      ]
+    },
+    {
+      "char": "对",
+      "strokeData": "/hanzi/对.json",
+      "strokeCount": 5,
+      "radical": "寸",
+      "decomposition": "⿰又寸",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A pair 又 of hands 寸",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-对不起"
+      ]
+    },
+    {
+      "char": "起",
+      "strokeData": "/hanzi/起.json",
+      "strokeCount": 10,
+      "radical": "走",
+      "decomposition": "⿺走己",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "walk",
+        "semantic": "走",
+        "phonetic": "己"
+      },
+      "words": [
+        "w-对不起"
+      ]
+    },
+    {
+      "char": "多",
+      "strokeData": "/hanzi/多.json",
+      "strokeCount": 6,
+      "radical": "夕",
+      "decomposition": "⿱夕夕",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two nights 夕, suggesting many",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-多",
+        "w-多少"
+      ]
+    },
+    {
+      "char": "少",
+      "strokeData": "/hanzi/少.json",
+      "strokeCount": 4,
+      "radical": "小",
+      "decomposition": "⿱小丿",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Grains of sand; 小 provides the pronunciation and meaning",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-多少",
+        "w-少"
+      ]
+    },
+    {
+      "char": "儿",
+      "strokeData": "/hanzi/儿.json",
+      "strokeCount": 2,
+      "radical": "儿",
+      "decomposition": "⿰丿乚",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Simplified form of 兒, a picture of a child; compare 人",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-儿子",
+        "w-女儿"
+      ]
+    },
+    {
+      "char": "二",
+      "strokeData": "/hanzi/二.json",
+      "strokeCount": 2,
+      "radical": "二",
+      "decomposition": "⿱一一",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two  parallel lines; compare 一 (one) and 三 (three)",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-二"
+      ]
+    },
+    {
+      "char": "饭",
+      "strokeData": "/hanzi/饭.json",
+      "strokeCount": 7,
+      "radical": "饣",
+      "decomposition": "⿰饣反",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "food",
+        "semantic": "饣",
+        "phonetic": "反"
+      },
+      "words": [
+        "w-饭馆",
+        "w-米饭"
+      ]
+    },
+    {
+      "char": "馆",
+      "strokeData": "/hanzi/馆.json",
+      "strokeCount": 11,
+      "radical": "饣",
+      "decomposition": "⿰饣官",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A public 官 building where food 饣 is served; 官 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-饭馆"
+      ]
+    },
+    {
+      "char": "飞",
+      "strokeData": "/hanzi/飞.json",
+      "strokeCount": 3,
+      "radical": "飞",
+      "decomposition": "⿻？？",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A bird flapping its wings",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-飞机"
+      ]
+    },
+    {
+      "char": "机",
+      "strokeData": "/hanzi/机.json",
+      "strokeCount": 6,
+      "radical": "木",
+      "decomposition": "⿰木几",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A table 几 made of wood 木; 几 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-飞机"
+      ]
+    },
+    {
+      "char": "分",
+      "strokeData": "/hanzi/分.json",
+      "strokeCount": 4,
+      "radical": "刀",
+      "decomposition": "⿱八刀",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Pieces 八 being further subdivided with a knife 刀 ",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-分钟"
+      ]
+    },
+    {
+      "char": "钟",
+      "strokeData": "/hanzi/钟.json",
+      "strokeCount": 9,
+      "radical": "钅",
+      "decomposition": "⿰钅中",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "metal",
+        "semantic": "钅",
+        "phonetic": "中"
+      },
+      "words": [
+        "w-分钟"
+      ]
+    },
+    {
+      "char": "高",
+      "strokeData": "/hanzi/高.json",
+      "strokeCount": 10,
+      "radical": "高",
+      "decomposition": "⿳亠口冋",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A tall palace",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-高兴"
+      ]
+    },
+    {
+      "char": "兴",
+      "strokeData": "/hanzi/兴.json",
+      "strokeCount": 6,
+      "radical": "八",
+      "decomposition": "⿳⺍一八",
+      "etymology": null,
+      "words": [
+        "w-高兴"
+      ]
+    },
+    {
+      "char": "个",
+      "strokeData": "/hanzi/个.json",
+      "strokeCount": 3,
+      "radical": "丨",
+      "decomposition": "⿱人丨",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A tally 丨 of people 人",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-个"
+      ]
+    },
+    {
+      "char": "工",
+      "strokeData": "/hanzi/工.json",
+      "strokeCount": 3,
+      "radical": "工",
+      "decomposition": "⿱一丄",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A spade or other workman's tool",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-工作"
+      ]
+    },
+    {
+      "char": "作",
+      "strokeData": "/hanzi/作.json",
+      "strokeCount": 7,
+      "radical": "亻",
+      "decomposition": "⿰亻乍",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A person 亻 making something for the first time 乍; 乍 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-工作"
+      ]
+    },
+    {
+      "char": "狗",
+      "strokeData": "/hanzi/狗.json",
+      "strokeCount": 8,
+      "radical": "犭",
+      "decomposition": "⿰犭句",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "dog",
+        "semantic": "犭",
+        "phonetic": "句"
+      },
+      "words": [
+        "w-狗"
+      ]
+    },
+    {
+      "char": "汉",
+      "strokeData": "/hanzi/汉.json",
+      "strokeCount": 5,
+      "radical": "氵",
+      "decomposition": "⿰氵又",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Simplified form of 漢; the Han 𦰩 river 氵",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-汉语"
+      ]
+    },
+    {
+      "char": "语",
+      "strokeData": "/hanzi/语.json",
+      "strokeCount": 9,
+      "radical": "讠",
+      "decomposition": "⿰讠吾",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "words",
+        "semantic": "讠",
+        "phonetic": "吾"
+      },
+      "words": [
+        "w-汉语"
+      ]
+    },
+    {
+      "char": "好",
+      "strokeData": "/hanzi/好.json",
+      "strokeCount": 6,
+      "radical": "女",
+      "decomposition": "⿰女子",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A woman 女 with a son 子",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-好"
+      ]
+    },
+    {
+      "char": "喝",
+      "strokeData": "/hanzi/喝.json",
+      "strokeCount": 12,
+      "radical": "口",
+      "decomposition": "⿰口曷",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "曷"
+      },
+      "words": [
+        "w-喝"
+      ]
+    },
+    {
+      "char": "和",
+      "strokeData": "/hanzi/和.json",
+      "strokeCount": 8,
+      "radical": "口",
+      "decomposition": "⿰禾口",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "禾"
+      },
+      "words": [
+        "w-和"
+      ]
+    },
+    {
+      "char": "很",
+      "strokeData": "/hanzi/很.json",
+      "strokeCount": 9,
+      "radical": "彳",
+      "decomposition": "⿰彳艮",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "step",
+        "semantic": "彳",
+        "phonetic": "艮"
+      },
+      "words": [
+        "w-很"
+      ]
+    },
+    {
+      "char": "后",
+      "strokeData": "/hanzi/后.json",
+      "strokeCount": 6,
+      "radical": "口",
+      "decomposition": "⿸？口",
+      "etymology": null,
+      "words": [
+        "w-后面"
+      ]
+    },
+    {
+      "char": "面",
+      "strokeData": "/hanzi/面.json",
+      "strokeCount": 9,
+      "radical": "面",
+      "decomposition": "⿱？？",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A person's face",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-后面",
+        "w-前面"
+      ]
+    },
+    {
+      "char": "回",
+      "strokeData": "/hanzi/回.json",
+      "strokeCount": 6,
+      "radical": "囗",
+      "decomposition": "⿴囗口",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Originally, a spiral signifying return",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-回"
+      ]
+    },
+    {
+      "char": "会",
+      "strokeData": "/hanzi/会.json",
+      "strokeCount": 6,
+      "radical": "人",
+      "decomposition": "⿱人云",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "People 人 speaking 云",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-会"
+      ]
+    },
+    {
+      "char": "火",
+      "strokeData": "/hanzi/火.json",
+      "strokeCount": 4,
+      "radical": "火",
+      "decomposition": "⿻丷人",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Flames",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-火车站"
+      ]
+    },
+    {
+      "char": "站",
+      "strokeData": "/hanzi/站.json",
+      "strokeCount": 10,
+      "radical": "立",
+      "decomposition": "⿰立占",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "stand",
+        "semantic": "立",
+        "phonetic": "占"
+      },
+      "words": [
+        "w-火车站"
+      ]
+    },
+    {
+      "char": "几",
+      "strokeData": "/hanzi/几.json",
+      "strokeCount": 2,
+      "radical": "几",
+      "decomposition": "⿰丿乙",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A small table; compare 丌",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-几"
+      ]
+    },
+    {
+      "char": "家",
+      "strokeData": "/hanzi/家.json",
+      "strokeCount": 10,
+      "radical": "宀",
+      "decomposition": "⿱宀豕",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "roof",
+        "semantic": "宀",
+        "phonetic": "豕"
+      },
+      "words": [
+        "w-家"
+      ]
+    },
+    {
+      "char": "叫",
+      "strokeData": "/hanzi/叫.json",
+      "strokeCount": 5,
+      "radical": "口",
+      "decomposition": "⿰口丩",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "丩"
+      },
+      "words": [
+        "w-叫"
+      ]
+    },
+    {
+      "char": "今",
+      "strokeData": "/hanzi/今.json",
+      "strokeCount": 4,
+      "radical": "人",
+      "decomposition": "⿱人？",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A mouth 亼 talking about things",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-今天"
+      ]
+    },
+    {
+      "char": "天",
+      "strokeData": "/hanzi/天.json",
+      "strokeCount": 4,
+      "radical": "大",
+      "decomposition": "⿱一大",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "The heavens 一 above a man 大",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-今天",
+        "w-明天",
+        "w-天气",
+        "w-昨天"
+      ]
+    },
+    {
+      "char": "九",
+      "strokeData": "/hanzi/九.json",
+      "strokeCount": 2,
+      "radical": "乙",
+      "decomposition": "⿻丿乙",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "An elbow",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-九"
+      ]
+    },
+    {
+      "char": "开",
+      "strokeData": "/hanzi/开.json",
+      "strokeCount": 4,
+      "radical": "廾",
+      "decomposition": "⿱一廾",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Simplified form of 開; hands 廾 lifting the latch 一 of a door",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-开"
+      ]
+    },
+    {
+      "char": "看",
+      "strokeData": "/hanzi/看.json",
+      "strokeCount": 9,
+      "radical": "目",
+      "decomposition": "⿱手目",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Shielding one's eyes 目 with a hand 手 to look to the distance",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-看",
+        "w-看见"
+      ]
+    },
+    {
+      "char": "见",
+      "strokeData": "/hanzi/见.json",
+      "strokeCount": 4,
+      "radical": "见",
+      "decomposition": "⿵冂儿",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Simplified form of 見; a man 儿 with the eye 目 emphasized",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-看见",
+        "w-再见"
+      ]
+    },
+    {
+      "char": "块",
+      "strokeData": "/hanzi/块.json",
+      "strokeCount": 7,
+      "radical": "土",
+      "decomposition": "⿰土夬",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "earth",
+        "semantic": "土",
+        "phonetic": "夬"
+      },
+      "words": [
+        "w-块"
+      ]
+    },
+    {
+      "char": "来",
+      "strokeData": "/hanzi/来.json",
+      "strokeCount": 7,
+      "radical": "木",
+      "decomposition": "⿻未丷",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A wheat plant that has not yet borne fruit; compare 來",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-来"
+      ]
+    },
+    {
+      "char": "老",
+      "strokeData": "/hanzi/老.json",
+      "strokeCount": 6,
+      "radical": "老",
+      "decomposition": "⿱耂匕",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A person bent over with long hair 匕 and a crutch; compare 耂",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-老师"
+      ]
+    },
+    {
+      "char": "师",
+      "strokeData": "/hanzi/师.json",
+      "strokeCount": 6,
+      "radical": "巾",
+      "decomposition": "⿰刂帀",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "To skillfully wield 帀 a knife 刂",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-老师"
+      ]
+    },
+    {
+      "char": "了",
+      "strokeData": "/hanzi/了.json",
+      "strokeCount": 2,
+      "radical": "亅",
+      "decomposition": "⿱乛亅",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A child swaddled in blanklets; compare 子",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-了"
+      ]
+    },
+    {
+      "char": "冷",
+      "strokeData": "/hanzi/冷.json",
+      "strokeCount": 7,
+      "radical": "冫",
+      "decomposition": "⿰冫令",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "ice",
+        "semantic": "冫",
+        "phonetic": "令"
+      },
+      "words": [
+        "w-冷"
+      ]
+    },
+    {
+      "char": "里",
+      "strokeData": "/hanzi/里.json",
+      "strokeCount": 7,
+      "radical": "里",
+      "decomposition": "⿱田土",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Unit of measure for farm 田 land 土",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-里"
+      ]
+    },
+    {
+      "char": "零",
+      "strokeData": "/hanzi/零.json",
+      "strokeCount": 13,
+      "radical": "雨",
+      "decomposition": "⿱雨令",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "raindrop",
+        "semantic": "雨",
+        "phonetic": "令"
+      },
+      "words": [
+        "w-零"
+      ]
+    },
+    {
+      "char": "六",
+      "strokeData": "/hanzi/六.json",
+      "strokeCount": 4,
+      "radical": "八",
+      "decomposition": "⿱亠八",
+      "etymology": null,
+      "words": [
+        "w-六"
+      ]
+    },
+    {
+      "char": "妈",
+      "strokeData": "/hanzi/妈.json",
+      "strokeCount": 6,
+      "radical": "女",
+      "decomposition": "⿰女马",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "woman",
+        "semantic": "女",
+        "phonetic": "马"
+      },
+      "words": [
+        "w-妈妈"
+      ]
+    },
+    {
+      "char": "吗",
+      "strokeData": "/hanzi/吗.json",
+      "strokeCount": 6,
+      "radical": "口",
+      "decomposition": "⿰口马",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "马"
+      },
+      "words": [
+        "w-吗"
+      ]
+    },
+    {
+      "char": "买",
+      "strokeData": "/hanzi/买.json",
+      "strokeCount": 6,
+      "radical": "大",
+      "decomposition": "⿱乛头",
+      "etymology": null,
+      "words": [
+        "w-买"
+      ]
+    },
+    {
+      "char": "猫",
+      "strokeData": "/hanzi/猫.json",
+      "strokeCount": 11,
+      "radical": "犭",
+      "decomposition": "⿰犭苗",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "animal",
+        "semantic": "犭",
+        "phonetic": "苗"
+      },
+      "words": [
+        "w-猫"
+      ]
+    },
+    {
+      "char": "没",
+      "strokeData": "/hanzi/没.json",
+      "strokeCount": 7,
+      "radical": "氵",
+      "decomposition": "⿰氵殳",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "water",
+        "semantic": "氵",
+        "phonetic": "殳"
+      },
+      "words": [
+        "w-没",
+        "w-没关系"
+      ]
+    },
+    {
+      "char": "关",
+      "strokeData": "/hanzi/关.json",
+      "strokeCount": 6,
+      "radical": "丷",
+      "decomposition": "⿱丷天",
+      "etymology": null,
+      "words": [
+        "w-没关系"
+      ]
+    },
+    {
+      "char": "系",
+      "strokeData": "/hanzi/系.json",
+      "strokeCount": 7,
+      "radical": "糸",
+      "decomposition": "⿱丿糸",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "thread",
+        "semantic": "糸",
+        "phonetic": null
+      },
+      "words": [
+        "w-没关系"
+      ]
+    },
+    {
+      "char": "米",
+      "strokeData": "/hanzi/米.json",
+      "strokeCount": 6,
+      "radical": "米",
+      "decomposition": "⿻丷木",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Grains of rice",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-米饭"
+      ]
+    },
+    {
+      "char": "名",
+      "strokeData": "/hanzi/名.json",
+      "strokeCount": 6,
+      "radical": "口",
+      "decomposition": "⿸夕口",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A name called out 口 to hail someone at night 夕",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-名字"
+      ]
+    },
+    {
+      "char": "字",
+      "strokeData": "/hanzi/字.json",
+      "strokeCount": 6,
+      "radical": "子",
+      "decomposition": "⿱宀子",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A child 子 in a house 宀; 子 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-名字",
+        "w-字"
+      ]
+    },
+    {
+      "char": "明",
+      "strokeData": "/hanzi/明.json",
+      "strokeCount": 8,
+      "radical": "日",
+      "decomposition": "⿰日月",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "The light of the sun 日 and moon 月",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-明天"
+      ]
+    },
+    {
+      "char": "哪",
+      "strokeData": "/hanzi/哪.json",
+      "strokeCount": 9,
+      "radical": "口",
+      "decomposition": "⿰口那",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "那"
+      },
+      "words": [
+        "w-哪"
+      ]
+    },
+    {
+      "char": "那",
+      "strokeData": "/hanzi/那.json",
+      "strokeCount": 6,
+      "radical": "阝",
+      "decomposition": "⿰⿹？？阝",
+      "etymology": null,
+      "words": [
+        "w-那"
+      ]
+    },
+    {
+      "char": "呢",
+      "strokeData": "/hanzi/呢.json",
+      "strokeCount": 8,
+      "radical": "口",
+      "decomposition": "⿰口尼",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "尼"
+      },
+      "words": [
+        "w-呢"
+      ]
+    },
+    {
+      "char": "能",
+      "strokeData": "/hanzi/能.json",
+      "strokeCount": 10,
+      "radical": "⺼",
+      "decomposition": "⿰⿱厶⺼⿱匕匕",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A bear's head 厶, body ⺼, and claws 匕",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-能"
+      ]
+    },
+    {
+      "char": "你",
+      "strokeData": "/hanzi/你.json",
+      "strokeCount": 7,
+      "radical": "亻",
+      "decomposition": "⿰亻尔",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Pronoun 尔 for a person 亻",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-你"
+      ]
+    },
+    {
+      "char": "年",
+      "strokeData": "/hanzi/年.json",
+      "strokeCount": 6,
+      "radical": "干",
+      "decomposition": "⿻干？",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A man 干 carrying grain, representing the annual harvest",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-年"
+      ]
+    },
+    {
+      "char": "女",
+      "strokeData": "/hanzi/女.json",
+      "strokeCount": 3,
+      "radical": "女",
+      "decomposition": null,
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A woman turned to the side",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-女儿"
+      ]
+    },
+    {
+      "char": "朋",
+      "strokeData": "/hanzi/朋.json",
+      "strokeCount": 8,
+      "radical": "月",
+      "decomposition": "⿰月月",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two people 月 walking together",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-朋友"
+      ]
+    },
+    {
+      "char": "友",
+      "strokeData": "/hanzi/友.json",
+      "strokeCount": 4,
+      "radical": "又",
+      "decomposition": "⿸？又",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two hands 又 joined, representing friendship; 又 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-朋友"
+      ]
+    },
+    {
+      "char": "漂",
+      "strokeData": "/hanzi/漂.json",
+      "strokeCount": 14,
+      "radical": "氵",
+      "decomposition": "⿰氵票",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "water",
+        "semantic": "氵",
+        "phonetic": "票"
+      },
+      "words": [
+        "w-漂亮"
+      ]
+    },
+    {
+      "char": "亮",
+      "strokeData": "/hanzi/亮.json",
+      "strokeCount": 9,
+      "radical": "亠",
+      "decomposition": "⿳亠口⿱冖几",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A lit oil lamp",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-漂亮"
+      ]
+    },
+    {
+      "char": "苹",
+      "strokeData": "/hanzi/苹.json",
+      "strokeCount": 8,
+      "radical": "艹",
+      "decomposition": "⿱艹平",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "plant",
+        "semantic": "艹",
+        "phonetic": "平"
+      },
+      "words": [
+        "w-苹果"
+      ]
+    },
+    {
+      "char": "果",
+      "strokeData": "/hanzi/果.json",
+      "strokeCount": 8,
+      "radical": "木",
+      "decomposition": "⿱田木",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Fruit 田 growing on a tree 木",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-苹果",
+        "w-水果"
+      ]
+    },
+    {
+      "char": "七",
+      "strokeData": "/hanzi/七.json",
+      "strokeCount": 2,
+      "radical": "一",
+      "decomposition": "⿻一乚",
+      "etymology": null,
+      "words": [
+        "w-七"
+      ]
+    },
+    {
+      "char": "前",
+      "strokeData": "/hanzi/前.json",
+      "strokeCount": 9,
+      "radical": "刂",
+      "decomposition": "⿱⿱丷一刖",
+      "etymology": null,
+      "words": [
+        "w-前面"
+      ]
+    },
+    {
+      "char": "钱",
+      "strokeData": "/hanzi/钱.json",
+      "strokeCount": 10,
+      "radical": "钅",
+      "decomposition": "⿰钅戋",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "money",
+        "semantic": "钅",
+        "phonetic": "戋"
+      },
+      "words": [
+        "w-钱"
+      ]
+    },
+    {
+      "char": "请",
+      "strokeData": "/hanzi/请.json",
+      "strokeCount": 10,
+      "radical": "讠",
+      "decomposition": "⿰讠青",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "青"
+      },
+      "words": [
+        "w-请"
+      ]
+    },
+    {
+      "char": "去",
+      "strokeData": "/hanzi/去.json",
+      "strokeCount": 5,
+      "radical": "厶",
+      "decomposition": "⿱土厶",
+      "etymology": null,
+      "words": [
+        "w-去"
+      ]
+    },
+    {
+      "char": "热",
+      "strokeData": "/hanzi/热.json",
+      "strokeCount": 10,
+      "radical": "灬",
+      "decomposition": "⿱执灬",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "fire",
+        "semantic": "灬",
+        "phonetic": "执"
+      },
+      "words": [
+        "w-热"
+      ]
+    },
+    {
+      "char": "人",
+      "strokeData": "/hanzi/人.json",
+      "strokeCount": 2,
+      "radical": "人",
+      "decomposition": null,
+      "etymology": {
+        "type": "pictographic",
+        "hint": "The legs of a human being",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-人"
+      ]
+    },
+    {
+      "char": "认",
+      "strokeData": "/hanzi/认.json",
+      "strokeCount": 4,
+      "radical": "讠",
+      "decomposition": "⿰讠人",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "人"
+      },
+      "words": [
+        "w-认识"
+      ]
+    },
+    {
+      "char": "识",
+      "strokeData": "/hanzi/识.json",
+      "strokeCount": 7,
+      "radical": "讠",
+      "decomposition": "⿰讠只",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "只"
+      },
+      "words": [
+        "w-认识"
+      ]
+    },
+    {
+      "char": "日",
+      "strokeData": "/hanzi/日.json",
+      "strokeCount": 4,
+      "radical": "日",
+      "decomposition": "⿴口一",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "The sun",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-日"
+      ]
+    },
+    {
+      "char": "三",
+      "strokeData": "/hanzi/三.json",
+      "strokeCount": 3,
+      "radical": "一",
+      "decomposition": "⿱一二",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Three  parallel lines; compare 一 (one) and 二 (two)",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-三"
+      ]
+    },
+    {
+      "char": "商",
+      "strokeData": "/hanzi/商.json",
+      "strokeCount": 11,
+      "radical": "口",
+      "decomposition": "⿱⿱亠丷冏",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "bright",
+        "semantic": "冏",
+        "phonetic": "章"
+      },
+      "words": [
+        "w-商店"
+      ]
+    },
+    {
+      "char": "店",
+      "strokeData": "/hanzi/店.json",
+      "strokeCount": 8,
+      "radical": "广",
+      "decomposition": "⿸广占",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "building",
+        "semantic": "广",
+        "phonetic": "占"
+      },
+      "words": [
+        "w-商店"
+      ]
+    },
+    {
+      "char": "上",
+      "strokeData": "/hanzi/上.json",
+      "strokeCount": 3,
+      "radical": "一",
+      "decomposition": "⿱⺊一",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "One stroke on top of another; compare 下 (below)",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-上",
+        "w-上午"
+      ]
+    },
+    {
+      "char": "午",
+      "strokeData": "/hanzi/午.json",
+      "strokeCount": 4,
+      "radical": "十",
+      "decomposition": "⿻丿干",
+      "etymology": null,
+      "words": [
+        "w-上午",
+        "w-下午",
+        "w-中午"
+      ]
+    },
+    {
+      "char": "什",
+      "strokeData": "/hanzi/什.json",
+      "strokeCount": 4,
+      "radical": "亻",
+      "decomposition": "⿰亻十",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A file of ten 十 people 亻",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-什么"
+      ]
+    },
+    {
+      "char": "么",
+      "strokeData": "/hanzi/么.json",
+      "strokeCount": 3,
+      "radical": "丿",
+      "decomposition": "⿱丿厶",
+      "etymology": null,
+      "words": [
+        "w-什么",
+        "w-怎么",
+        "w-怎么样"
+      ]
+    },
+    {
+      "char": "十",
+      "strokeData": "/hanzi/十.json",
+      "strokeCount": 2,
+      "radical": "十",
+      "decomposition": "⿻一丨",
+      "etymology": null,
+      "words": [
+        "w-十"
+      ]
+    },
+    {
+      "char": "时",
+      "strokeData": "/hanzi/时.json",
+      "strokeCount": 7,
+      "radical": "日",
+      "decomposition": "⿰日寸",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "day",
+        "semantic": "日",
+        "phonetic": null
+      },
+      "words": [
+        "w-时候"
+      ]
+    },
+    {
+      "char": "候",
+      "strokeData": "/hanzi/候.json",
+      "strokeCount": 10,
+      "radical": "亻",
+      "decomposition": "⿰亻矦",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "person",
+        "semantic": "亻",
+        "phonetic": "矦"
+      },
+      "words": [
+        "w-时候"
+      ]
+    },
+    {
+      "char": "是",
+      "strokeData": "/hanzi/是.json",
+      "strokeCount": 9,
+      "radical": "日",
+      "decomposition": "⿱日疋",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "To speak 日 directly 疋",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-是"
+      ]
+    },
+    {
+      "char": "书",
+      "strokeData": "/hanzi/书.json",
+      "strokeCount": 4,
+      "radical": "丨",
+      "decomposition": "⿻？丨",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A mark made by a pen ⺺",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-书"
+      ]
+    },
+    {
+      "char": "谁",
+      "strokeData": "/hanzi/谁.json",
+      "strokeCount": 10,
+      "radical": "讠",
+      "decomposition": "⿰讠隹",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "隹"
+      },
+      "words": [
+        "w-谁"
+      ]
+    },
+    {
+      "char": "水",
+      "strokeData": "/hanzi/水.json",
+      "strokeCount": 4,
+      "radical": "水",
+      "decomposition": "⿻亅？",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A river running between two banks; compare 川",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-水",
+        "w-水果"
+      ]
+    },
+    {
+      "char": "睡",
+      "strokeData": "/hanzi/睡.json",
+      "strokeCount": 13,
+      "radical": "目",
+      "decomposition": "⿰目垂",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "eye",
+        "semantic": "目",
+        "phonetic": "垂"
+      },
+      "words": [
+        "w-睡觉"
+      ]
+    },
+    {
+      "char": "觉",
+      "strokeData": "/hanzi/觉.json",
+      "strokeCount": 9,
+      "radical": "见",
+      "decomposition": "⿳⺍冖见",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "see",
+        "semantic": "见",
+        "phonetic": "⺍"
+      },
+      "words": [
+        "w-睡觉"
+      ]
+    },
+    {
+      "char": "说",
+      "strokeData": "/hanzi/说.json",
+      "strokeCount": 9,
+      "radical": "讠",
+      "decomposition": "⿰讠兑",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "兑"
+      },
+      "words": [
+        "w-说话"
+      ]
+    },
+    {
+      "char": "四",
+      "strokeData": "/hanzi/四.json",
+      "strokeCount": 5,
+      "radical": "囗",
+      "decomposition": "⿴囗儿",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A child 儿 in a room with four walls 囗",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-四"
+      ]
+    },
+    {
+      "char": "岁",
+      "strokeData": "/hanzi/岁.json",
+      "strokeCount": 6,
+      "radical": "山",
+      "decomposition": "⿱山夕",
+      "etymology": null,
+      "words": [
+        "w-岁"
+      ]
+    },
+    {
+      "char": "他",
+      "strokeData": "/hanzi/他.json",
+      "strokeCount": 5,
+      "radical": "亻",
+      "decomposition": "⿰亻也",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "An additional, \"also\" 也  person 亻",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-他"
+      ]
+    },
+    {
+      "char": "她",
+      "strokeData": "/hanzi/她.json",
+      "strokeCount": 6,
+      "radical": "女",
+      "decomposition": "⿰女也",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A woman 女 beside you 也",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-她"
+      ]
+    },
+    {
+      "char": "太",
+      "strokeData": "/hanzi/太.json",
+      "strokeCount": 4,
+      "radical": "大",
+      "decomposition": "⿵大丶",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A giant 大 with a normal-sized man 丶 for scale",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-太"
+      ]
+    },
+    {
+      "char": "听",
+      "strokeData": "/hanzi/听.json",
+      "strokeCount": 7,
+      "radical": "口",
+      "decomposition": "⿰口斤",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Words 口 reaching an ear 斤",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-听"
+      ]
+    },
+    {
+      "char": "同",
+      "strokeData": "/hanzi/同.json",
+      "strokeCount": 6,
+      "radical": "口",
+      "decomposition": "⿵凡口",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Sharing a common 凡 tongue 口",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-同学"
+      ]
+    },
+    {
+      "char": "学",
+      "strokeData": "/hanzi/学.json",
+      "strokeCount": 8,
+      "radical": "子",
+      "decomposition": "⿱⿱⺍冖子",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A building 冖 where children 子 study; ⺍ provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-同学",
+        "w-学生",
+        "w-学习",
+        "w-学校"
+      ]
+    },
+    {
+      "char": "喂",
+      "strokeData": "/hanzi/喂.json",
+      "strokeCount": 12,
+      "radical": "口",
+      "decomposition": "⿰口畏",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mouth",
+        "semantic": "口",
+        "phonetic": "畏"
+      },
+      "words": [
+        "w-喂"
+      ]
+    },
+    {
+      "char": "我",
+      "strokeData": "/hanzi/我.json",
+      "strokeCount": 7,
+      "radical": "戈",
+      "decomposition": "⿰扌戈",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A hand 扌 holding a weapon 戈",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-我",
+        "w-我们"
+      ]
+    },
+    {
+      "char": "们",
+      "strokeData": "/hanzi/们.json",
+      "strokeCount": 5,
+      "radical": "亻",
+      "decomposition": "⿰亻门",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "people",
+        "semantic": "亻",
+        "phonetic": "门"
+      },
+      "words": [
+        "w-我们"
+      ]
+    },
+    {
+      "char": "五",
+      "strokeData": "/hanzi/五.json",
+      "strokeCount": 4,
+      "radical": "二",
+      "decomposition": "⿴二？",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Five elements (the cross with the extra stroke) between heaven 一 and earth 一 ",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-五"
+      ]
+    },
+    {
+      "char": "喜",
+      "strokeData": "/hanzi/喜.json",
+      "strokeCount": 12,
+      "radical": "口",
+      "decomposition": "⿱壴口",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Singing 口 and beating drums 壴",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-喜欢"
+      ]
+    },
+    {
+      "char": "欢",
+      "strokeData": "/hanzi/欢.json",
+      "strokeCount": 6,
+      "radical": "欠",
+      "decomposition": "⿰又欠",
+      "etymology": null,
+      "words": [
+        "w-喜欢"
+      ]
+    },
+    {
+      "char": "下",
+      "strokeData": "/hanzi/下.json",
+      "strokeCount": 3,
+      "radical": "一",
+      "decomposition": "⿱一卜",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "One stroke under another; compare 上 (above)",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-下",
+        "w-下午",
+        "w-下雨"
+      ]
+    },
+    {
+      "char": "雨",
+      "strokeData": "/hanzi/雨.json",
+      "strokeCount": 8,
+      "radical": "雨",
+      "decomposition": "⿻帀？",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Rain drops falling from a cloud 帀",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-下雨"
+      ]
+    },
+    {
+      "char": "先",
+      "strokeData": "/hanzi/先.json",
+      "strokeCount": 6,
+      "radical": "儿",
+      "decomposition": "⿱⿰？土儿",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Someone stepping 止 in front of another person 儿",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-先生"
+      ]
+    },
+    {
+      "char": "生",
+      "strokeData": "/hanzi/生.json",
+      "strokeCount": 5,
+      "radical": "生",
+      "decomposition": "⿻一土",
+      "etymology": {
+        "type": "ideographic",
+        "hint": " A shoot 屮 growing in the soil 土",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-先生",
+        "w-学生",
+        "w-医生"
+      ]
+    },
+    {
+      "char": "现",
+      "strokeData": "/hanzi/现.json",
+      "strokeCount": 8,
+      "radical": "王",
+      "decomposition": "⿰王见",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "To see 见 jade 王; 见 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-现在"
+      ]
+    },
+    {
+      "char": "在",
+      "strokeData": "/hanzi/在.json",
+      "strokeCount": 6,
+      "radical": "土",
+      "decomposition": "⿸才土",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "earth",
+        "semantic": "土",
+        "phonetic": "才"
+      },
+      "words": [
+        "w-现在",
+        "w-在"
+      ]
+    },
+    {
+      "char": "想",
+      "strokeData": "/hanzi/想.json",
+      "strokeCount": 13,
+      "radical": "心",
+      "decomposition": "⿱相心",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "mind",
+        "semantic": "心",
+        "phonetic": "相"
+      },
+      "words": [
+        "w-想"
+      ]
+    },
+    {
+      "char": "小",
+      "strokeData": "/hanzi/小.json",
+      "strokeCount": 3,
+      "radical": "小",
+      "decomposition": "⿻亅八",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Dividing 八 by a line 亅",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-小",
+        "w-小姐"
+      ]
+    },
+    {
+      "char": "姐",
+      "strokeData": "/hanzi/姐.json",
+      "strokeCount": 8,
+      "radical": "女",
+      "decomposition": "⿰女且",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "woman",
+        "semantic": "女",
+        "phonetic": "且"
+      },
+      "words": [
+        "w-小姐"
+      ]
+    },
+    {
+      "char": "些",
+      "strokeData": "/hanzi/些.json",
+      "strokeCount": 8,
+      "radical": "二",
+      "decomposition": "⿱此二",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "two",
+        "semantic": "二",
+        "phonetic": "此"
+      },
+      "words": [
+        "w-些"
+      ]
+    },
+    {
+      "char": "写",
+      "strokeData": "/hanzi/写.json",
+      "strokeCount": 5,
+      "radical": "冖",
+      "decomposition": "⿱冖与",
+      "etymology": null,
+      "words": [
+        "w-写"
+      ]
+    },
+    {
+      "char": "谢",
+      "strokeData": "/hanzi/谢.json",
+      "strokeCount": 12,
+      "radical": "讠",
+      "decomposition": "⿰讠射",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "speech",
+        "semantic": "讠",
+        "phonetic": "射"
+      },
+      "words": [
+        "w-谢谢"
+      ]
+    },
+    {
+      "char": "星",
+      "strokeData": "/hanzi/星.json",
+      "strokeCount": 9,
+      "radical": "日",
+      "decomposition": "⿱日生",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "sun",
+        "semantic": "日",
+        "phonetic": "生"
+      },
+      "words": [
+        "w-星期"
+      ]
+    },
+    {
+      "char": "期",
+      "strokeData": "/hanzi/期.json",
+      "strokeCount": 12,
+      "radical": "月",
+      "decomposition": "⿰其月",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "moon",
+        "semantic": "月",
+        "phonetic": "其"
+      },
+      "words": [
+        "w-星期"
+      ]
+    },
+    {
+      "char": "习",
+      "strokeData": "/hanzi/习.json",
+      "strokeCount": 3,
+      "radical": "冫",
+      "decomposition": "⿹？冫",
+      "etymology": null,
+      "words": [
+        "w-学习"
+      ]
+    },
+    {
+      "char": "校",
+      "strokeData": "/hanzi/校.json",
+      "strokeCount": 10,
+      "radical": "木",
+      "decomposition": "⿰木交",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "wood",
+        "semantic": "木",
+        "phonetic": "交"
+      },
+      "words": [
+        "w-学校"
+      ]
+    },
+    {
+      "char": "一",
+      "strokeData": "/hanzi/一.json",
+      "strokeCount": 1,
+      "radical": "一",
+      "decomposition": null,
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Represents heaven (天), earth (旦), or the number 1",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-一"
+      ]
+    },
+    {
+      "char": "衣",
+      "strokeData": "/hanzi/衣.json",
+      "strokeCount": 6,
+      "radical": "衣",
+      "decomposition": "⿱亠？",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A woman's dress",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-衣服"
+      ]
+    },
+    {
+      "char": "服",
+      "strokeData": "/hanzi/服.json",
+      "strokeCount": 8,
+      "radical": "月",
+      "decomposition": "⿰月⿸卩又",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A person 卩 putting on 又 a coat 月",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-衣服"
+      ]
+    },
+    {
+      "char": "医",
+      "strokeData": "/hanzi/医.json",
+      "strokeCount": 7,
+      "radical": "匸",
+      "decomposition": "⿷匸矢",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "arrow",
+        "semantic": "矢",
+        "phonetic": "匸"
+      },
+      "words": [
+        "w-医生",
+        "w-医院"
+      ]
+    },
+    {
+      "char": "院",
+      "strokeData": "/hanzi/院.json",
+      "strokeCount": 9,
+      "radical": "阝",
+      "decomposition": "⿰阝完",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "place",
+        "semantic": "阝",
+        "phonetic": "完"
+      },
+      "words": [
+        "w-医院"
+      ]
+    },
+    {
+      "char": "椅",
+      "strokeData": "/hanzi/椅.json",
+      "strokeCount": 12,
+      "radical": "木",
+      "decomposition": "⿰木奇",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "wood",
+        "semantic": "木",
+        "phonetic": "奇"
+      },
+      "words": [
+        "w-椅子"
+      ]
+    },
+    {
+      "char": "有",
+      "strokeData": "/hanzi/有.json",
+      "strokeCount": 6,
+      "radical": "月",
+      "decomposition": "⿸？月",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": null,
+        "semantic": null,
+        "phonetic": "月"
+      },
+      "words": [
+        "w-有"
+      ]
+    },
+    {
+      "char": "月",
+      "strokeData": "/hanzi/月.json",
+      "strokeCount": 4,
+      "radical": "月",
+      "decomposition": "⿵冂二",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "A crescent moon",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-月"
+      ]
+    },
+    {
+      "char": "再",
+      "strokeData": "/hanzi/再.json",
+      "strokeCount": 6,
+      "radical": "冂",
+      "decomposition": "⿱一冉",
+      "etymology": {
+        "type": "pictographic",
+        "hint": "Two fish 冉 caught on a line 一",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-再见"
+      ]
+    },
+    {
+      "char": "怎",
+      "strokeData": "/hanzi/怎.json",
+      "strokeCount": 9,
+      "radical": "心",
+      "decomposition": "⿱乍心",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "heart",
+        "semantic": "心",
+        "phonetic": "乍"
+      },
+      "words": [
+        "w-怎么",
+        "w-怎么样"
+      ]
+    },
+    {
+      "char": "样",
+      "strokeData": "/hanzi/样.json",
+      "strokeCount": 10,
+      "radical": "木",
+      "decomposition": "⿰木羊",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "tree",
+        "semantic": "木",
+        "phonetic": "羊"
+      },
+      "words": [
+        "w-怎么样"
+      ]
+    },
+    {
+      "char": "这",
+      "strokeData": "/hanzi/这.json",
+      "strokeCount": 7,
+      "radical": "辶",
+      "decomposition": "⿺辶文",
+      "etymology": null,
+      "words": [
+        "w-这"
+      ]
+    },
+    {
+      "char": "中",
+      "strokeData": "/hanzi/中.json",
+      "strokeCount": 4,
+      "radical": "丨",
+      "decomposition": "⿻口丨",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A line 丨 through the center of a box 口",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-中国",
+        "w-中午"
+      ]
+    },
+    {
+      "char": "国",
+      "strokeData": "/hanzi/国.json",
+      "strokeCount": 8,
+      "radical": "囗",
+      "decomposition": "⿴囗玉",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Treasure 玉 within a country's borders 囗",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-中国"
+      ]
+    },
+    {
+      "char": "住",
+      "strokeData": "/hanzi/住.json",
+      "strokeCount": 7,
+      "radical": "亻",
+      "decomposition": "⿰亻主",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "A person 亻 who hosts 主; 主 also provides the pronunciation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-住"
+      ]
+    },
+    {
+      "char": "桌",
+      "strokeData": "/hanzi/桌.json",
+      "strokeCount": 10,
+      "radical": "木",
+      "decomposition": "⿱卓木",
+      "etymology": null,
+      "words": [
+        "w-桌子"
+      ]
+    },
+    {
+      "char": "昨",
+      "strokeData": "/hanzi/昨.json",
+      "strokeCount": 9,
+      "radical": "日",
+      "decomposition": "⿰日乍",
+      "etymology": {
+        "type": "pictophonetic",
+        "hint": "day",
+        "semantic": "日",
+        "phonetic": "乍"
+      },
+      "words": [
+        "w-昨天"
+      ]
+    },
+    {
+      "char": "坐",
+      "strokeData": "/hanzi/坐.json",
+      "strokeCount": 7,
+      "radical": "土",
+      "decomposition": "⿻从土",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Two people 从 sitting on the ground 土",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-坐"
+      ]
+    },
+    {
+      "char": "做",
+      "strokeData": "/hanzi/做.json",
+      "strokeCount": 11,
+      "radical": "亻",
+      "decomposition": "⿰亻故",
+      "etymology": {
+        "type": "ideographic",
+        "hint": "Someone 亻 who causes things to happen 故; 故 also provides the pronuncation",
+        "semantic": null,
+        "phonetic": null
+      },
+      "words": [
+        "w-做"
+      ]
+    }
+  ]
+}

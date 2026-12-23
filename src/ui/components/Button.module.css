@@ -1,0 +1,135 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--target-primary);
+  min-width: var(--target-primary);
+  padding: 10px var(--space-5);
+  border-radius: var(--radius-control);
+  border: var(--border-w-strong) solid transparent;
+  font-family: var(--font-ui);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-md);
+  line-height: var(--leading-ui);
+  text-align: center;
+  text-decoration: none;
+  /* Wrap between words; break inside a word only when one word alone is wider than the button
+     (never "tiế/p the/o" at large text sizes). */
+  overflow-wrap: break-word;
+  hyphens: manual;
+  cursor: pointer;
+  transition:
+    transform var(--dur-instant) var(--ease-standard),
+    background-color var(--dur-quick) var(--ease-standard),
+    border-color var(--dur-quick) var(--ease-standard);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.label {
+  min-width: 0;
+}
+
+.primary {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+}
+
+.secondary {
+  background: transparent;
+  color: var(--c-ink);
+  border-color: var(--c-ink);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--c-sheet);
+}
+
+/* Tool button while active (Write): ink-filled like primary. */
+.secondary[aria-pressed='true'] {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+}
+
+.quiet {
+  min-height: var(--target-min);
+  min-width: 0;
+  padding: 0 var(--space-2);
+  background: none;
+  border: 0;
+  font-weight: var(--weight-regular);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--c-ink);
+}
+
+.danger {
+  background: var(--c-wrong);
+  color: var(--c-on-ink);
+}
+
+.block {
+  display: flex;
+  width: 100%;
+}
+
+.sm {
+  padding: var(--space-2);
+  font-size: var(--text-sm);
+  gap: var(--space-1);
+}
+
+.keyHint {
+  display: none;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-regular);
+  opacity: 0.8;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .keyHint {
+    display: inline;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn:active:not(:disabled) {
+    transform: none;
+  }
+}
+
+.iconBtn {
+  width: var(--target-min);
+  height: var(--target-min);
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  border: 0;
+  color: var(--c-ink);
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+
+.iconBtn:hover {
+  background: var(--c-sunk);
+}
+
+.iconBtn:active {
+  transform: scale(0.94);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .iconBtn:active {
+    transform: none;
+  }
+}

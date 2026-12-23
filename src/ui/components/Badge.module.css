@@ -1,0 +1,42 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.due {
+  background: var(--c-due-bg);
+  color: var(--c-due);
+}
+
+.new {
+  background: var(--c-new-bg);
+  color: var(--c-new);
+}
+
+.learning {
+  background: var(--c-learning-bg);
+  color: var(--c-learning);
+}
+
+.known {
+  background: var(--c-known-bg);
+  color: var(--c-known);
+}
+
+.neutral {
+  padding: 2px 0;
+  color: var(--c-ink-3);
+}

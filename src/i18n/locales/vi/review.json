@@ -1,0 +1,42 @@
+{
+  "heading": "Ôn tập",
+  "exit": "Kết thúc lượt ôn (các từ đã chấm vẫn được lưu)",
+  "progress": "{{current}}/{{total}}",
+  "toRepeat_other": "{{count}} từ cần ôn lại",
+  "playPrompt": "Nghe từ",
+  "playAgain": "Nghe lại",
+  "cantListen": "Không nghe được lúc này — bỏ qua",
+  "interval": {
+    "minute_other": "{{n}} phút",
+    "hour_other": "{{n}} giờ",
+    "day_other": "{{n}} ngày",
+    "month_other": "{{n}} tháng",
+    "year_other": "{{n}} năm"
+  },
+  "summary": {
+    "title": "Đã ôn xong",
+    "result": "Đã ôn {{reviewed}} từ, nhớ được {{recalled}} từ",
+    "skipped_other": "Bỏ qua {{count}} từ — vẫn được giữ trong lịch ôn.",
+    "next": "Lượt ôn tiếp theo: {{when}}",
+    "more": "Ôn thêm {{count}} từ",
+    "backToToday": "Về trang Hôm nay"
+  },
+  "empty": {
+    "title": "Hiện chưa có từ nào cần ôn",
+    "next": "Lượt ôn tiếp theo: {{when}}.",
+    "noCards": "Từ bạn học trong các bài sẽ quay lại đây khi đến lúc ôn.",
+    "backToToday": "Về trang Hôm nay"
+  },
+  "error": {
+    "title": "Không thể tiếp tục lượt ôn này",
+    "body": "Mọi từ bạn đã chấm đều đã được lưu. Hãy về trang Hôm nay và thử lại.",
+    "backToToday": "Về trang Hôm nay"
+  },
+  "ambiguity": {
+    "sharedSound_other": "Có {{count}} từ trong khoá học phát âm giống hệt nhau. Nhớ ra từ nào trong số đó cũng tính là đúng.",
+    "allCount": "Từ nào dưới đây cũng đúng:",
+    "fromLesson": "trong {{lesson}}",
+    "sameMeaning_other": "Các từ khác trong khoá học có cùng nghĩa hiển thị:",
+    "taughtIn": "({{lesson}})"
+  }
+}

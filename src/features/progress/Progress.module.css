@@ -1,0 +1,67 @@
+/* Progress (design.md §6 "/progress"). The sheet, legend, tiles and seal come from the design
+   system; this file only lays them out. */
+
+.sheetCard {
+  padding: var(--space-5) var(--space-4);
+  background: var(--c-sheet);
+  border: var(--border-w) solid var(--c-rule);
+  border-radius: var(--radius-sheet);
+}
+
+@media (min-width: 840px) {
+  .sheetCard {
+    padding: var(--space-6);
+  }
+}
+
+.pct {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-2);
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+
+.pctNumber {
+  font-size: var(--text-3xl);
+}
+
+.pctOf {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+}
+
+.sub {
+  margin-top: var(--space-1);
+  font-size: var(--text-md);
+  line-height: var(--leading-ui);
+  color: var(--c-ink-2);
+}
+
+.sheet {
+  margin: var(--space-4) 0 var(--space-3);
+}
+
+.firstRun {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  border-top: var(--border-w) solid var(--c-rule);
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  line-height: var(--leading-body);
+}
+
+.stats {
+  margin-top: var(--space-4);
+}
+
+/* Each tile sits in a test-hook wrapper; the wrapper passes the grid cell's height through. */
+.statCell {
+  display: grid;
+  min-width: 0;
+}

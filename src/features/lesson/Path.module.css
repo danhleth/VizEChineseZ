@@ -1,0 +1,28 @@
+/* Learn path (design.md §6 "/learn"). Rows, seals and squares come from the design system. */
+
+.stage + .stage {
+  margin-top: var(--space-6);
+}
+
+.stage > div:first-child {
+  margin-bottom: var(--space-1);
+}
+
+.preview {
+  display: block;
+  color: var(--c-ink-2);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  word-spacing: 0.25em;
+  overflow-wrap: anywhere;
+}
+
+.credits {
+  margin-top: var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.credits a {
+  color: inherit;
+}

@@ -1,0 +1,142 @@
+/* Settings (design.md §6 "/settings"; prototype.html "Settings" section). Layout only: groups,
+   rows, controls, dialogs and toasts come from the design system. */
+
+.quiet {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+  line-height: 1.5;
+}
+
+.quiet:first-of-type {
+  margin-top: 0;
+}
+
+.actions {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+@media (min-width: 840px) {
+  .actions {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* The file input stays in the DOM (the picker needs it) but is never seen or tabbed to;
+   the "Restore from a file" button opens it. */
+.fileInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ok,
+.nudge,
+.error,
+.notice {
+  display: flex;
+  gap: var(--space-2);
+  align-items: flex-start;
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.ok > svg,
+.nudge > svg,
+.error > svg,
+.notice > svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.ok {
+  color: var(--c-correct);
+}
+
+/* A gentle suggestion, not a warning: due-colour rule, no fill. */
+.nudge {
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-3);
+  border-left: 3px solid var(--c-due);
+  background: var(--c-sheet);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  color: var(--c-ink);
+}
+
+.nudge > svg {
+  color: var(--c-due);
+}
+
+.error,
+.notice {
+  padding: var(--space-3);
+  border: var(--border-w) solid var(--c-wrong);
+  border-radius: var(--radius-control);
+  background: var(--c-wrong-bg);
+  color: var(--c-ink);
+}
+
+.notice {
+  margin: 0 0 var(--space-5);
+}
+
+.rate {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.sample {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.sampleText {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.sampleHanzi {
+  font-family: var(--font-hanzi);
+  font-size: var(--hz-inline);
+  color: var(--c-ink);
+}
+
+.dialogMeta {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.creditsRow {
+  margin-top: calc(-1 * var(--space-3));
+}
+
+/* Daily study time: the control, then every choice described; the chosen one stands out. */
+.studyTime {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.studyOptions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+  color: var(--c-ink-2);
+  font-size: var(--text-sm);
+}
+
+.studyChosen {
+  color: var(--c-ink);
+  font-weight: 600;
+}

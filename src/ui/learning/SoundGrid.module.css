@@ -1,0 +1,155 @@
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.groupTitle {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--c-ink-2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+@media (min-width: 840px) {
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.tile {
+  position: relative;
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: var(--space-2) var(--space-1);
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  border: var(--border-w) solid var(--c-rule);
+  border-radius: var(--radius-control);
+  transition:
+    background-color var(--dur-quick) var(--ease-standard),
+    transform var(--dur-instant) var(--ease-standard);
+}
+
+.tile:hover {
+  border-color: var(--c-rule-strong);
+}
+
+.tile:active {
+  transform: scale(0.97);
+}
+
+.label {
+  font-family: var(--font-pinyin);
+  font-size: var(--text-2xl);
+  line-height: 1.25;
+}
+
+.example {
+  font-family: var(--font-pinyin);
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+  color: var(--c-ink-2);
+}
+
+.playing {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+  border-color: var(--c-ink);
+}
+
+.playing .example {
+  color: var(--c-on-ink);
+}
+
+.unavailable {
+  border-style: dashed;
+  border-color: var(--c-rule-strong);
+  color: var(--c-ink-3);
+}
+
+.dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--c-ink);
+}
+
+.playing .dot {
+  background: var(--c-on-ink);
+}
+
+.bars {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  display: flex;
+  gap: 2px;
+  align-items: flex-end;
+  height: 12px;
+}
+
+.bars i {
+  width: 2px;
+  height: 100%;
+  background: currentColor;
+  border-radius: 1px;
+  animation: bar 900ms var(--ease-standard) infinite alternate;
+}
+
+.bars i:nth-child(2) {
+  animation-delay: -300ms;
+}
+
+.bars i:nth-child(3) {
+  animation-delay: -600ms;
+}
+
+@keyframes bar {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bars i {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+
+  .tile:active {
+    transform: none;
+  }
+}
+
+.hint {
+  min-height: 4.5rem;
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--c-sunk);
+  border-radius: var(--radius-control);
+  font-family: var(--font-gloss);
+  font-size: var(--text-md);
+  line-height: var(--leading-body);
+  color: var(--c-ink);
+}
+
+.hint:empty {
+  visibility: hidden;
+}

@@ -1,0 +1,96 @@
+.seal {
+  --size: 48px;
+  width: var(--size);
+  height: var(--size);
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--radius-seal);
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: calc(var(--size) * 0.44);
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+  transform: rotate(-3deg);
+}
+
+.sm {
+  --size: 36px;
+  font-size: var(--text-lg);
+}
+
+.md {
+  --size: 48px;
+  font-size: var(--text-xl);
+}
+
+.lg {
+  --size: 52px;
+  font-size: var(--text-2xl);
+}
+
+.xl {
+  --size: 96px;
+  font-size: var(--text-4xl);
+}
+
+.filled {
+  background: var(--c-seal);
+  color: var(--c-on-seal);
+  /* the carved inner hairline */
+  box-shadow:
+    inset 0 0 0 3px var(--c-seal),
+    inset 0 0 0 4.5px var(--c-on-seal);
+}
+
+.xl.filled {
+  box-shadow:
+    inset 0 0 0 6px var(--c-seal),
+    inset 0 0 0 8px var(--c-on-seal);
+}
+
+.pending {
+  background: transparent;
+  color: var(--c-seal-ink);
+  box-shadow:
+    inset 0 0 0 2px var(--c-seal-ink),
+    inset 0 0 0 5px transparent,
+    inset 0 0 0 6px var(--c-seal-ink);
+}
+
+.empty {
+  background: transparent;
+  color: var(--c-ink-3);
+  border: 2px dashed var(--c-rule-strong);
+  transform: none;
+}
+
+/* A hanzi on a seal: brush Kai, regular weight (lang="zh-Hans" is set on the element). */
+.hz {
+  font-family: var(--font-hanzi-kai);
+  font-weight: var(--weight-regular);
+}
+
+.stamp {
+  animation: stamp var(--dur-stamp) var(--ease-stamp) both;
+}
+
+@keyframes stamp {
+  from {
+    transform: scale(1.25) rotate(-8deg);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  to {
+    transform: scale(1) rotate(-3deg);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp {
+    animation: none;
+  }
+}

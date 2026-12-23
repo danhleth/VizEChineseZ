@@ -1,0 +1,49 @@
+.card {
+  padding: var(--space-5) var(--space-4);
+}
+
+.direction {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.zone {
+  margin-top: var(--space-5);
+  padding-top: var(--space-5);
+  border-top: var(--border-w) dashed var(--c-rule-strong);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  animation: reveal-in var(--dur-base) var(--ease-enter);
+}
+
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-2xl);
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--distance-sheet) / 2));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

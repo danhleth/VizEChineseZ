@@ -1,0 +1,92 @@
+.cell {
+  --cell: var(--hz-cell-2);
+  --cap: 42vw;
+  position: relative;
+  flex: none;
+  display: block;
+  width: min(var(--cell), var(--cap));
+  height: min(var(--cell), var(--cap));
+  color: var(--c-ink);
+  background-color: var(--c-sheet);
+  border: var(--border-w-strong) solid var(--c-grid-strong);
+  border-radius: var(--radius-cell);
+  /* the dashed 田 cross */
+  background-image:
+    repeating-linear-gradient(to bottom, var(--c-grid) 0 6px, transparent 6px 11px),
+    repeating-linear-gradient(to right, var(--c-grid) 0 6px, transparent 6px 11px);
+  background-size:
+    1px 100%,
+    100% 1px;
+  background-position: center, center;
+  background-repeat: no-repeat;
+}
+
+.s1 {
+  --cell: var(--hz-cell-1);
+}
+
+.s2 {
+  --cell: var(--hz-cell-2);
+}
+
+.s3 {
+  --cell: var(--hz-cell-3);
+  --cap: 26vw;
+}
+
+.s4 {
+  --cell: var(--hz-cell-4);
+  --cap: 20vw;
+}
+
+.squiz {
+  --cell: var(--hz-cell-quiz);
+}
+
+.sfirst {
+  --cell: 7.5rem;
+}
+
+.svg {
+  position: absolute;
+  inset: 7%;
+  width: 86%;
+  height: 86%;
+  fill: currentColor;
+}
+
+/* Kai text when stroke data is missing or still loading: same box, so no layout shift. */
+.fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-hanzi-kai);
+  font-size: calc(min(var(--cell), var(--cap)) * 0.78);
+  line-height: 1;
+}
+
+.loading {
+  opacity: 0.35;
+}
+
+/* Mini: system hanzi, 1 px frame, finer dashes. */
+.mini {
+  --cell: var(--hz-cell-mini);
+  --cap: var(--cell);
+  display: grid;
+  place-items: center;
+  border-width: var(--border-w);
+  background-image:
+    repeating-linear-gradient(to bottom, var(--c-grid) 0 3px, transparent 3px 6px),
+    repeating-linear-gradient(to right, var(--c-grid) 0 3px, transparent 3px 6px);
+}
+
+.slink {
+  --cell: 48px;
+}
+
+.miniText {
+  font-size: calc(var(--cell) * 0.62);
+  line-height: 1;
+}

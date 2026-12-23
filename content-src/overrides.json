@@ -1,0 +1,1439 @@
+{
+  "$comment": "Deliberate choices and corrections applied on top of the source data. forms: which reading (CC-CEDICT entry) of a multi-reading word is the HSK 1 word. words.*.en/vi.select: senses picked verbatim from the source entry (provenance unchanged). words.*.en/vi.text: team-written replacement (provenance becomes \"authored\"). words.*.pinyin: pinyin as taught. Every entry carries a reason. examples.prefer: per word, Tatoeba ids shown first (each must still pass every sentence filter), with the reason.",
+  "forms": {
+    "吃": {
+      "numeric": "chi1",
+      "traditional": "吃",
+      "reason": "喫 is a variant-character entry; 吃 is the standard form."
+    },
+    "大": {
+      "numeric": "da4",
+      "traditional": "大",
+      "reason": "HSK 1 大 is dà 'big'; dài only occurs in 大夫."
+    },
+    "的": {
+      "numeric": "de5",
+      "traditional": "的",
+      "reason": "HSK 1 的 is the structural particle de."
+    },
+    "东西": {
+      "numeric": "dong1 xi5",
+      "traditional": "東西",
+      "reason": "HSK 1 东西 is dōngxi 'thing'; dōngxī is 'east and west'."
+    },
+    "都": {
+      "numeric": "dou1",
+      "traditional": "都",
+      "reason": "HSK 1 都 is the adverb dōu 'all, both'; dū is 'capital city'."
+    },
+    "读": {
+      "numeric": "du2",
+      "traditional": "讀",
+      "reason": "HSK 1 读 is dú 'to read'; dòu is a rare literary reading."
+    },
+    "多少": {
+      "numeric": "duo1 shao5",
+      "traditional": "多少",
+      "reason": "HSK 1 多少 is the question word duōshao 'how many/how much'."
+    },
+    "个": {
+      "numeric": "ge4",
+      "traditional": "個",
+      "reason": "HSK 1 个 is the general measure word gè; gě only occurs in 自个儿."
+    },
+    "好": {
+      "numeric": "hao3",
+      "traditional": "好",
+      "reason": "HSK 1 好 is hǎo 'good'; hào 'to be fond of' is not HSK 1."
+    },
+    "喝": {
+      "numeric": "he1",
+      "traditional": "喝",
+      "reason": "HSK 1 喝 is hē 'to drink'."
+    },
+    "和": {
+      "numeric": "he2",
+      "traditional": "和",
+      "reason": "HSK 1 和 is the conjunction hé 'and' (lower-case entry, not the surname or variant forms)."
+    },
+    "回": {
+      "numeric": "hui2",
+      "traditional": "回",
+      "reason": "回 (not 迴/逥) is the entry for 'to go back'."
+    },
+    "会": {
+      "numeric": "hui4",
+      "traditional": "會",
+      "reason": "HSK 1 会 is huì 'can, know how to'; kuài is 'accounting'."
+    },
+    "几": {
+      "numeric": "ji3",
+      "traditional": "幾",
+      "reason": "HSK 1 几 is jǐ 'how many'; jī readings mean 'small table' / 'almost'."
+    },
+    "家": {
+      "numeric": "jia1",
+      "traditional": "家",
+      "reason": "家 (not 傢) is the entry for 'home, family'."
+    },
+    "叫": {
+      "numeric": "jiao4",
+      "traditional": "叫",
+      "reason": "叫 is the standard form; 呌 is a variant entry."
+    },
+    "看": {
+      "numeric": "kan4",
+      "traditional": "看",
+      "reason": "HSK 1 看 is kàn 'to look, watch, read'; kān is 'to look after'."
+    },
+    "了": {
+      "numeric": "le5",
+      "traditional": "了",
+      "reason": "HSK 1 了 is the particle le; liǎo is not HSK 1."
+    },
+    "冷": {
+      "numeric": "leng3",
+      "traditional": "冷",
+      "reason": "Lower-case lěng 'cold', not the surname entry."
+    },
+    "里": {
+      "numeric": "li3",
+      "traditional": "裡",
+      "reason": "HSK 1 里 is 'inside' (traditional 裡); the 里 entries are the surname and the unit of length."
+    },
+    "吗": {
+      "numeric": "ma5",
+      "traditional": "嗎",
+      "reason": "HSK 1 吗 is the question particle ma."
+    },
+    "没": {
+      "numeric": "mei2",
+      "traditional": "沒",
+      "reason": "HSK 1 没 is méi 'not (have)'; mò is literary 'to drown'."
+    },
+    "哪": {
+      "numeric": "na3",
+      "traditional": "哪",
+      "reason": "HSK 1 哪 is nǎ 'which'; něi is a colloquial variant pronunciation, na/né are particles or names."
+    },
+    "那": {
+      "numeric": "na4",
+      "traditional": "那",
+      "reason": "HSK 1 那 is nà 'that'."
+    },
+    "呢": {
+      "numeric": "ne5",
+      "traditional": "呢",
+      "reason": "HSK 1 呢 is the particle ne; ní is 'woollen cloth'."
+    },
+    "能": {
+      "numeric": "neng2",
+      "traditional": "能",
+      "reason": "Lower-case néng 'can', not the surname entry."
+    },
+    "你": {
+      "numeric": "ni3",
+      "traditional": "你",
+      "reason": "你 is the mainland form; 妳 is a Taiwan-only feminine variant."
+    },
+    "年": {
+      "numeric": "nian2",
+      "traditional": "年",
+      "reason": "Lower-case nián 'year', not the surname or the variant 秊."
+    },
+    "钱": {
+      "numeric": "qian2",
+      "traditional": "錢",
+      "reason": "Lower-case qián 'money', not the surname entry."
+    },
+    "日": {
+      "numeric": "ri4",
+      "traditional": "日",
+      "reason": "Lower-case rì 'day, sun', not the abbreviation for Japan."
+    },
+    "三": {
+      "numeric": "san1",
+      "traditional": "三",
+      "reason": "Lower-case sān 'three', not the surname entry."
+    },
+    "上": {
+      "numeric": "shang4",
+      "traditional": "上",
+      "reason": "HSK 1 上 is shàng; shǎng only occurs in 上声."
+    },
+    "少": {
+      "numeric": "shao3",
+      "traditional": "少",
+      "reason": "HSK 1 少 is shǎo 'few, little'; shào is 'young'."
+    },
+    "是": {
+      "numeric": "shi4",
+      "traditional": "是",
+      "reason": "是 is the standard form; 昰 is a variant entry."
+    },
+    "书": {
+      "numeric": "shu1",
+      "traditional": "書",
+      "reason": "Lower-case shū 'book', not the abbreviation entry."
+    },
+    "水": {
+      "numeric": "shui3",
+      "traditional": "水",
+      "reason": "Lower-case shuǐ 'water', not the surname entry."
+    },
+    "岁": {
+      "numeric": "sui4",
+      "traditional": "歲",
+      "reason": "歲 is the standard traditional form; 嵗 is a variant entry."
+    },
+    "听": {
+      "numeric": "ting1",
+      "traditional": "聽",
+      "reason": "HSK 1 听 is tīng 'to listen'; yǐn is an archaic reading of 听."
+    },
+    "喂": {
+      "numeric": "wei2",
+      "traditional": "喂",
+      "reason": "Gloss taken from the CC-CEDICT entry that carries the telephone 'hello' sense (filed under wéi). The taught reading is set to wèi in words.喂.pinyin."
+    },
+    "怎么": {
+      "numeric": "zen3 me5",
+      "traditional": "怎麼",
+      "reason": "怎麼 is the standard traditional form; 怎麽 is a variant entry."
+    },
+    "坐": {
+      "numeric": "zuo4",
+      "traditional": "坐",
+      "reason": "Lower-case zuò 'to sit', not the surname entry."
+    }
+  },
+  "words": {
+    "不客气": {
+      "pinyin": {
+        "pinyin": "bú kèqi",
+        "pinyinNumeric": "bu2 ke4 qi5",
+        "reason": "Taught with the tone change of 不 before a fourth tone (bù → bú), as in standard textbooks; source has citation tone bù kè qi."
+      },
+      "vi": {
+        "select": [
+          "không có chi"
+        ],
+        "reason": "Drop the literal 'đừng nhắc đến' (calque of 'don't mention it')."
+      }
+    },
+    "打电话": {
+      "pinyin": {
+        "pinyin": "dǎ diànhuà",
+        "pinyinNumeric": "da3 dian4 hua4",
+        "reason": "Verb + object phrase: written as two words (dǎ diànhuà) per Hanyu Pinyin orthography."
+      }
+    },
+    "下雨": {
+      "pinyin": {
+        "pinyin": "xià yǔ",
+        "pinyinNumeric": "xia4 yu3",
+        "reason": "Verb + object phrase: written as two words (xià yǔ) per Hanyu Pinyin orthography."
+      }
+    },
+    "本": {
+      "en": {
+        "trim": [
+          "classifier for books"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "lượng từ cho sách"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "菜": {
+      "vi": {
+        "select": [
+          "món ăn",
+          "rau"
+        ],
+        "reason": "Order to match the English (dish first)."
+      },
+      "en": {
+        "trim": [
+          "dish",
+          "vegetable"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop '(type of food)'."
+      }
+    },
+    "猫": {
+      "en": {
+        "select": [
+          "cat"
+        ],
+        "reason": "Drop the slang sense 'modem'."
+      },
+      "vi": {
+        "select": [
+          "mèo"
+        ],
+        "reason": "Drop the slang sense 'modem'."
+      }
+    },
+    "出租车": {
+      "vi": {
+        "select": [
+          "taxi"
+        ],
+        "reason": "Drop the Taiwan-only sense 'rental car'."
+      }
+    },
+    "点": {
+      "en": {
+        "select": [
+          "o'clock",
+          "point",
+          "dot"
+        ],
+        "reason": "HSK 1 uses 点 mainly for clock time (几点)."
+      },
+      "vi": {
+        "text": [
+          "giờ (mấy giờ)",
+          "một chút (trong 一点儿)",
+          "điểm, chấm"
+        ],
+        "reason": "CVDICT renders 'o'clock' as 'chấm giờ', which is not Vietnamese; the HSK 1 senses are clock time and 一点儿 'a little'."
+      }
+    },
+    "读": {
+      "en": {
+        "select": [
+          "to read",
+          "to read aloud"
+        ],
+        "reason": "Put the general sense 'to read' first."
+      },
+      "vi": {
+        "select": [
+          "đọc",
+          "đọc to"
+        ],
+        "reason": "Put the general sense first."
+      }
+    },
+    "对不起": {
+      "vi": {
+        "trim": [
+          "xin lỗi",
+          "xin thứ lỗi"
+        ],
+        "reason": "Lower-case gloss like the others: drop 'Tôi' from 'Tôi xin lỗi'; deletion-only trim."
+      }
+    },
+    "多": {
+      "vi": {
+        "select": [
+          "nhiều"
+        ],
+        "reason": "Drop 'quá nhiều; dư thừa' (too many), not the basic sense."
+      }
+    },
+    "工作": {
+      "en": {
+        "select": [
+          "to work",
+          "job"
+        ],
+        "reason": "Basic senses: to work; job."
+      },
+      "vi": {
+        "select": [
+          "làm việc",
+          "công việc"
+        ],
+        "reason": "Basic senses: to work; job."
+      }
+    },
+    "汉语": {
+      "vi": {
+        "text": [
+          "tiếng Trung",
+          "tiếng Hán"
+        ],
+        "reason": "CVDICT 'Ngôn ngữ tiếng Trung' is redundant; natural Vietnamese is 'tiếng Trung' / 'tiếng Hán' (Hán ngữ)."
+      }
+    },
+    "和": {
+      "en": {
+        "select": [
+          "(joining two nouns) and",
+          "together with"
+        ],
+        "reason": "Drop the Taiwan pronunciation note."
+      },
+      "vi": {
+        "select": [
+          "(nối hai danh từ) và",
+          "cùng với"
+        ],
+        "reason": "Drop the Taiwan pronunciation note."
+      }
+    },
+    "很": {
+      "en": {
+        "select": [
+          "very",
+          "quite"
+        ],
+        "reason": "Replace the grammatical label '(adverb of degree)' with the meaning."
+      },
+      "vi": {
+        "select": [
+          "rất",
+          "khá"
+        ],
+        "reason": "Replace the grammatical label with the meaning."
+      }
+    },
+    "后面": {
+      "en": {
+        "select": [
+          "behind",
+          "at the back"
+        ],
+        "reason": "Locative sense used in HSK 1."
+      },
+      "vi": {
+        "select": [
+          "phía sau",
+          "đằng sau"
+        ],
+        "reason": "Locative sense used in HSK 1."
+      }
+    },
+    "回": {
+      "en": {
+        "select": [
+          "to go back",
+          "to return"
+        ],
+        "reason": "Drop the first sense 'to circle'; HSK 1 回 is to return (回家)."
+      },
+      "vi": {
+        "select": [
+          "trở về",
+          "quay lại"
+        ],
+        "reason": "HSK 1 回 is to return (回家)."
+      }
+    },
+    "几": {
+      "en": {
+        "text": [
+          "how many? (small numbers)",
+          "several",
+          "a few"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'how many' is also 多少; 几 asks about small numbers (usually under ten)."
+      },
+      "vi": {
+        "select": [
+          "mấy",
+          "vài"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'bao nhiêu' is 多少; 几 is 'mấy' (small numbers)."
+      }
+    },
+    "叫": {
+      "en": {
+        "select": [
+          "to be called",
+          "to call"
+        ],
+        "reason": "HSK 1 use is 我叫… 'my name is …'."
+      },
+      "vi": {
+        "text": [
+          "tên là",
+          "gọi",
+          "kêu"
+        ],
+        "reason": "CVDICT has only 'được gọi' for the naming sense; natural Vietnamese for 我叫… is 'tôi tên là …'."
+      }
+    },
+    "今天": {
+      "en": {
+        "select": [
+          "today"
+        ],
+        "reason": "Drop 'at the present'."
+      },
+      "vi": {
+        "select": [
+          "hôm nay"
+        ],
+        "reason": "Drop 'thời điểm hiện tại; bây giờ'."
+      }
+    },
+    "开": {
+      "en": {
+        "trim": [
+          "to open",
+          "to turn on"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "mở",
+          "bật"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "块": {
+      "en": {
+        "trim": [
+          "classifier for money",
+          "piece"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "lượng từ cho tiền",
+          "miếng"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "来": {
+      "en": {
+        "select": [
+          "to come"
+        ],
+        "reason": "Basic sense only."
+      },
+      "vi": {
+        "select": [
+          "đến"
+        ],
+        "reason": "Basic sense only."
+      }
+    },
+    "里": {
+      "en": {
+        "select": [
+          "inside",
+          "interior"
+        ],
+        "reason": "Locative sense; drop 'lining'."
+      },
+      "vi": {
+        "select": [
+          "bên trong",
+          "phía trong"
+        ],
+        "reason": "Locative sense; drop 'lót' (lining)."
+      }
+    },
+    "妈妈": {
+      "en": {
+        "select": [
+          "mother",
+          "mama"
+        ],
+        "reason": "Add the plain sense 'mother'."
+      }
+    },
+    "米饭": {
+      "vi": {
+        "trim": [
+          "cơm"
+        ],
+        "reason": "CVDICT '(cơm) đã nấu' is a word-for-word rendering of '(cooked) rice'; the Vietnamese word is 'cơm'. (Deletion-only from the source sense, so it keeps the dataset's provenance.)"
+      }
+    },
+    "哪": {
+      "en": {
+        "select": [
+          "which"
+        ],
+        "reason": "HSK 1 哪 is 'which'; 'how' is literary."
+      },
+      "vi": {
+        "select": [
+          "cái nào"
+        ],
+        "reason": "HSK 1 哪 is 'which'."
+      }
+    },
+    "那": {
+      "en": {
+        "trim": [
+          "that",
+          "then"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "đó",
+          "vậy thì"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "呢": {
+      "en": {
+        "text": [
+          "(particle) what about …?",
+          "(particle) where is …?"
+        ],
+        "reason": "Source senses are long grammatical descriptions; shortened to the two HSK 1 uses."
+      },
+      "vi": {
+        "text": [
+          "(trợ từ) còn … thì sao?",
+          "(trợ từ) … đâu rồi?"
+        ],
+        "reason": "CVDICT senses are long descriptions; shortened to the two HSK 1 uses."
+      }
+    },
+    "钱": {
+      "en": {
+        "select": [
+          "money"
+        ],
+        "reason": "Drop 'coin'."
+      },
+      "vi": {
+        "select": [
+          "tiền"
+        ],
+        "reason": "Drop 'tiền xu'."
+      }
+    },
+    "请": {
+      "en": {
+        "trim": [
+          "please",
+          "to invite",
+          "to treat (to a meal)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "xin",
+          "mời"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "热": {
+      "en": {
+        "trim": [
+          "hot",
+          "heat"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "nóng"
+        ],
+        "reason": "'nhiệt' (heat, a technical Sino-Vietnamese word) is not how a learner would say 热 'hot'; deletion-only trim of 'nóng (thời tiết)'."
+      }
+    },
+    "认识": {
+      "vi": {
+        "text": [
+          "quen biết",
+          "nhận ra"
+        ],
+        "reason": "M-7 near-synonym: plain 'biết' was close to 会 'biết (làm gì)' one lesson earlier; 认识 is knowing a person ('quen biết'). CVDICT has no 'quen biết'."
+      }
+    },
+    "日": {
+      "en": {
+        "select": [
+          "day",
+          "date, day of the month",
+          "sun"
+        ],
+        "reason": "HSK 1 日 is mainly the date (…月…日)."
+      },
+      "vi": {
+        "select": [
+          "ngày",
+          "mặt trời"
+        ],
+        "reason": "HSK 1 日 is mainly the date."
+      }
+    },
+    "上": {
+      "en": {
+        "select": [
+          "above",
+          "to go up",
+          "previous"
+        ],
+        "reason": "QA: examples teach 上个月 'last month'; add the source sense 'previous' (HSK 1 use) in place of 'upper'."
+      },
+      "vi": {
+        "select": [
+          "phía trên",
+          "lên",
+          "trước"
+        ],
+        "reason": "Add the CVDICT sense 'trước' (previous): examples teach 上个月 'tháng trước'."
+      }
+    },
+    "少": {
+      "vi": {
+        "select": [
+          "ít",
+          "thiếu"
+        ],
+        "reason": "Drop 'hơn' — CVDICT mistranslates 'less' as 'hơn' (more)."
+      }
+    },
+    "水": {
+      "en": {
+        "select": [
+          "water"
+        ],
+        "reason": "Drop 'river'."
+      },
+      "vi": {
+        "select": [
+          "nước"
+        ],
+        "reason": "Drop 'sông'."
+      }
+    },
+    "太": {
+      "en": {
+        "select": [
+          "too (much)",
+          "extremely"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'very' is 很; 太 is 'too'."
+      },
+      "vi": {
+        "select": [
+          "quá (nhiều)",
+          "cực kỳ"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'rất' is 很; 太 is 'quá'."
+      }
+    },
+    "同学": {
+      "en": {
+        "select": [
+          "classmate",
+          "fellow student"
+        ],
+        "reason": "Noun sense first."
+      },
+      "vi": {
+        "select": [
+          "bạn cùng lớp",
+          "bạn học"
+        ],
+        "reason": "Noun sense first."
+      }
+    },
+    "我们": {
+      "vi": {
+        "select": [
+          "chúng tôi",
+          "chúng ta"
+        ],
+        "reason": "Drop 'bản thân chúng ta' (ourselves)."
+      }
+    },
+    "下": {
+      "en": {
+        "trim": [
+          "down",
+          "below",
+          "next"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "xuống",
+          "dưới",
+          "tiếp theo"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "下午": {
+      "vi": {
+        "select": [
+          "buổi chiều"
+        ],
+        "reason": "Drop 'p.m.'."
+      }
+    },
+    "先生": {
+      "en": {
+        "trim": [
+          "Mr.",
+          "sir",
+          "husband"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "ông",
+          "ngài",
+          "chồng"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "想": {
+      "en": {
+        "trim": [
+          "to want (to)",
+          "to think (about)",
+          "to miss"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "muốn",
+          "nghĩ (về)",
+          "nhớ"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "一": {
+      "en": {
+        "select": [
+          "one",
+          "a (article)"
+        ],
+        "reason": "Basic senses."
+      },
+      "vi": {
+        "select": [
+          "một"
+        ],
+        "reason": "Basic sense."
+      }
+    },
+    "有": {
+      "vi": {
+        "select": [
+          "có"
+        ],
+        "reason": "Remove the duplicate 'có (gì đó)'."
+      }
+    },
+    "在": {
+      "en": {
+        "trim": [
+          "to be (located) at",
+          "(action in progress)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "ở (vị trí)",
+          "(hành động đang diễn ra)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "字": {
+      "en": {
+        "select": [
+          "character",
+          "word"
+        ],
+        "reason": "HSK 1 字 is a written character."
+      },
+      "vi": {
+        "select": [
+          "chữ",
+          "từ"
+        ],
+        "reason": "HSK 1 字 is a written character."
+      }
+    },
+    "做": {
+      "en": {
+        "select": [
+          "to do",
+          "to make"
+        ],
+        "reason": "Basic senses."
+      },
+      "vi": {
+        "select": [
+          "làm"
+        ],
+        "reason": "Drop 'sản xuất' (to produce)."
+      }
+    },
+    "坐": {
+      "en": {
+        "trim": [
+          "to sit",
+          "to take (a bus, airplane)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "ngồi",
+          "đi (xe buýt, máy bay)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "岁": {
+      "vi": {
+        "trim": [
+          "tuổi"
+        ],
+        "reason": "'năm' (CVDICT 'lượng từ cho năm (tuổi)') is the literary 岁 'year' and would compete with 年 on a meaning card; HSK 1 岁 is age. (Deletion-only from the source sense, so it keeps the dataset's provenance.)"
+      },
+      "en": {
+        "text": [
+          "years old"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'year' is 年; HSK 1 岁 counts age (五岁 'five years old')."
+      }
+    },
+    "听": {
+      "vi": {
+        "select": [
+          "nghe"
+        ],
+        "reason": "Drop 'nghe theo; tuân theo' (to obey)."
+      }
+    },
+    "茶": {
+      "en": {
+        "select": [
+          "tea"
+        ],
+        "reason": "Drop 'tea plant'."
+      },
+      "vi": {
+        "select": [
+          "trà"
+        ],
+        "reason": "Drop 'cây trà'."
+      }
+    },
+    "喂": {
+      "pinyin": {
+        "pinyin": "wèi",
+        "pinyinNumeric": "wei4",
+        "reason": "The course follows the official HSK 1 list, which writes 喂 wèi, and the audio-cmn recording was made from that list, so headword and audio agree. The lesson note says that on the phone it is very commonly pronounced wéi."
+      },
+      "en": {
+        "trim": [
+          "hello (answering the phone)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "爸爸": {
+      "en": {
+        "trim": [
+          "father",
+          "dad"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop '(coll.)'."
+      },
+      "vi": {
+        "trim": [
+          "cha",
+          "ba"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop '(thông tục)'."
+      }
+    },
+    "北京": {
+      "en": {
+        "trim": [
+          "Beijing"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop 'capital of the PRC'."
+      },
+      "vi": {
+        "trim": [
+          "Bắc Kinh"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop 'thủ đô …'."
+      }
+    },
+    "个": {
+      "en": {
+        "text": [
+          "general measure word"
+        ],
+        "reason": "Source sense '(classifier used before a noun that has no specific classifier)' cannot be shortened by deletion without changing its meaning; the lesson note (l-09) explains the use."
+      },
+      "vi": {
+        "text": [
+          "lượng từ chung"
+        ],
+        "reason": "CVDICT sense '(lượng từ dùng trước danh từ không có lượng từ cụ thể)' cannot be shortened by deletion without changing its meaning; the lesson note (l-09) explains the use."
+      }
+    },
+    "了": {
+      "en": {
+        "trim": [
+          "(completed action marker)",
+          "(change of state)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "(hành động đã hoàn thành)",
+          "(sự thay đổi trạng thái)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "吗": {
+      "en": {
+        "trim": [
+          "(question particle)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "(trợ từ nghi vấn)"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "没": {
+      "en": {
+        "trim": [
+          "have not",
+          "not"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "text": [
+          "chưa",
+          "không có"
+        ],
+        "reason": "M-7 near-synonym: plain 'không' was close to 不 'không (phủ định)'; 没 is 'not yet' / 'not have' (没有)."
+      }
+    },
+    "名字": {
+      "en": {
+        "trim": [
+          "name"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "tên"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "你": {
+      "en": {
+        "trim": [
+          "you"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop the 您 cross-reference."
+      },
+      "vi": {
+        "text": [
+          "bạn (đại từ)"
+        ],
+        "reason": "B-1: must differ from 朋友 'bạn bè'. CVDICT 'bạn (ngôi thứ hai thông dụng…)'; 'đại từ' (pronoun) reads more naturally than 'ngôi thứ hai'."
+      }
+    },
+    "去": {
+      "en": {
+        "trim": [
+          "to go"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop near-duplicate 'to go to (a place)'."
+      },
+      "vi": {
+        "trim": [
+          "đi"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop near-duplicate."
+      }
+    },
+    "是": {
+      "en": {
+        "trim": [
+          "to be",
+          "correct",
+          "right"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "là",
+          "đúng",
+          "phải"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "他": {
+      "en": {
+        "trim": [
+          "he",
+          "him"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "anh ấy",
+          "ông ấy"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "些": {
+      "en": {
+        "trim": [
+          "some, a few, several"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "một ít, một vài, một số"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      }
+    },
+    "这": {
+      "en": {
+        "trim": [
+          "this",
+          "these"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s)."
+      },
+      "vi": {
+        "trim": [
+          "này"
+        ],
+        "reason": "'những...này' carries a dictionary ellipsis; 'này' is the HSK 1 sense. Deletion-only trim."
+      }
+    },
+    "谢谢": {
+      "vi": {
+        "trim": [
+          "cảm ơn"
+        ],
+        "reason": "Card-sized gloss: deletion-only trim of the source sense(s) — drop near-duplicate 'cảm ơn bạn'."
+      }
+    },
+    "怎么样": {
+      "vi": {
+        "text": [
+          "ra sao?",
+          "thế nào? (hỏi ý kiến)"
+        ],
+        "reason": "M-7 near-synonym with 怎么: 怎么样 asks how something is or what someone thinks."
+      },
+      "en": {
+        "select": [
+          "how about?",
+          "how was it?",
+          "how are things?"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 怎么 (both began 'how?'). 怎么样 asks how something is or suggests (how about …?)."
+      }
+    },
+    "会": {
+      "en": {
+        "text": [
+          "to know how to",
+          "can (learned skill)",
+          "to be likely to"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 会 and 能 both translate 'can'; deleting it from either would misteach, so qualify: 会 is a learned skill (会说汉语), 能 ability or permission."
+      },
+      "vi": {
+        "text": [
+          "biết (làm gì)",
+          "sẽ"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 能 (both began 'có thể'). HSK 1 会 is a learned skill ('biết bơi') and 'will' (会下雨); 能 keeps 'có thể'."
+      }
+    },
+    "能": {
+      "en": {
+        "text": [
+          "to be able to",
+          "can (ability, permission)"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 会 and 能 both translate 'can'; qualify it (see 会)."
+      }
+    },
+    "看": {
+      "en": {
+        "select": [
+          "to look at",
+          "to watch"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'to read' is 读."
+      }
+    },
+    "怎么": {
+      "en": {
+        "select": [
+          "how?",
+          "why?"
+        ],
+        "reason": "Pairs with 怎么样 (now 'how about?'): keep the manner and 'why' senses of 怎么."
+      },
+      "vi": {
+        "text": [
+          "bằng cách nào?",
+          "tại sao?"
+        ],
+        "reason": "M-7 near-synonym: 'như thế nào?' was almost 怎么样 'thế nào?'. 怎么 asks the way to do something (怎么去 'đi bằng cách nào?') or why."
+      }
+    },
+    "的": {
+      "en": {
+        "trim": [
+          "of",
+          "(possessive particle)"
+        ],
+        "reason": "Drop the dictionary placeholder '~'s'; deletion-only trim."
+      },
+      "vi": {
+        "text": [
+          "của",
+          "(trợ từ sở hữu)"
+        ],
+        "reason": "QA: CVDICT '~(hậu tố sở hữu)' is a machine-translation artefact (a '~' placeholder; 的 is a particle, not a suffix)."
+      }
+    },
+    "时候": {
+      "en": {
+        "select": [
+          "time",
+          "moment"
+        ],
+        "reason": "QA: 'length of time' misleads for 什么时候 'when'; keep the point-in-time senses."
+      },
+      "vi": {
+        "text": [
+          "lúc",
+          "khi"
+        ],
+        "reason": "QA: CVDICT 'thời gian; khoảng thời gian' (length of time) misleads for 什么时候 'khi nào'; 时候 is a point in time. 'thời gian' is 时间."
+      }
+    },
+    "朋友": {
+      "vi": {
+        "text": [
+          "bạn bè",
+          "người bạn"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 你 (both were 'bạn'); CVDICT only has 'bạn'. 'bạn bè' / 'người bạn' is unambiguously 'friend'."
+      }
+    },
+    "年": {
+      "vi": {
+        "text": [
+          "năm (12 tháng)"
+        ],
+        "reason": "B-1: must differ from 五 'số năm'; CVDICT only has 'năm'."
+      }
+    },
+    "五": {
+      "vi": {
+        "text": [
+          "số năm",
+          "5"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 年 (both began 'năm'); CVDICT has 'năm / 5'."
+      }
+    },
+    "零": {
+      "vi": {
+        "select": [
+          "số không"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 不 (both began 'không'); 'số không' is a verbatim CVDICT sense."
+      }
+    },
+    "不": {
+      "vi": {
+        "text": [
+          "không (phủ định)",
+          "không phải"
+        ],
+        "reason": "B-1: on a meaning→hanzi card the first sense must tell this word apart from 零 (both began 'không'); CVDICT has no distinguishing sense for the negator."
+      }
+    },
+    "大": {
+      "vi": {
+        "select": [
+          "to",
+          "lớn"
+        ],
+        "reason": "QA: 'vĩ đại' (great, grand) is the wrong register for HSK 1 大 'big'."
+      }
+    },
+    "吃": {
+      "vi": {
+        "select": [
+          "ăn"
+        ],
+        "reason": "QA: 'tiêu thụ' (to consume) is a calque of the English gloss, not Vietnamese for 吃."
+      }
+    },
+    "都": {
+      "vi": {
+        "text": [
+          "đều",
+          "tất cả",
+          "cả hai"
+        ],
+        "reason": "QA: CVDICT lacks 'đều', the Vietnamese for adverbial 都, and adds 'hoàn toàn' (completely), not the HSK 1 sense."
+      }
+    },
+    "人": {
+      "vi": {
+        "select": [
+          "người"
+        ],
+        "reason": "'mọi người' means 'everyone', a mistranslation of the English 'people'."
+      }
+    },
+    "爱": {
+      "en": {
+        "select": [
+          "to love"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'to like; to be fond of' is 喜欢; 爱 keeps its core sense."
+      },
+      "vi": {
+        "select": [
+          "yêu"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'thích' is 喜欢; 爱 keeps 'yêu'."
+      }
+    },
+    "多少": {
+      "vi": {
+        "select": [
+          "bao nhiêu?"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'mấy?' is 几."
+      }
+    },
+    "三": {
+      "vi": {
+        "text": [
+          "số ba",
+          "3"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'ba' is also 爸爸 (cha; ba); same pattern as 五 'số năm'."
+      }
+    },
+    "好": {
+      "vi": {
+        "select": [
+          "tốt",
+          "thích hợp"
+        ],
+        "reason": "M-7: no sense may be shared with another word (a quiz or recall card would have two right answers). 'đúng' is 是."
+      }
+    },
+    "学生": {
+      "vi": {
+        "text": [
+          "học sinh",
+          "sinh viên"
+        ],
+        "reason": "学生 covers both a pupil and a university student; CVDICT only has 'học sinh; trẻ đi học', while Tatoeba translates 我认识这些学生 with 'sinh viên'."
+      }
+    }
+  },
+  "examples": {
+    "exclude": {
+      "3084458": "你对不起我 uses 对不起 in the sense 'to let someone down', not the HSK 1 'sorry'.",
+      "431556": "The Vietnamese translation uses the impolite pronouns mày / nó — wrong register to model for a learner.",
+      "1512392": "English translation 'I am going to buy clothes' contradicts 了 (completed action).",
+      "5624940": "English translation 'We were friends' does not match 我们是朋友 'We are friends'.",
+      "6940041": "再见 here is 再 + 见 'see again', not the HSK 1 word 'goodbye'.",
+      "10961053": "爱听不听 is an idiom ('take it or leave it'); not readable from the HSK 1 words.",
+      "8685595": "请坐一会 contains 一会 'a moment' (yíhuì), which the segmenter split into 一 + 会 'can'.",
+      "13949068": "水开了 uses 开 'to boil', a sense not taught in HSK 1.",
+      "3378290": "你今天有看电视吗 uses 有 + verb, a regional (Taiwan) pattern a beginner should not copy.",
+      "333678": "会 = 'will' in both 会 examples; drop one so the learned-skill sense (biết, can) can be shown too.",
+      "8700795": "English 'Which ones are Tom's?' — 哪个 is singular ('Which one').",
+      "4879141": "English 'Is this Tom's?' leaves out 东西, the word it illustrates.",
+      "1325310": "English 'We think of him' hides the natural sense of 我们想他, 'We miss him'.",
+      "343752": "Vietnamese 'Hôm nay cực nóng' (extremely hot) overstates 很 'rất'.",
+      "2367525": "那有什么不好 'What's wrong with that?' is a rhetorical idiom a beginner cannot read from 好 'good'.",
+      "4970116": "English 'No?' hides the meaning of 不是吗 'isn't it?'.",
+      "420870": "喂，是120吗 'Hey, is it 120?' — 120 is China's ambulance number; puzzling without context.",
+      "11282484": "我和汤姆住 is unnatural without a place.",
+      "5414466": "No final punctuation, and 喝多了 'drank too much' is idiomatic.",
+      "13137868": "她不想 'She didn't mean to' — the translation does not show 想 'want'.",
+      "389383": "English 'I'm buying' contradicts 了 (completed action: 'I bought it').",
+      "5341690": "你不是我 'You're not me' is an odd sentence to teach 是/不 with.",
+      "816566": "零在一前面 'Zero comes before one' is unnatural.",
+      "11837696": "一年有12个月 repeats 一年有十二个月 (333474) with Arabic digits.",
+      "429099": "Tatoeba's Vietnamese 'Anh ta quay trở lại…' reads cold for a model sentence; prefer another sentence over rewriting the translation.",
+      "9453449": "English 'It was very small' mistranslates 这太小了 'It's too small' (太 = too)."
+    },
+    "prefer": {
+      "会": {
+        "ids": [
+          "1368241",
+          "333928"
+        ],
+        "reason": "Show both HSK 1 senses: learned skill (他会不会写这个字 'Can he write this character?') and 'will' (明天会下雨吗)."
+      },
+      "想": {
+        "ids": [
+          "29",
+          "4795947"
+        ],
+        "reason": "Show both HSK 1 senses: 我很想你 'I miss you' and 我不想吃 'I don't want to eat'."
+      },
+      "她": {
+        "ids": [
+          "912614",
+          "1163565"
+        ],
+        "reason": "Keep Lesson 1's 她 examples to taught senses; the next candidate 她叫他坐下 uses 叫 'tell (someone to)'."
+      }
+    }
+  },
+  "renames": {}
+}

@@ -1,0 +1,71 @@
+{
+  "dateHeading": "Hôm nay, {{date}}",
+  "when": {
+    "today": "hôm nay, {{time}}",
+    "tomorrow": "ngày mai",
+    "tomorrowAt": "ngày mai, {{time}}",
+    "dateAt": "{{date}}, {{time}}"
+  },
+  "due": {
+    "words_other": "từ cần ôn",
+    "start": "Bắt đầu ôn tập",
+    "startSome": "Ôn {{count}} từ bây giờ",
+    "backlog": "Ôn theo từng lượt {{size}} từ: một lượt bây giờ, phần còn lại để sau.",
+    "minutes_other": "Khoảng {{count}} phút ôn tập."
+  },
+  "reviews": {
+    "noneYet": "Chưa có từ cần ôn.",
+    "noneYetHint": "Từ bạn học sẽ quay lại đây khi đến lúc ôn.",
+    "notYet": "Chưa có từ cần ôn. Lượt ôn tiếp theo: {{when}}",
+    "done": "Đã ôn xong. Lượt tiếp theo: {{when}}",
+    "doneNoNext": "Đã ôn xong.",
+    "next": "Lượt ôn tiếp theo: {{when}}"
+  },
+  "next": {
+    "label": "Bài tiếp theo",
+    "newWords_other": "{{count}} từ mới",
+    "start": "Bắt đầu bài học",
+    "startNamed": "Bắt đầu {{title}}",
+    "recommendedFirst": "Nên học trước: {{title}}",
+    "newToday": "Từ mới hôm nay: {{count}}/{{total}}",
+    "optionalLabel": "Bài tiếp theo · hôm nay không bắt buộc",
+    "busyDay_other": "Hôm nay nhiều từ cần ôn: khoảng {{count}} phút ôn tập. Bài này có thể để đến mai.",
+    "startOptional": "Vẫn học bài này",
+    "revisitSounds": "Ôn lại âm: {{title}}",
+    "limitReached": "Bạn đã đạt giới hạn từ mới hôm nay ({{count}}/{{limit}}). Từ mới sẽ nhớ lâu hơn sau một giấc ngủ."
+  },
+  "first": {
+    "lead_other": "Đây là từ đầu tiên của bạn. Hãy bắt đầu bằng cách nghe tiếng Trung phát âm thế nào — thanh điệu làm thay đổi nghĩa của từ. Sau đó học {{word}} và {{count}} từ khác trong {{lesson}}.",
+    "startSounds": "Bắt đầu với âm và thanh điệu",
+    "skipToLesson": "Hoặc vào thẳng {{title}}",
+    "startLesson": "Bắt đầu {{title}}",
+    "deviceOnly": "Tiến độ của bạn chỉ được lưu trên thiết bị này.",
+    "restore": "Khôi phục từ tệp sao lưu",
+    "credits": "Nguồn từ vựng và âm thanh"
+  },
+  "done": {
+    "title": "Hôm nay vậy là đủ",
+    "body_other": "Hôm nay bạn đã học {{count}} từ mới.",
+    "rest": "Giới hạn mỗi ngày của bạn là {{limit}} từ. Từ mới sẽ nhớ lâu hơn sau một giấc ngủ.",
+    "learnAnyway": "Vẫn học tiếp"
+  },
+  "allDone": {
+    "title": "Bạn đã học xong tất cả các bài HSK 1.",
+    "body": "Hãy tiếp tục ôn để không quên từ nào. Các lượt ôn vẫn sẽ xuất hiện ở đây.",
+    "seal": "Đã hoàn thành tất cả các bài HSK 1"
+  },
+  "storage": {
+    "title": "Trình duyệt này không lưu được tiến độ của bạn",
+    "body": "Trình duyệt không cho EChineseZ lưu dữ liệu trên thiết bị này — thường do đang duyệt ẩn danh hoặc dữ liệu trang web bị chặn. Bạn vẫn học được, nhưng sẽ không có gì được ghi nhớ sau khi đóng trang. Nếu có tệp sao lưu, bạn có thể khôi phục khi việc lưu hoạt động trở lại."
+  },
+  "toast": {
+    "lessonExit": "Đã đóng bài học. Bạn có thể học lại bất cứ lúc nào.",
+    "reviewExit": "Đã lưu. Tiếp tục từ trang Hôm nay."
+  },
+  "busyDone": {
+    "title": "Đã ôn xong — hôm nay vậy là đủ",
+    "body_other": "Hôm nay bạn đã ôn khoảng {{count}} phút: đủ cho {{budget}} phút học mỗi ngày của bạn.",
+    "tomorrow": "{{title}} sẽ chờ bạn vào ngày mai.",
+    "learnAnyway": "Vẫn học bài này"
+  }
+}

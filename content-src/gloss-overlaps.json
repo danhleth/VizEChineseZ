@@ -1,0 +1,4 @@
+{
+  "$comment": "Allow-list for glosses that must share a sense between two words (validate.ts, check 3). Within each gloss language no sense (case, spacing and a trailing '?' folded) may belong to two words, because a meaning card or quiz question would then have two right answers (QA B-1, M-7). Prefer making each word's senses distinguishing (qualify, e.g. 'can (learned skill)'). Only when that would misteach, add {\"lang\", \"sense\", \"words\": [a, b], \"reason\"} here; the app must never put such a pair in one question. Team-curated (provenance: authored).",
+  "allow": []
+}

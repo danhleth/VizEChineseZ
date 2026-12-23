@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>EChineseZ</title>
+  <rect width="512" height="512" rx="0" fill="#E8EFEA"/>
+  <g>
+    <rect x="112" y="112" width="288" height="288" rx="4.32" fill="#F9FBF8"/>
+    <g stroke="#B4CABC" stroke-width="3.17" stroke-dasharray="11.52 9.22" fill="none">
+      <line x1="112" y1="256" x2="400" y2="256"/>
+      <line x1="256" y1="112" x2="256" y2="400"/>
+    </g>
+    <rect x="112" y="112" width="288" height="288" rx="4.32" fill="none" stroke="#8DAD99" stroke-width="7.49"/>
+    <g transform="translate(112 112) scale(2.8800)" fill="none" stroke="#1A2238" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M27.5 33.5 L29.5 63.5"/>
+      <path d="M27.5 33.5 L71 31.5 Q73.6 31.4 73.2 34.2 L70.5 61.5"/>
+      <path d="M29.5 61.8 L70.5 59.8"/>
+      <path d="M50 13.5 L50.4 87"/>
+    </g>
+  </g>
+</svg>

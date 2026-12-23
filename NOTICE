@@ -1,0 +1,143 @@
+EChineseZ — third-party data and software notices
+==================================================
+
+This file is generated from content-src/sources.json by scripts/content/build-credits.ts.
+The in-app Credits page shows the same information.
+
+The generated content bundle (src/content/*.json, public/audio, public/hanzi) combines
+CC BY-SA 4.0 data and is distributed under CC BY-SA 4.0, except: stroke data in public/hanzi
+(Arphic Public License, unmodified), the Make Me a Hanzi extract (LGPL-3.0-or-later), and
+Tatoeba sentences (CC BY 2.0 FR). Vietnamese meanings marked "machine-translated" come from
+CVDICT; text marked "team-written" was written by the EChineseZ team and is open to review.
+
+* Complete HSK Vocabulary (drkameleon)
+  https://github.com/drkameleon/complete-hsk-vocabulary
+  License: MIT (repository); English definitions from CC-CEDICT, CC BY-SA 4.0 — https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE
+  Complete HSK Vocabulary, Copyright (c) 2026 Yanis Zafirópulos (aka Dr.Kameleon), MIT License. Its English definitions come from CC-CEDICT (MDBG), CC BY-SA 4.0.
+  Used for: The HSK 1 word list (old HSK, 150 words), pinyin and English meanings (adapted: extract / transformation of the original)
+  Data revision: drkameleon/complete-hsk-vocabulary@7ac65bf1a6387d35f1ade478906172a19311c7f9
+
+* CC-CEDICT
+  https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+  License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  CC-CEDICT, MDBG and the CC-CEDICT contributors, licensed under CC BY-SA 4.0. Reached through Complete HSK Vocabulary (English) and CVDICT (Vietnamese).
+  Used for: The dictionary behind the English meanings and the base of the Vietnamese translation (adapted: extract / transformation of the original)
+
+* CVDICT — Từ điển Hán Việt (Phong Phan)
+  https://github.com/ph0ngp/CVDICT
+  License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  CVDICT by Phong Phan, CC BY-SA 4.0 — a Vietnamese translation of CC-CEDICT made mostly by a fine-tuned machine-translation model and partly checked by hand. Vietnamese meanings taken from it are marked as machine-translated.
+  Used for: Vietnamese meanings (machine-translated, marked as such) (adapted: extract / transformation of the original)
+  Data revision: ph0ngp/CVDICT@c379d909e308343a247e51619f7839a2060a271c
+
+* Make Me a Hanzi — dictionary.txt (Shaunak Kishore)
+  https://github.com/skishore/makemeahanzi
+  License: LGPL-3.0-or-later — https://www.gnu.org/licenses/lgpl-3.0.html
+  Make Me a Hanzi by Shaunak Kishore; dictionary.txt (derived from Unihan and CJKlib) is used under the GNU Lesser General Public License v3 or later. The app ships an unmodified extract (radical, decomposition, etymology) for the HSK 1 characters.
+  Used for: Character radicals, components and origin hints (adapted: extract / transformation of the original)
+  Data revision: skishore/makemeahanzi@bddc96d41bef78427ed0e034e9f7e31d71fd1b92
+
+* Hanzi Writer Data (David Chanin), from Make Me a Hanzi graphics
+  https://github.com/chanind/hanzi-writer-data
+  License: Arphic Public License — https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT
+  Stroke data from hanzi-writer-data by David Chanin, derived from Make Me a Hanzi graphics.txt, itself derived from Arphic PL KaitiM GB and Arphic PL UKai (Copyright (c) 1999 Arphic Technology Co., Ltd.). Distributed unmodified under the Arphic Public License.
+  Used for: Stroke-order animations and the writing quiz
+
+* Tatoeba
+  https://tatoeba.org
+  License: CC BY 2.0 FR — https://creativecommons.org/licenses/by/2.0/fr/
+  Example sentences and their translations from Tatoeba (https://tatoeba.org), CC BY 2.0 FR. Each example keeps its Tatoeba sentence number.
+  Used for: Example sentences with English and Vietnamese translations (adapted: extract / transformation of the original)
+
+* Audio-CMN (Hugo Lopez; speakers Chen Wang and Yue Tan)
+  https://github.com/hugolpz/audio-cmn
+  License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+  Audio-CMN (CC BY-SA 4.0, 2015): syllable recordings by Chen Wang, Hugo Pierre Lopez; word recordings by Yue Tan, Nicolas Vion, Hugo Pierre Lopez (from the SWAC / Shtooka collection). 24 kbit/s files shipped unmodified.
+  Used for: Recorded pronunciation of words and syllables
+  Data revision: hugolpz/audio-cmn@3b48e380c5eb5d23c1d3d815d52c182a812c81c8
+
+* pinyin-pro (zh-lx)
+  https://github.com/zh-lx/pinyin-pro
+  License: MIT — https://opensource.org/license/mit
+  pinyin-pro by zh-lx, MIT License — used at build time for sentence segmentation and for the pinyin of example-sentence words outside the HSK 1 list (tone changes of 一 and 不).
+  Used for: Pinyin of example sentences (build time only)
+  Copyright (c) 2022-present zh-lx
+
+* EChineseZ team (AI-assisted, reviewable)
+  License: CC BY-SA 4.0 (as part of the generated content bundle) — https://creativecommons.org/licenses/by-sa/4.0/
+  Lesson order, lesson titles and notes, pinyin-foundation explanations and drills, and corrections to source data were written by the EChineseZ team (AI agents) and are open to review. They are marked as team-written in the data.
+  Used for: Lesson sequence and notes, pinyin explanations, corrections
+
+* Hanzi Writer (David Chanin)
+  https://github.com/chanind/hanzi-writer
+  License: MIT — https://opensource.org/license/mit
+  Hanzi Writer by David Chanin, MIT License.
+  Used for: Stroke animation and writing quiz
+  Copyright 1999 Arphic Technology Co., Ltd.; licensed under the Arphic Public License
+  Copyright 1999 Arphic Technology Co., Ltd., copyright 2016 Shaunak Kishore; licensed under the Arphic Public License
+
+* ts-fsrs (Open Spaced Repetition)
+  https://github.com/open-spaced-repetition/ts-fsrs
+  License: MIT — https://opensource.org/license/mit
+  ts-fsrs by the Open Spaced Repetition project, MIT License.
+  Used for: Review scheduling
+  Copyright (c) 2026 Open Spaced Repetition
+
+* Dexie.js and dexie-react-hooks (David Fahlander)
+  https://dexie.org
+  License: Apache-2.0 — https://www.apache.org/licenses/LICENSE-2.0
+  Dexie.js and dexie-react-hooks by David Fahlander, Apache License 2.0.
+  Used for: On-device storage of progress
+
+* React and React DOM
+  https://react.dev
+  License: MIT — https://opensource.org/license/mit
+  React and React DOM, Copyright (c) Meta Platforms, Inc. and affiliates, MIT License.
+  Used for: User interface
+  Copyright (c) Meta Platforms, Inc. and affiliates.
+  react-dom: Copyright (c) Meta Platforms, Inc. and affiliates.
+
+* React Router (Remix Software)
+  https://github.com/remix-run/react-router
+  License: MIT — https://opensource.org/license/mit
+  React Router by Remix Software, MIT License.
+  Used for: Navigation between screens
+  Copyright (c) React Training LLC 2015-2019
+  Copyright (c) Remix Software Inc. 2020-2021
+  Copyright (c) Shopify Inc. 2022-2023
+
+* i18next and react-i18next
+  https://www.i18next.com
+  License: MIT — https://opensource.org/license/mit
+  i18next and react-i18next by Jan Mühlemann and contributors, MIT License.
+  Used for: English and Vietnamese interface
+  Copyright (c) 2011-present i18next
+  react-i18next: Copyright (c) 2015-present i18next
+
+* Zod (Colin McDonnell)
+  https://zod.dev
+  License: MIT — https://opensource.org/license/mit
+  Zod by Colin McDonnell, MIT License.
+  Used for: Checking content and backup files
+  Copyright (c) 2025 Colin McDonnell
+
+* Workbox (Google)
+  https://github.com/GoogleChrome/workbox
+  License: MIT — https://opensource.org/license/mit
+  Workbox by Google LLC, MIT License.
+  Used for: Offline use and installation
+  Copyright 2018 Google LLC
+
+* Andika (SIL International)
+  https://software.sil.org/andika/
+  License: OFL-1.1 — https://openfontlicense.org/open-font-license-official-text/
+  Andika, Copyright (c) SIL International, licensed under the SIL Open Font License 1.1. Self-hosted from the @fontsource/andika package (Fontsource), unmodified.
+  Used for: Interface font for Latin text, pinyin and Vietnamese
+  Copyright (c) 2004-2022 SIL International
+
+* Charis SIL (SIL International)
+  https://software.sil.org/charis/
+  License: OFL-1.1 — https://openfontlicense.org/open-font-license-official-text/
+  Charis SIL, Copyright (c) SIL International, licensed under the SIL Open Font License 1.1. Self-hosted from the @fontsource/charis-sil package (Fontsource), unmodified.
+  Used for: Interface font for Latin text, pinyin and Vietnamese
+  Copyright (c) 1997-2022 SIL International

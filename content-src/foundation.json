@@ -1,0 +1,1181 @@
+{
+  "$comment": "Authored by the EChineseZ team (provenance: authored). Pinyin foundation: standard Hanyu Pinyin inventory (21 initials, 36 finals incl. er, plus the apical -i of zi/zhi explained as its own sound; ê is omitted — it only occurs in the interjection 欸 and audio-cmn has no recording of it), 4 tones + neutral tone. `syllable` is an audio-cmn syllable stem (tone number, ü written v); `word` points at an HSK 1 word recording. build-audio.ts resolves every sound to a shipped recording and expands the drills into SoundUnits and DrillItems; a missing recording fails the build. Comparisons with Vietnamese sounds are approximations and say so.",
+  "units": [
+    {
+      "id": "u-tones",
+      "kind": "tones",
+      "title": {
+        "en": "The four tones",
+        "vi": "Bốn thanh điệu"
+      },
+      "body": {
+        "en": "Mandarin uses the pitch of your voice to tell words apart. The same syllable ma with a different tone is a different word: mā 妈 “mother”, má 麻 “hemp”, mǎ 马 “horse”, mà 骂 “to scold”.\n\n1st tone (ā): high and level. Hold it steady.\n\n2nd tone (á): rises from middle to high, like a surprised “what?”.\n\n3rd tone (ǎ): low. Said on its own it dips and comes back up; inside a phrase it usually just stays low.\n\n4th tone (à): falls sharply from high to low, like a firm “No!”.\n\nThe neutral tone has no mark. It is short and light, like the second syllable of māma.\n\nListen to each tone and copy it out loud.",
+        "vi": "Tiếng Trung dùng cao độ của giọng để phân biệt từ. Cùng âm tiết ma nhưng khác thanh là khác từ: mā 妈 “mẹ”, má 麻 “cây gai dầu”, mǎ 马 “ngựa”, mà 骂 “mắng”.\n\nThanh 1 (ā): cao và đều. Gần giống thanh ngang của tiếng Việt nhưng cao hơn.\n\nThanh 2 (á): đi lên từ trung bình đến cao, gần giống dấu sắc.\n\nThanh 3 (ǎ): thấp. Khi đọc riêng thì xuống rồi hơi lên lại, gần giống dấu hỏi. Trong câu thường chỉ giữ ở mức thấp.\n\nThanh 4 (à): rơi mạnh từ cao xuống thấp, dứt khoát như khi nói “Không!”. Đừng đọc thành dấu huyền: dấu huyền bắt đầu thấp và chỉ đi xuống nhẹ.\n\nThanh nhẹ không có dấu. Đọc ngắn và nhẹ, như âm tiết thứ hai trong māma.\n\nHãy nghe từng thanh và đọc to theo."
+      },
+      "sounds": [
+        {
+          "id": "t-1",
+          "kind": "tone",
+          "label": "1st tone",
+          "syllable": "ma1",
+          "hint": {
+            "en": "High and level",
+            "vi": "Cao và đều"
+          }
+        },
+        {
+          "id": "t-2",
+          "kind": "tone",
+          "label": "2nd tone",
+          "syllable": "ma2",
+          "hint": {
+            "en": "Rising",
+            "vi": "Đi lên"
+          }
+        },
+        {
+          "id": "t-3",
+          "kind": "tone",
+          "label": "3rd tone",
+          "syllable": "ma3",
+          "hint": {
+            "en": "Low, dipping",
+            "vi": "Thấp, xuống rồi lên"
+          }
+        },
+        {
+          "id": "t-4",
+          "kind": "tone",
+          "label": "4th tone",
+          "syllable": "ma4",
+          "hint": {
+            "en": "Falling sharply",
+            "vi": "Rơi mạnh xuống"
+          }
+        },
+        {
+          "id": "t-5",
+          "kind": "tone",
+          "label": "Neutral tone",
+          "word": "妈妈",
+          "pinyin": "māma",
+          "hint": {
+            "en": "Short and light — listen to the second ma of māma",
+            "vi": "Ngắn và nhẹ — nghe âm ma thứ hai trong māma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-initials-1",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: b p m f d t n l",
+        "vi": "Phụ âm đầu: b p m f d t n l"
+      },
+      "body": {
+        "en": "An initial is the consonant at the start of a syllable. Each one is practised with a vowel after it: bo, po, mo, fo, de, te, ne, le.\n\nThe key idea is the puff of air. b and d have no puff; p and t have a strong puff. Hold your hand in front of your mouth: you should feel air for p and t only.\n\nPinyin b and d are not English b and d. They are crisp, like the p in “spin” and the t in “stop”.\n\nf, m, n and l are like English. Keep n and l clearly apart.",
+        "vi": "Phụ âm đầu là phụ âm đứng đầu âm tiết. Mỗi phụ âm được luyện kèm một nguyên âm: bo, po, mo, fo, de, te, ne, le.\n\nĐiều quan trọng nhất là luồng hơi. b và d không bật hơi; p và t bật hơi mạnh. Đặt tay trước miệng: chỉ khi đọc p và t mới thấy hơi.\n\nd trong pinyin gần giống t tiếng Việt; t trong pinyin gần giống th tiếng Việt. b trong pinyin không giống b tiếng Việt: đọc gọn, không rung.\n\nf đọc như ph; m, n, l như tiếng Việt. Phải tách bạch n với l."
+      },
+      "sounds": [
+        {
+          "id": "i-b",
+          "kind": "initial",
+          "label": "b",
+          "syllable": "bo1",
+          "hint": {
+            "en": "Close the lips and release them gently, with no puff of air. Close to the p in “spin” — not English b.",
+            "vi": "Mím môi rồi bật nhẹ, không bật hơi, không rung. Gần với p trong “pin” (cục pin), không phải b tiếng Việt."
+          }
+        },
+        {
+          "id": "i-p",
+          "kind": "initial",
+          "label": "p",
+          "syllable": "po1",
+          "hint": {
+            "en": "Like b, but with a strong puff of air — like the p in “pie”. Hold a hand in front of your mouth to feel it.",
+            "vi": "Như b nhưng có luồng hơi mạnh. Tiếng Việt không có âm này — đặt tay trước miệng để cảm nhận hơi."
+          }
+        },
+        {
+          "id": "i-m",
+          "kind": "initial",
+          "label": "m",
+          "syllable": "mo1",
+          "hint": {
+            "en": "Like the m in “me”.",
+            "vi": "Như m tiếng Việt."
+          }
+        },
+        {
+          "id": "i-f",
+          "kind": "initial",
+          "label": "f",
+          "syllable": "fo1",
+          "hint": {
+            "en": "Like the f in “fan”: top teeth on the lower lip.",
+            "vi": "Như ph tiếng Việt: răng trên chạm môi dưới."
+          }
+        },
+        {
+          "id": "i-d",
+          "kind": "initial",
+          "label": "d",
+          "syllable": "de1",
+          "hint": {
+            "en": "Tongue tip behind the top teeth, no puff of air — like the t in “stop”, not English d.",
+            "vi": "Như t tiếng Việt (không bật hơi), không phải đ."
+          }
+        },
+        {
+          "id": "i-t",
+          "kind": "initial",
+          "label": "t",
+          "syllable": "te1",
+          "hint": {
+            "en": "Like d, but with a strong puff of air — like the t in “top”.",
+            "vi": "Như th tiếng Việt: có bật hơi."
+          }
+        },
+        {
+          "id": "i-n",
+          "kind": "initial",
+          "label": "n",
+          "syllable": "ne1",
+          "hint": {
+            "en": "Like the n in “no”: tongue tip on the gum ridge, air through the nose.",
+            "vi": "Như n tiếng Việt: đầu lưỡi chạm lợi trên, hơi ra mũi. Đừng lẫn với l."
+          }
+        },
+        {
+          "id": "i-l",
+          "kind": "initial",
+          "label": "l",
+          "syllable": "le1",
+          "hint": {
+            "en": "Like the l in “leaf”: air flows round the sides of the tongue, not through the nose.",
+            "vi": "Như l tiếng Việt: hơi đi hai bên lưỡi, không ra mũi. Đừng đọc thành n."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-initials-2",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: g k h j q x",
+        "vi": "Phụ âm đầu: g k h j q x"
+      },
+      "body": {
+        "en": "g, k and h are made at the back of the mouth. g has no puff of air, k has a strong puff, and h is rough, like the ch in Scottish “loch”.\n\nj, q and x are made with the flat of the tongue against the front of the roof of the mouth, lips spread as in a smile. j has no puff, q has a strong puff, x is a soft hiss.\n\nq is never “kw” and x is never “ks”.\n\nOnly i or ü can follow j, q and x. After them the dots of ü are left off: ju, qu, xu are really jü, qü, xü.",
+        "vi": "g, k, h phát âm ở cuống lưỡi. g gần giống c/k tiếng Việt (không bật hơi), k là âm đó có bật hơi, h gần giống kh tiếng Việt.\n\nj, q, x phát âm bằng mặt lưỡi áp lên phần trước vòm miệng, môi dẹt như khi cười. j gần giống ch tiếng Việt, q giống j nhưng bật hơi, x gần giống x tiếng Việt.\n\nq không đọc như “qu” của tiếng Việt, x không đọc là “ks”.\n\nSau j, q, x chỉ có i hoặc ü. Khi đó ü được viết bỏ hai chấm: ju, qu, xu thực chất là jü, qü, xü."
+      },
+      "sounds": [
+        {
+          "id": "i-g",
+          "kind": "initial",
+          "label": "g",
+          "syllable": "ge1",
+          "hint": {
+            "en": "Back of the tongue against the soft palate, no puff of air — like the k in “skin”, not English g.",
+            "vi": "Như c/k tiếng Việt (không bật hơi), không phải g tiếng Việt."
+          }
+        },
+        {
+          "id": "i-k",
+          "kind": "initial",
+          "label": "k",
+          "syllable": "ke1",
+          "hint": {
+            "en": "Like g, but with a strong puff of air — like the k in “kite”.",
+            "vi": "Như c/k tiếng Việt nhưng bật hơi mạnh. Không phải kh."
+          }
+        },
+        {
+          "id": "i-h",
+          "kind": "initial",
+          "label": "h",
+          "syllable": "he1",
+          "hint": {
+            "en": "A rough h from the back of the mouth, like the ch in Scottish “loch”.",
+            "vi": "Như kh tiếng Việt."
+          }
+        },
+        {
+          "id": "i-j",
+          "kind": "initial",
+          "label": "j",
+          "syllable": "ji1",
+          "hint": {
+            "en": "Flat tongue against the front of the roof of the mouth, lips spread, no puff — close to the j in “jeep”.",
+            "vi": "Gần giống ch tiếng Việt: mặt lưỡi áp vòm miệng, môi dẹt, không bật hơi."
+          }
+        },
+        {
+          "id": "i-q",
+          "kind": "initial",
+          "label": "q",
+          "syllable": "qi1",
+          "hint": {
+            "en": "Like j with a strong puff of air, close to the ch in “cheese”. It is never “kw”.",
+            "vi": "Như j nhưng bật hơi mạnh. Không đọc như “qu” của tiếng Việt."
+          }
+        },
+        {
+          "id": "i-x",
+          "kind": "initial",
+          "label": "x",
+          "syllable": "xi1",
+          "hint": {
+            "en": "A soft hiss with the tongue flat and lips spread, between s and sh. It is never “ks”.",
+            "vi": "Gần giống x tiếng Việt nhưng mặt lưỡi nâng cao, môi dẹt như cười. Không đọc là “ks”."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-initials-3",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: zh ch sh r z c s",
+        "vi": "Phụ âm đầu: zh ch sh r z c s"
+      },
+      "body": {
+        "en": "zh, ch, sh and r are said with the tip of the tongue curled up and back. zh has no puff of air, ch has a strong puff, sh is like English “sh”, and r is like the s in “pleasure”.\n\nz, c and s are made with the tongue tip behind the top teeth. z is like the “ds” in “kids”, c like the “ts” in “cats” with a puff, and s like English s.\n\nAfter these seven initials, i is not “ee”. In zhi, chi, shi, ri, zi, ci, si you just let the consonant ring on.\n\nz and zh, c and ch, s and sh are different words. Keep them apart.",
+        "vi": "zh, ch, sh, r là âm uốn lưỡi: đầu lưỡi cong lên phía sau.\n\nzh không bật hơi, gần với tr khi đọc uốn lưỡi. ch giống zh nhưng bật hơi mạnh — khác hẳn ch tiếng Việt.\n\nsh gần với s khi đọc uốn lưỡi. r uốn lưỡi như sh nhưng có rung dây thanh.\n\nz, c, s đọc với đầu lưỡi sau răng trên. z không bật hơi, c bật hơi mạnh, s gần giống x tiếng Việt.\n\nSau bảy phụ âm này, chữ i không đọc là “i”. Trong zhi, chi, shi, ri, zi, ci, si chỉ kéo dài âm của phụ âm.\n\nz với zh, c với ch, s với sh là những từ khác nhau. Đừng lẫn."
+      },
+      "sounds": [
+        {
+          "id": "i-zh",
+          "kind": "initial",
+          "label": "zh",
+          "syllable": "zhi1",
+          "hint": {
+            "en": "Curl the tongue tip up and back, no puff of air — like the j in “judge” said with a curled tongue.",
+            "vi": "Uốn đầu lưỡi lên phía sau, không bật hơi — gần với tr khi đọc uốn lưỡi."
+          }
+        },
+        {
+          "id": "i-ch",
+          "kind": "initial",
+          "label": "ch",
+          "syllable": "chi1",
+          "hint": {
+            "en": "Like zh, with a strong puff of air — the ch in “church” with the tongue curled back.",
+            "vi": "Như zh nhưng bật hơi mạnh. Khác hẳn ch tiếng Việt."
+          }
+        },
+        {
+          "id": "i-sh",
+          "kind": "initial",
+          "label": "sh",
+          "syllable": "shi1",
+          "hint": {
+            "en": "Like the sh in “shoe”, with the tongue tip curled back.",
+            "vi": "Uốn lưỡi, gần với s khi đọc uốn lưỡi (phân biệt s với x)."
+          }
+        },
+        {
+          "id": "i-r",
+          "kind": "initial",
+          "label": "r",
+          "syllable": "ri4",
+          "hint": {
+            "en": "Tongue curled back as for sh, but with the voice on — close to the s in “pleasure”. Not a rolled r.",
+            "vi": "Uốn lưỡi như sh nhưng có rung dây thanh, không rung lưỡi. Tiếng Việt không có âm tương đương — hãy nghe và bắt chước."
+          }
+        },
+        {
+          "id": "i-z",
+          "kind": "initial",
+          "label": "z",
+          "syllable": "zi1",
+          "hint": {
+            "en": "Tongue tip behind the top teeth, no puff of air — like the ds in “kids”.",
+            "vi": "Đầu lưỡi sau răng trên, không bật hơi — như “t” nối liền với “x”. Tiếng Việt không có âm này."
+          }
+        },
+        {
+          "id": "i-c",
+          "kind": "initial",
+          "label": "c",
+          "syllable": "ci1",
+          "hint": {
+            "en": "Like z with a strong puff of air — like the ts in “cats”. It is never “k”.",
+            "vi": "Như z nhưng bật hơi mạnh. Không đọc như c (k) của tiếng Việt."
+          }
+        },
+        {
+          "id": "i-s",
+          "kind": "initial",
+          "label": "s",
+          "syllable": "si1",
+          "hint": {
+            "en": "Like the s in “sun”.",
+            "vi": "Như x tiếng Việt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-finals-1",
+      "kind": "finals",
+      "title": {
+        "en": "Simple and compound finals",
+        "vi": "Vần đơn và vần ghép"
+      },
+      "body": {
+        "en": "A final is the rest of the syllable after the initial.\n\nStart with the single vowels a, o, e, i, u and ü. ü has no English equivalent: say “ee”, then round your lips without moving your tongue.\n\nThen the combinations ai, ei, ao, ou, and er, an “uh” with the tongue curled back.\n\nWith no initial in front, i, u and ü are written yi, wu and yu. After j, q, x, ü is written u.\n\nAfter z, c, s, zh, ch, sh and r, the letter i stands for a different sound, the special -i: the consonant simply buzzes on.",
+        "vi": "Vần là phần còn lại của âm tiết sau phụ âm đầu.\n\nBắt đầu với các nguyên âm đơn a, o, e, i, u và ü. Tiếng Việt không có ü: đọc “i” rồi tròn môi như “u”, giữ nguyên lưỡi.\n\nSau đó là các vần ghép ai, ei, ao, ou, và er — âm “ơ” uốn lưỡi.\n\nKhi không có phụ âm đầu, i, u, ü được viết là yi, wu, yu. Sau j, q, x, ü được viết là u.\n\nSau z, c, s, zh, ch, sh, r, chữ i là một âm khác, gọi là -i đặc biệt: chỉ kéo dài âm của phụ âm."
+      },
+      "sounds": [
+        {
+          "id": "f-a",
+          "kind": "final",
+          "label": "a",
+          "syllable": "a1",
+          "hint": {
+            "en": "Mouth wide open, like the a in “father”.",
+            "vi": "Mở miệng rộng, như a tiếng Việt."
+          }
+        },
+        {
+          "id": "f-o",
+          "kind": "final",
+          "label": "o",
+          "syllable": "o1",
+          "hint": {
+            "en": "Rounded lips, like the aw in “law”. After b, p, m, f there is a slight w before it.",
+            "vi": "Tròn môi, gần như “ô”. Sau b, p, m, f có âm lướt u nhẹ."
+          }
+        },
+        {
+          "id": "f-e",
+          "kind": "final",
+          "label": "e",
+          "syllable": "e1",
+          "hint": {
+            "en": "Lips spread, tongue pulled back — like the u in “duh”. Not the e in “bed”.",
+            "vi": "Gần giống “ơ”, không phải e tiếng Việt."
+          }
+        },
+        {
+          "id": "f-i",
+          "kind": "final",
+          "label": "i",
+          "syllable": "yi1",
+          "hint": {
+            "en": "Like the ee in “see”. Written yi when there is no initial; after z, c, s, zh, ch, sh, r it is the special -i.",
+            "vi": "Như i. Viết là yi khi không có phụ âm đầu; sau z, c, s, zh, ch, sh, r là âm -i đặc biệt."
+          }
+        },
+        {
+          "id": "f-apical-i",
+          "kind": "final",
+          "label": "-i (zi, zhi)",
+          "syllable": "zi1",
+          "hint": {
+            "en": "After z, c, s and zh, ch, sh, r, the letter i is not “ee”: hold the consonant and let it buzz on, with no new vowel.",
+            "vi": "Sau z, c, s và zh, ch, sh, r, chữ i không đọc là “i”: giữ nguyên vị trí của phụ âm và kéo dài âm đó, không thêm nguyên âm mới."
+          }
+        },
+        {
+          "id": "f-u",
+          "kind": "final",
+          "label": "u",
+          "syllable": "wu1",
+          "hint": {
+            "en": "Rounded lips, like the oo in “food”. Written wu when there is no initial.",
+            "vi": "Như u, tròn môi. Viết là wu khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-ü",
+          "kind": "final",
+          "label": "ü",
+          "syllable": "yu1",
+          "hint": {
+            "en": "Say “ee”, then round your lips without moving your tongue. Written yu alone and u after j, q, x.",
+            "vi": "Đọc “i” rồi tròn môi như “u”, giữ nguyên lưỡi — tiếng Việt không có âm này. Viết là yu khi đứng một mình, là u sau j, q, x."
+          }
+        },
+        {
+          "id": "f-ai",
+          "kind": "final",
+          "label": "ai",
+          "syllable": "ai1",
+          "hint": {
+            "en": "Like “eye”.",
+            "vi": "Như “ai”."
+          }
+        },
+        {
+          "id": "f-ei",
+          "kind": "final",
+          "label": "ei",
+          "syllable": "ei1",
+          "hint": {
+            "en": "Like the ay in “day”.",
+            "vi": "Gần như “ây”."
+          }
+        },
+        {
+          "id": "f-ao",
+          "kind": "final",
+          "label": "ao",
+          "syllable": "ao1",
+          "hint": {
+            "en": "Like the ow in “cow”.",
+            "vi": "Như “ao”."
+          }
+        },
+        {
+          "id": "f-ou",
+          "kind": "final",
+          "label": "ou",
+          "syllable": "ou1",
+          "hint": {
+            "en": "Like the o in “go”.",
+            "vi": "Gần như “âu”."
+          }
+        },
+        {
+          "id": "f-er",
+          "kind": "final",
+          "label": "er",
+          "syllable": "er2",
+          "hint": {
+            "en": "An “uh” with the tongue tip curled up, like American “er”.",
+            "vi": "Đọc “ơ” rồi uốn đầu lưỡi lên. Tiếng Việt không có âm này."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-finals-2",
+      "kind": "finals",
+      "title": {
+        "en": "Nasal finals: -n and -ng",
+        "vi": "Vần mũi: -n và -ng"
+      },
+      "body": {
+        "en": "Nasal finals end in -n or -ng, and the ending changes the word.\n\nFor -n, finish with the tip of the tongue touching behind the top teeth. For -ng, raise the back of the tongue, as in “sing”, and keep the tip down.\n\nKeep the pairs apart: an / ang, en / eng, in / ing.\n\nong always follows an initial, as in dōng.",
+        "vi": "Vần mũi kết thúc bằng -n hoặc -ng, và âm cuối làm thay đổi nghĩa của từ.\n\nVới -n, kết thúc bằng đầu lưỡi chạm sau răng trên. Với -ng, nâng cuống lưỡi lên như “ng” trong “sang”, đầu lưỡi để yên.\n\nHãy phân biệt các cặp an / ang, en / eng, in / ing.\n\nong luôn đi sau phụ âm đầu, như dōng."
+      },
+      "sounds": [
+        {
+          "id": "f-an",
+          "kind": "final",
+          "label": "an",
+          "syllable": "an1",
+          "hint": {
+            "en": "a + n: finish with the tongue tip behind the top teeth. Keep it apart from ang.",
+            "vi": "Như “an”: kết thúc với đầu lưỡi chạm sau răng trên. Đừng lẫn với ang."
+          }
+        },
+        {
+          "id": "f-ang",
+          "kind": "final",
+          "label": "ang",
+          "syllable": "ang1",
+          "hint": {
+            "en": "a + ng, as in “sung” but with an open a: the back of the tongue rises, the tip stays down.",
+            "vi": "Như “ang”: cuống lưỡi nâng lên, đầu lưỡi không chạm răng."
+          }
+        },
+        {
+          "id": "f-en",
+          "kind": "final",
+          "label": "en",
+          "syllable": "en1",
+          "hint": {
+            "en": "A short “uh” + n, like the un in “fun”.",
+            "vi": "Gần giống “ân”."
+          }
+        },
+        {
+          "id": "f-eng",
+          "kind": "final",
+          "label": "eng",
+          "syllable": "eng1",
+          "hint": {
+            "en": "A short “uh” + ng, like the ung in “lung”.",
+            "vi": "Gần giống “âng”."
+          }
+        },
+        {
+          "id": "f-ong",
+          "kind": "final",
+          "label": "ong",
+          "syllable": "dong1",
+          "hint": {
+            "en": "“oo” + ng, with rounded lips. It always comes after an initial: dōng.",
+            "vi": "Gần giống “ung”, tròn môi. Luôn đi sau phụ âm đầu: dōng."
+          }
+        },
+        {
+          "id": "f-in",
+          "kind": "final",
+          "label": "in",
+          "syllable": "yin1",
+          "hint": {
+            "en": "“ee” + n, like the een in “seen”. Written yin with no initial.",
+            "vi": "Như “in”. Viết là yin khi không có phụ âm đầu. Đừng lẫn với ing."
+          }
+        },
+        {
+          "id": "f-ing",
+          "kind": "final",
+          "label": "ing",
+          "syllable": "ying1",
+          "hint": {
+            "en": "“ee” + ng, like the ing in “sing”. Written ying with no initial.",
+            "vi": "Gần giống “inh”. Viết là ying khi không có phụ âm đầu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-finals-3",
+      "kind": "finals",
+      "title": {
+        "en": "Finals with i, u, ü",
+        "vi": "Vần bắt đầu bằng i, u, ü"
+      },
+      "body": {
+        "en": "Many finals begin with a short i, u or ü glide.\n\nWith no initial they are spelled with y or w: ya, ye, yao, you, yan, yang, yong; wa, wo, wai, wei, wan, wen, wang, weng; yue, yuan, yun.\n\nAfter an initial, three are written short: iou → iu (liù), uei → ui (guì), uen → un (lùn). The middle vowel is still heard.\n\nAfter j, q, x, the ü finals drop their dots: jue, quan, xun.\n\nian sounds close to “yen”, not “yan”.",
+        "vi": "Nhiều vần bắt đầu bằng âm lướt i, u hoặc ü.\n\nKhi không có phụ âm đầu, chúng được viết với y hoặc w: ya, ye, yao, you, yan, yang, yong; wa, wo, wai, wei, wan, wen, wang, weng; yue, yuan, yun.\n\nSau phụ âm đầu, ba vần được viết rút gọn: iou → iu (liù), uei → ui (guì), uen → un (lùn). Nguyên âm ở giữa vẫn được đọc.\n\nSau j, q, x, các vần ü bỏ hai chấm: jue, quan, xun.\n\nian đọc gần như “iên”, không phải “ian”; yuan đọc gần như “uyên”."
+      },
+      "sounds": [
+        {
+          "id": "f-ia",
+          "kind": "final",
+          "label": "ia",
+          "syllable": "ya1",
+          "hint": {
+            "en": "A quick i gliding into a, like the ya in “yard”. Written ya with no initial.",
+            "vi": "i lướt nhanh sang a. Viết là ya khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-ie",
+          "kind": "final",
+          "label": "ie",
+          "syllable": "ye1",
+          "hint": {
+            "en": "Like the ye in “yes”. Written ye with no initial.",
+            "vi": "Gần như “iê”. Viết là ye khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-iao",
+          "kind": "final",
+          "label": "iao",
+          "syllable": "yao1",
+          "hint": {
+            "en": "i gliding into ao, like “yow”. Written yao with no initial.",
+            "vi": "i lướt sang ao, đọc liền một hơi. Viết là yao khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-iou",
+          "kind": "final",
+          "label": "iou (iu)",
+          "syllable": "you1",
+          "hint": {
+            "en": "Like the yo in “yoke”. Written iu after an initial (liù), but the o is still heard.",
+            "vi": "i lướt sang ou. Sau phụ âm đầu viết là iu (liù) nhưng vẫn nghe âm o ở giữa."
+          }
+        },
+        {
+          "id": "f-ian",
+          "kind": "final",
+          "label": "ian",
+          "syllable": "yan1",
+          "hint": {
+            "en": "Sounds like “yen”, not “yan”.",
+            "vi": "Đọc gần như “iên”, không phải “ian”."
+          }
+        },
+        {
+          "id": "f-iang",
+          "kind": "final",
+          "label": "iang",
+          "syllable": "yang1",
+          "hint": {
+            "en": "i gliding into ang, like “yahng”. Written yang with no initial.",
+            "vi": "i lướt sang ang. Viết là yang khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-iong",
+          "kind": "final",
+          "label": "iong",
+          "syllable": "yong1",
+          "hint": {
+            "en": "i gliding into ong, like “yoong”. Written yong with no initial.",
+            "vi": "i lướt sang ong, tròn môi. Viết là yong khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-ua",
+          "kind": "final",
+          "label": "ua",
+          "syllable": "wa1",
+          "hint": {
+            "en": "Like the wa in “wah”. Written wa with no initial.",
+            "vi": "Gần như “oa”. Viết là wa khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-uo",
+          "kind": "final",
+          "label": "uo",
+          "syllable": "wo1",
+          "hint": {
+            "en": "Like “waw”: rounded lips throughout. Written wo with no initial.",
+            "vi": "Gần như “uô”. Viết là wo khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-uai",
+          "kind": "final",
+          "label": "uai",
+          "syllable": "wai1",
+          "hint": {
+            "en": "Like “why”. Written wai with no initial.",
+            "vi": "Gần như “oai”. Viết là wai khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-uei",
+          "kind": "final",
+          "label": "uei (ui)",
+          "syllable": "wei1",
+          "hint": {
+            "en": "Like “way”. Written ui after an initial (guì), wei with none.",
+            "vi": "Gần như “uây”. Sau phụ âm đầu viết là ui (guì); khi đứng một mình viết wei."
+          }
+        },
+        {
+          "id": "f-uan",
+          "kind": "final",
+          "label": "uan",
+          "syllable": "wan1",
+          "hint": {
+            "en": "Like the wan in “want”. After j, q, x, y the same spelling is üan.",
+            "vi": "Gần như “oan”. Sau j, q, x, y cách viết này là üan."
+          }
+        },
+        {
+          "id": "f-uen",
+          "kind": "final",
+          "label": "uen (un)",
+          "syllable": "wen1",
+          "hint": {
+            "en": "w + a short “uh” + n, like “one”. Written un after an initial (lùn), wen with none.",
+            "vi": "Gần như “uân”. Sau phụ âm đầu viết là un (lùn); khi đứng một mình viết wen."
+          }
+        },
+        {
+          "id": "f-uang",
+          "kind": "final",
+          "label": "uang",
+          "syllable": "wang1",
+          "hint": {
+            "en": "Like “wahng”. Written wang with no initial.",
+            "vi": "Gần như “oang”. Viết là wang khi không có phụ âm đầu."
+          }
+        },
+        {
+          "id": "f-ueng",
+          "kind": "final",
+          "label": "ueng",
+          "syllable": "weng1",
+          "hint": {
+            "en": "w + eng. It only occurs on its own, as weng.",
+            "vi": "w + eng. Chỉ xuất hiện khi đứng một mình: weng."
+          }
+        },
+        {
+          "id": "f-üe",
+          "kind": "final",
+          "label": "üe",
+          "syllable": "yue1",
+          "hint": {
+            "en": "Round your lips for ü, then open into “eh”. Written yue alone and ue after j, q, x.",
+            "vi": "Gần như “uyê”. Viết là yue khi đứng một mình, là ue sau j, q, x."
+          }
+        },
+        {
+          "id": "f-üan",
+          "kind": "final",
+          "label": "üan",
+          "syllable": "yuan1",
+          "hint": {
+            "en": "ü gliding into a short “en”. Written yuan alone and uan after j, q, x.",
+            "vi": "Gần như “uyên”. Viết là yuan khi đứng một mình, là uan sau j, q, x."
+          }
+        },
+        {
+          "id": "f-ün",
+          "kind": "final",
+          "label": "ün",
+          "syllable": "yun1",
+          "hint": {
+            "en": "ü + n, lips rounded. Written yun alone and un after j, q, x.",
+            "vi": "ü + n, tròn môi. Tiếng Việt không có vần tương đương — hãy nghe và bắt chước. Viết là yun khi đứng một mình, là un sau j, q, x."
+          }
+        }
+      ]
+    },
+    {
+      "id": "u-tone-drill",
+      "kind": "tone-drill",
+      "title": {
+        "en": "Tone drill",
+        "vi": "Luyện nghe thanh điệu"
+      },
+      "body": {
+        "en": "You will hear one syllable. Choose which of its four tones you heard.\n\nIf you miss one, play all four and compare them.",
+        "vi": "Bạn sẽ nghe một âm tiết. Hãy chọn thanh điệu bạn vừa nghe trong bốn thanh.\n\nNếu chọn sai, hãy nghe lại cả bốn thanh để so sánh."
+      },
+      "drill": {
+        "toneSets": [
+          "ma",
+          "ba",
+          "yi",
+          "shi",
+          "wu",
+          "qi",
+          "xi",
+          "tang",
+          "tong",
+          "tian"
+        ]
+      }
+    },
+    {
+      "id": "u-syllable-drill",
+      "kind": "syllable-drill",
+      "title": {
+        "en": "Sound drill: easily confused pairs",
+        "vi": "Luyện nghe: các cặp âm dễ nhầm"
+      },
+      "body": {
+        "en": "You will hear one syllable. Choose it from syllables that differ by a single sound.\n\nThe tone is always the same, so listen only to the sounds.\n\nThe sets cover the usual traps: zh, ch, sh and r; j, q and x; z, c and s; n and l; b and p; d and t; g and k; an, ang, en and eng; in and ing; u and ü.",
+        "vi": "Bạn sẽ nghe một âm tiết. Hãy chọn đúng âm tiết đó giữa các âm tiết chỉ khác nhau một âm.\n\nThanh điệu luôn giống nhau, nên chỉ cần chú ý đến âm.\n\nCác nhóm luyện những chỗ dễ nhầm: zh, ch, sh, r; j, q, x; z, c, s; n và l; b và p; d và t; g và k; an, ang, en, eng; in và ing; u và ü."
+      },
+      "drill": {
+        "groups": [
+          {
+            "syllables": [
+              "zhi1",
+              "ji1",
+              "zi1"
+            ]
+          },
+          {
+            "syllables": [
+              "chi1",
+              "qi1",
+              "ci1"
+            ]
+          },
+          {
+            "syllables": [
+              "shi1",
+              "xi1",
+              "si1"
+            ]
+          },
+          {
+            "syllables": [
+              "zhu1",
+              "ju1",
+              "zu1"
+            ],
+            "key": [
+              "zhu1",
+              "ju1"
+            ]
+          },
+          {
+            "syllables": [
+              "chu1",
+              "qu1",
+              "cu1"
+            ],
+            "key": [
+              "chu1",
+              "qu1"
+            ]
+          },
+          {
+            "syllables": [
+              "shu1",
+              "xu1",
+              "su1"
+            ],
+            "key": [
+              "shu1",
+              "xu1"
+            ]
+          },
+          {
+            "syllables": [
+              "zao3",
+              "zhao3",
+              "cao3",
+              "chao3"
+            ],
+            "key": [
+              "zao3",
+              "zhao3"
+            ]
+          },
+          {
+            "syllables": [
+              "ci2",
+              "chi2",
+              "qi2"
+            ],
+            "key": [
+              "ci2",
+              "chi2"
+            ]
+          },
+          {
+            "syllables": [
+              "si4",
+              "shi4",
+              "xi4"
+            ],
+            "key": [
+              "si4",
+              "shi4"
+            ]
+          },
+          {
+            "syllables": [
+              "san1",
+              "shan1",
+              "sang1",
+              "shang1"
+            ],
+            "key": [
+              "san1",
+              "shan1"
+            ]
+          },
+          {
+            "syllables": [
+              "su4",
+              "shu4",
+              "xu4"
+            ],
+            "key": [
+              "su4",
+              "shu4"
+            ]
+          },
+          {
+            "syllables": [
+              "ni3",
+              "li3",
+              "nv3",
+              "lv3"
+            ],
+            "key": [
+              "ni3",
+              "li3"
+            ]
+          },
+          {
+            "syllables": [
+              "nan2",
+              "lan2",
+              "nang2",
+              "lang2"
+            ],
+            "key": [
+              "nan2",
+              "lan2"
+            ]
+          },
+          {
+            "syllables": [
+              "nao3",
+              "lao3",
+              "niao3",
+              "liao3"
+            ],
+            "key": [
+              "nao3",
+              "lao3"
+            ]
+          },
+          {
+            "syllables": [
+              "nian2",
+              "lian2",
+              "niang2",
+              "liang2"
+            ],
+            "key": [
+              "nian2",
+              "lian2"
+            ]
+          },
+          {
+            "syllables": [
+              "nv3",
+              "lv3",
+              "nu3",
+              "lu3"
+            ],
+            "key": [
+              "nv3",
+              "lv3"
+            ]
+          },
+          {
+            "syllables": [
+              "ba4",
+              "pa4",
+              "fa4"
+            ],
+            "key": [
+              "ba4",
+              "pa4"
+            ]
+          },
+          {
+            "syllables": [
+              "da4",
+              "ta4",
+              "na4",
+              "la4"
+            ],
+            "key": [
+              "da4",
+              "ta4"
+            ]
+          },
+          {
+            "syllables": [
+              "ge1",
+              "ke1",
+              "he1"
+            ],
+            "key": [
+              "ge1",
+              "ke1"
+            ]
+          },
+          {
+            "syllables": [
+              "ban1",
+              "bang1",
+              "ben1",
+              "beng1"
+            ],
+            "key": [
+              "ban1",
+              "bang1"
+            ]
+          },
+          {
+            "syllables": [
+              "fan4",
+              "fang4",
+              "fen4",
+              "feng4"
+            ],
+            "key": [
+              "fan4",
+              "fang4"
+            ]
+          },
+          {
+            "syllables": [
+              "zhan4",
+              "zhang4",
+              "zhen4",
+              "zheng4"
+            ],
+            "key": [
+              "zhan4",
+              "zhang4"
+            ]
+          },
+          {
+            "syllables": [
+              "men2",
+              "meng2",
+              "man2",
+              "mang2"
+            ],
+            "key": [
+              "men2",
+              "meng2"
+            ]
+          },
+          {
+            "syllables": [
+              "fen1",
+              "feng1",
+              "fan1",
+              "fang1"
+            ],
+            "key": [
+              "fen1",
+              "feng1"
+            ]
+          },
+          {
+            "syllables": [
+              "xin1",
+              "xing1",
+              "xun1"
+            ],
+            "key": [
+              "xin1",
+              "xing1"
+            ]
+          },
+          {
+            "syllables": [
+              "jin1",
+              "jing1",
+              "jun1"
+            ],
+            "key": [
+              "jin1",
+              "jing1"
+            ]
+          },
+          {
+            "syllables": [
+              "qin3",
+              "qing3",
+              "qian3"
+            ],
+            "key": [
+              "qin3",
+              "qing3"
+            ]
+          },
+          {
+            "syllables": [
+              "lu4",
+              "lv4",
+              "li4"
+            ],
+            "key": [
+              "lu4",
+              "lv4"
+            ]
+          },
+          {
+            "syllables": [
+              "nu3",
+              "nv3",
+              "ni3"
+            ],
+            "key": [
+              "nu3",
+              "nv3"
+            ]
+          },
+          {
+            "syllables": [
+              "xian1",
+              "xiang1",
+              "xuan1"
+            ],
+            "key": [
+              "xian1",
+              "xiang1"
+            ]
+          },
+          {
+            "syllables": [
+              "jian4",
+              "jiang4",
+              "juan4"
+            ],
+            "key": [
+              "jian4",
+              "jiang4"
+            ]
+          },
+          {
+            "syllables": [
+              "chuan2",
+              "chuang2",
+              "chun2"
+            ],
+            "key": [
+              "chuan2",
+              "chuang2"
+            ]
+          },
+          {
+            "syllables": [
+              "xie4",
+              "xue4",
+              "xia4"
+            ],
+            "key": [
+              "xie4",
+              "xue4"
+            ]
+          },
+          {
+            "syllables": [
+              "qian2",
+              "quan2",
+              "qiang2"
+            ],
+            "key": [
+              "qian2",
+              "quan2"
+            ]
+          },
+          {
+            "syllables": [
+              "zhi4",
+              "chi4",
+              "shi4",
+              "ri4"
+            ]
+          },
+          {
+            "syllables": [
+              "ji4",
+              "qi4",
+              "xi4"
+            ]
+          },
+          {
+            "syllables": [
+              "zi4",
+              "ci4",
+              "si4"
+            ]
+          },
+          {
+            "syllables": [
+              "an1",
+              "ang1",
+              "en1",
+              "eng1"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

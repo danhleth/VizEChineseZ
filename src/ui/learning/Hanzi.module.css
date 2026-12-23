@@ -1,0 +1,32 @@
+.hz {
+  font-family: var(--font-hanzi);
+}
+
+.inline {
+  font-size: var(--hz-inline);
+  line-height: 1;
+}
+
+.sentence {
+  font-size: var(--text-xl);
+  line-height: var(--leading-hanzi);
+}
+
+.row {
+  font-size: var(--hz-row);
+  line-height: 1.2;
+}
+
+.option {
+  font-size: var(--hz-option);
+  line-height: 1.2;
+}
+
+.display {
+  font-size: var(--text-4xl);
+  line-height: 1;
+}
+
+.kai {
+  font-family: var(--font-hanzi-kai);
+}

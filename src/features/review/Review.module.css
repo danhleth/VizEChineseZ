@@ -1,0 +1,126 @@
+/* Review session (design.md §6 "/review"). Layout only; the card, grades and buttons come from
+   the design system. */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.listen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+}
+
+.gloss {
+  margin-top: var(--space-4);
+}
+
+.example {
+  margin-top: var(--space-4);
+  text-align: left;
+}
+
+/* Ambiguity notes (one right answer per card): shared sound, shared meaning. */
+.note {
+  font-size: var(--text-sm);
+  line-height: var(--leading-body);
+  color: var(--c-ink-2);
+  text-align: center;
+}
+
+.context {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+  text-align: center;
+}
+
+.alternatives {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.alternative {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+}
+
+.alternative + .alternative {
+  padding-top: var(--space-4);
+  border-top: var(--border-w) dashed var(--c-rule);
+}
+
+.altGloss {
+  text-align: center;
+}
+
+.others {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: var(--border-w) dashed var(--c-rule);
+}
+
+.otherList {
+  display: grid;
+  gap: var(--space-1);
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+
+.otherHanzi {
+  font-family: var(--font-hanzi);
+  font-size: var(--text-xl);
+}
+
+.otherLesson {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  text-align: center;
+  padding: var(--space-7) 0 var(--space-5);
+}
+
+.title {
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+}
+
+.result {
+  font-family: var(--font-gloss);
+  font-size: var(--text-xl);
+  line-height: var(--leading-body);
+}
+
+.meta {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.actions {
+  display: grid;
+  gap: var(--space-3);
+}

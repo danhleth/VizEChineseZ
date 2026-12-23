@@ -1,0 +1,77 @@
+.dialog {
+  /* Phone: bottom sheet. */
+  margin: auto 0 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: calc(100dvh - var(--space-6));
+  padding: 0;
+  border: var(--sheet-border);
+  border-bottom: 0;
+  border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  box-shadow: var(--shadow-2);
+  overflow-y: auto;
+}
+
+.dialog[open] {
+  animation: sheet-in var(--dur-base) var(--ease-enter);
+}
+
+.dialog::backdrop {
+  background: var(--c-scrim);
+}
+
+.inner {
+  padding: var(--space-5) var(--gutter) calc(var(--space-4) + env(safe-area-inset-bottom));
+}
+
+.title {
+  font-family: var(--font-gloss);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+}
+
+.body {
+  margin-top: var(--space-3);
+  font-size: var(--text-md);
+  line-height: 1.5;
+  color: var(--c-ink-2);
+}
+
+.body > * + * {
+  margin-top: var(--space-2);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+
+@media (min-width: 840px) {
+  .dialog {
+    margin: auto;
+    width: calc(100% - 2 * var(--gutter-wide));
+    max-width: 28rem;
+    border-bottom: var(--sheet-border);
+    border-radius: var(--radius-sheet);
+  }
+
+  .inner {
+    padding: var(--space-5) var(--space-5) var(--space-5);
+  }
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(var(--distance-sheet));
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}

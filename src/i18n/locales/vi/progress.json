@@ -1,0 +1,14 @@
+{
+  "title": "Tiến độ",
+  "ofHsk": "HSK 1",
+  "learned": "Đã học {{learned}}/{{total}} từ, trong đó {{known}} từ đã thuộc",
+  "firstRun": "Học xong Bài 1 để bắt đầu lấp đầy bảng này.",
+  "startLesson": "Bắt đầu {{lesson}}",
+  "currentStreak": "Chuỗi hiện tại (ngày)",
+  "bestStreak": "Chuỗi dài nhất (ngày)",
+  "accuracyNone": "Độ chính xác khi ôn: có sau lượt ôn đầu tiên",
+  "accuracyPending": "Độ chính xác khi ôn: được tính khi từ quay lại sau một ngày trở lên",
+  "characters": "Chữ đã tập viết",
+  "accuracy_other": "Độ chính xác khi ôn, {{count}} lượt ôn cách nhau từ một ngày",
+  "wellKnownHint": "Một từ được tính là đã thuộc sau khoảng ba tuần ôn tốt."
+}

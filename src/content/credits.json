@@ -1,0 +1,251 @@
+{
+  "sources": [
+    {
+      "id": "complete-hsk-vocabulary",
+      "name": "Complete HSK Vocabulary (drkameleon)",
+      "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+      "license": "MIT (repository); English definitions from CC-CEDICT, CC BY-SA 4.0",
+      "licenseUrl": "https://github.com/drkameleon/complete-hsk-vocabulary/blob/main/LICENSE",
+      "attribution": "Complete HSK Vocabulary, Copyright (c) 2026 Yanis Zafirópulos (aka Dr.Kameleon), MIT License. Its English definitions come from CC-CEDICT (MDBG), CC BY-SA 4.0.",
+      "usedFor": {
+        "en": "The HSK 1 word list (old HSK, 150 words), pinyin and English meanings",
+        "vi": "Danh sách 150 từ HSK 1 (HSK cũ), phiên âm pinyin và nghĩa tiếng Anh"
+      },
+      "modified": true
+    },
+    {
+      "id": "cc-cedict",
+      "name": "CC-CEDICT",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "CC-CEDICT, MDBG and the CC-CEDICT contributors, licensed under CC BY-SA 4.0. Reached through Complete HSK Vocabulary (English) and CVDICT (Vietnamese).",
+      "usedFor": {
+        "en": "The dictionary behind the English meanings and the base of the Vietnamese translation",
+        "vi": "Từ điển gốc của nghĩa tiếng Anh và là cơ sở cho bản dịch tiếng Việt"
+      },
+      "modified": true
+    },
+    {
+      "id": "cvdict",
+      "name": "CVDICT — Từ điển Hán Việt (Phong Phan)",
+      "url": "https://github.com/ph0ngp/CVDICT",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "CVDICT by Phong Phan, CC BY-SA 4.0 — a Vietnamese translation of CC-CEDICT made mostly by a fine-tuned machine-translation model and partly checked by hand. Vietnamese meanings taken from it are marked as machine-translated.",
+      "usedFor": {
+        "en": "Vietnamese meanings (machine-translated, marked as such)",
+        "vi": "Nghĩa tiếng Việt (dịch máy, có đánh dấu)"
+      },
+      "modified": true
+    },
+    {
+      "id": "makemeahanzi",
+      "name": "Make Me a Hanzi — dictionary.txt (Shaunak Kishore)",
+      "url": "https://github.com/skishore/makemeahanzi",
+      "license": "LGPL-3.0-or-later",
+      "licenseUrl": "https://www.gnu.org/licenses/lgpl-3.0.html",
+      "attribution": "Make Me a Hanzi by Shaunak Kishore; dictionary.txt (derived from Unihan and CJKlib) is used under the GNU Lesser General Public License v3 or later. The app ships an unmodified extract (radical, decomposition, etymology) for the HSK 1 characters.",
+      "usedFor": {
+        "en": "Character radicals, components and origin hints",
+        "vi": "Bộ thủ, thành phần và gợi ý nguồn gốc của chữ Hán"
+      },
+      "modified": true
+    },
+    {
+      "id": "hanzi-writer-data",
+      "name": "Hanzi Writer Data (David Chanin), from Make Me a Hanzi graphics",
+      "url": "https://github.com/chanind/hanzi-writer-data",
+      "license": "Arphic Public License",
+      "licenseUrl": "https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT",
+      "attribution": "Stroke data from hanzi-writer-data by David Chanin, derived from Make Me a Hanzi graphics.txt, itself derived from Arphic PL KaitiM GB and Arphic PL UKai (Copyright (c) 1999 Arphic Technology Co., Ltd.). Distributed unmodified under the Arphic Public License.",
+      "usedFor": {
+        "en": "Stroke-order animations and the writing quiz",
+        "vi": "Hoạt ảnh thứ tự nét và bài luyện viết"
+      },
+      "modified": false
+    },
+    {
+      "id": "tatoeba",
+      "name": "Tatoeba",
+      "url": "https://tatoeba.org",
+      "license": "CC BY 2.0 FR",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/fr/",
+      "attribution": "Example sentences and their translations from Tatoeba (https://tatoeba.org), CC BY 2.0 FR. Each example keeps its Tatoeba sentence number.",
+      "usedFor": {
+        "en": "Example sentences with English and Vietnamese translations",
+        "vi": "Câu ví dụ kèm bản dịch tiếng Anh và tiếng Việt"
+      },
+      "modified": true
+    },
+    {
+      "id": "audio-cmn",
+      "name": "Audio-CMN (Hugo Lopez; speakers Chen Wang and Yue Tan)",
+      "url": "https://github.com/hugolpz/audio-cmn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Audio-CMN (CC BY-SA 4.0, 2015): syllable recordings by Chen Wang, Hugo Pierre Lopez; word recordings by Yue Tan, Nicolas Vion, Hugo Pierre Lopez (from the SWAC / Shtooka collection). 24 kbit/s files shipped unmodified.",
+      "usedFor": {
+        "en": "Recorded pronunciation of words and syllables",
+        "vi": "Bản ghi âm phát âm của từ và âm tiết"
+      },
+      "modified": false
+    },
+    {
+      "id": "pinyin-pro",
+      "name": "pinyin-pro (zh-lx)",
+      "url": "https://github.com/zh-lx/pinyin-pro",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "pinyin-pro by zh-lx, MIT License — used at build time for sentence segmentation and for the pinyin of example-sentence words outside the HSK 1 list (tone changes of 一 and 不).",
+      "usedFor": {
+        "en": "Pinyin of example sentences (build time only)",
+        "vi": "Pinyin của câu ví dụ (chỉ dùng khi tạo dữ liệu)"
+      },
+      "modified": false
+    },
+    {
+      "id": "echinesez-team",
+      "name": "EChineseZ team (AI-assisted, reviewable)",
+      "url": null,
+      "license": "CC BY-SA 4.0 (as part of the generated content bundle)",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Lesson order, lesson titles and notes, pinyin-foundation explanations and drills, and corrections to source data were written by the EChineseZ team (AI agents) and are open to review. They are marked as team-written in the data.",
+      "usedFor": {
+        "en": "Lesson sequence and notes, pinyin explanations, corrections",
+        "vi": "Thứ tự bài học, ghi chú, giải thích pinyin và các chỉnh sửa"
+      },
+      "modified": false
+    },
+    {
+      "id": "hanzi-writer",
+      "name": "Hanzi Writer (David Chanin)",
+      "url": "https://github.com/chanind/hanzi-writer",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "Hanzi Writer by David Chanin, MIT License.",
+      "usedFor": {
+        "en": "Stroke animation and writing quiz",
+        "vi": "Hoạt ảnh nét chữ và bài luyện viết"
+      },
+      "modified": false
+    },
+    {
+      "id": "ts-fsrs",
+      "name": "ts-fsrs (Open Spaced Repetition)",
+      "url": "https://github.com/open-spaced-repetition/ts-fsrs",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "ts-fsrs by the Open Spaced Repetition project, MIT License.",
+      "usedFor": {
+        "en": "Review scheduling",
+        "vi": "Lên lịch ôn tập"
+      },
+      "modified": false
+    },
+    {
+      "id": "dexie",
+      "name": "Dexie.js and dexie-react-hooks (David Fahlander)",
+      "url": "https://dexie.org",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "attribution": "Dexie.js and dexie-react-hooks by David Fahlander, Apache License 2.0.",
+      "usedFor": {
+        "en": "On-device storage of progress",
+        "vi": "Lưu tiến độ trên thiết bị"
+      },
+      "modified": false
+    },
+    {
+      "id": "react",
+      "name": "React and React DOM",
+      "url": "https://react.dev",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "React and React DOM, Copyright (c) Meta Platforms, Inc. and affiliates, MIT License.",
+      "usedFor": {
+        "en": "User interface",
+        "vi": "Giao diện người dùng"
+      },
+      "modified": false
+    },
+    {
+      "id": "react-router",
+      "name": "React Router (Remix Software)",
+      "url": "https://github.com/remix-run/react-router",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "React Router by Remix Software, MIT License.",
+      "usedFor": {
+        "en": "Navigation between screens",
+        "vi": "Điều hướng giữa các màn hình"
+      },
+      "modified": false
+    },
+    {
+      "id": "i18next",
+      "name": "i18next and react-i18next",
+      "url": "https://www.i18next.com",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "i18next and react-i18next by Jan Mühlemann and contributors, MIT License.",
+      "usedFor": {
+        "en": "English and Vietnamese interface",
+        "vi": "Giao diện tiếng Anh và tiếng Việt"
+      },
+      "modified": false
+    },
+    {
+      "id": "zod",
+      "name": "Zod (Colin McDonnell)",
+      "url": "https://zod.dev",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "Zod by Colin McDonnell, MIT License.",
+      "usedFor": {
+        "en": "Checking content and backup files",
+        "vi": "Kiểm tra dữ liệu và tệp sao lưu"
+      },
+      "modified": false
+    },
+    {
+      "id": "workbox",
+      "name": "Workbox (Google)",
+      "url": "https://github.com/GoogleChrome/workbox",
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attribution": "Workbox by Google LLC, MIT License.",
+      "usedFor": {
+        "en": "Offline use and installation",
+        "vi": "Dùng ngoại tuyến và cài đặt ứng dụng"
+      },
+      "modified": false
+    },
+    {
+      "id": "font-andika",
+      "name": "Andika (SIL International)",
+      "url": "https://software.sil.org/andika/",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://openfontlicense.org/open-font-license-official-text/",
+      "attribution": "Andika, Copyright (c) SIL International, licensed under the SIL Open Font License 1.1. Self-hosted from the @fontsource/andika package (Fontsource), unmodified.",
+      "usedFor": {
+        "en": "Interface font for Latin text, pinyin and Vietnamese",
+        "vi": "Phông chữ giao diện cho chữ Latinh, pinyin và tiếng Việt"
+      },
+      "modified": false
+    },
+    {
+      "id": "font-charis-sil",
+      "name": "Charis SIL (SIL International)",
+      "url": "https://software.sil.org/charis/",
+      "license": "OFL-1.1",
+      "licenseUrl": "https://openfontlicense.org/open-font-license-official-text/",
+      "attribution": "Charis SIL, Copyright (c) SIL International, licensed under the SIL Open Font License 1.1. Self-hosted from the @fontsource/charis-sil package (Fontsource), unmodified.",
+      "usedFor": {
+        "en": "Interface font for Latin text, pinyin and Vietnamese",
+        "vi": "Phông chữ giao diện cho chữ Latinh, pinyin và tiếng Việt"
+      },
+      "modified": false
+    }
+  ]
+}

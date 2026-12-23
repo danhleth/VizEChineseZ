@@ -1,0 +1,44 @@
+.switch {
+  position: relative;
+  width: 52px;
+  height: 32px;
+  flex: none;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--c-ink);
+  transition: background-color var(--dur-quick) var(--ease-standard);
+}
+
+/* 48 px hit area. */
+.switch::before {
+  content: '';
+  position: absolute;
+  inset: -8px -2px;
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 24px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--c-on-ink);
+  transition: left var(--dur-quick) var(--ease-standard);
+}
+
+.switch[aria-checked='false'] {
+  background: var(--c-sunk);
+  box-shadow: inset 0 0 0 1.5px var(--c-rule-strong);
+}
+
+.switch[aria-checked='false']::after {
+  left: 4px;
+  background: var(--c-rule-strong);
+}
+
+.switch:disabled {
+  opacity: 0.55;
+}

@@ -1,0 +1,62 @@
+.strip {
+  display: grid;
+  grid-template-columns: repeat(var(--n), auto);
+  justify-content: center;
+  row-gap: var(--space-2);
+}
+
+/* Neighbouring cells share a border, so a word reads as one strip. */
+.joined {
+  margin-left: calc(var(--border-w-strong) * -1);
+}
+
+.py {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target-min);
+  font-family: var(--font-pinyin);
+  font-size: var(--text-2xl);
+  letter-spacing: var(--tracking-pinyin);
+  line-height: var(--leading-pinyin);
+  white-space: nowrap;
+}
+
+.quiz .py {
+  font-size: var(--text-xl);
+}
+
+.full {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+}
+
+.t1 {
+  color: var(--c-tone-1);
+}
+
+.t2 {
+  color: var(--c-tone-2);
+}
+
+.t3 {
+  color: var(--c-tone-3);
+}
+
+.t4 {
+  color: var(--c-tone-4);
+}
+
+.t5 {
+  color: var(--c-tone-5);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,653 @@
+{
+  "lessons": [
+    {
+      "id": "f-tones",
+      "stage": "foundation",
+      "order": 1,
+      "title": {
+        "en": "The four tones",
+        "vi": "Bốn thanh điệu"
+      },
+      "theme": "tones",
+      "wordIds": [],
+      "unitId": "u-tones"
+    },
+    {
+      "id": "f-initials-1",
+      "stage": "foundation",
+      "order": 2,
+      "title": {
+        "en": "Initials: b p m f d t n l",
+        "vi": "Phụ âm đầu: b p m f d t n l"
+      },
+      "theme": "initials",
+      "wordIds": [],
+      "unitId": "u-initials-1"
+    },
+    {
+      "id": "f-initials-2",
+      "stage": "foundation",
+      "order": 3,
+      "title": {
+        "en": "Initials: g k h j q x",
+        "vi": "Phụ âm đầu: g k h j q x"
+      },
+      "theme": "initials",
+      "wordIds": [],
+      "unitId": "u-initials-2"
+    },
+    {
+      "id": "f-initials-3",
+      "stage": "foundation",
+      "order": 4,
+      "title": {
+        "en": "Initials: zh ch sh r z c s",
+        "vi": "Phụ âm đầu: zh ch sh r z c s"
+      },
+      "theme": "initials",
+      "wordIds": [],
+      "unitId": "u-initials-3"
+    },
+    {
+      "id": "f-finals-1",
+      "stage": "foundation",
+      "order": 5,
+      "title": {
+        "en": "Simple and compound finals",
+        "vi": "Vần đơn và vần ghép"
+      },
+      "theme": "finals",
+      "wordIds": [],
+      "unitId": "u-finals-1"
+    },
+    {
+      "id": "f-finals-2",
+      "stage": "foundation",
+      "order": 6,
+      "title": {
+        "en": "Nasal finals: -n and -ng",
+        "vi": "Vần mũi: -n và -ng"
+      },
+      "theme": "finals",
+      "wordIds": [],
+      "unitId": "u-finals-2"
+    },
+    {
+      "id": "f-finals-3",
+      "stage": "foundation",
+      "order": 7,
+      "title": {
+        "en": "Finals with i, u, ü",
+        "vi": "Vần bắt đầu bằng i, u, ü"
+      },
+      "theme": "finals",
+      "wordIds": [],
+      "unitId": "u-finals-3"
+    },
+    {
+      "id": "f-tone-drill",
+      "stage": "foundation",
+      "order": 8,
+      "title": {
+        "en": "Tone drill",
+        "vi": "Luyện nghe thanh điệu"
+      },
+      "theme": "drill",
+      "wordIds": [],
+      "unitId": "u-tone-drill"
+    },
+    {
+      "id": "f-syllable-drill",
+      "stage": "foundation",
+      "order": 9,
+      "title": {
+        "en": "Sound drill: easily confused pairs",
+        "vi": "Luyện nghe: các cặp âm dễ nhầm"
+      },
+      "theme": "drill",
+      "wordIds": [],
+      "unitId": "u-syllable-drill"
+    },
+    {
+      "id": "l-01",
+      "stage": "hsk1",
+      "order": 10,
+      "title": {
+        "en": "Hello!",
+        "vi": "Xin chào!"
+      },
+      "theme": "greetings",
+      "wordIds": [
+        "w-你",
+        "w-好",
+        "w-我",
+        "w-他",
+        "w-她",
+        "w-再见"
+      ],
+      "note": {
+        "en": "你好 nǐ hǎo means “hello”. It is the everyday greeting, and it is literally 你 “you” + 好 “good”.\n\nTwo third tones in a row: the first is said as a rising tone. So nǐ hǎo sounds like “ní hǎo”, but it is still written nǐ hǎo.\n\n他 (he) and 她 (she) sound exactly the same: tā.",
+        "vi": "你好 nǐ hǎo nghĩa là “xin chào”. Đây là lời chào thông dụng nhất, nghĩa đen là 你 “bạn” + 好 “tốt”.\n\nHai thanh 3 đứng liền nhau thì thanh 3 đầu đọc thành thanh 2. Vì vậy nǐ hǎo nghe như “ní hǎo”, nhưng vẫn viết là nǐ hǎo.\n\n他 (anh ấy) và 她 (cô ấy) đọc giống hệt nhau: tā.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-02",
+      "stage": "hsk1",
+      "order": 11,
+      "title": {
+        "en": "Yes or no?",
+        "vi": "Có hay không?"
+      },
+      "theme": "yes-no",
+      "wordIds": [
+        "w-是",
+        "w-不",
+        "w-吗",
+        "w-很",
+        "w-谢谢",
+        "w-不客气"
+      ],
+      "note": {
+        "en": "Put 吗 ma at the end of a statement to turn it into a yes/no question: 你好吗？ “How are you?”. 不 bù is said bú before a fourth tone: 不是 bú shì, 不客气 bú kèqi. Adjectives do not take 是: say 我很好 “I'm (very) well”, not 我是好.",
+        "vi": "Thêm 吗 ma vào cuối câu kể để thành câu hỏi có/không: 你好吗？ “Bạn khỏe không?”. 不 bù đọc thành bú khi đứng trước thanh 4: 不是 bú shì, 不客气 bú kèqi. Tính từ không đi với 是: nói 我很好 “Tôi (rất) khỏe”, không nói 我是好.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-03",
+      "stage": "hsk1",
+      "order": 12,
+      "title": {
+        "en": "What's your name?",
+        "vi": "Bạn tên là gì?"
+      },
+      "theme": "names",
+      "wordIds": [
+        "w-叫",
+        "w-什么",
+        "w-名字",
+        "w-我们",
+        "w-呢",
+        "w-谁"
+      ],
+      "note": {
+        "en": "A question word sits where the answer will go: 你叫什么名字？ “What's your name?” — 我叫… “My name is …”. 呢 ne after a word asks “and …?”: 我很好，你呢？ “I'm fine, and you?”",
+        "vi": "Từ để hỏi đứng đúng chỗ của câu trả lời: 你叫什么名字？ “Bạn tên là gì?” — 我叫… “Tôi tên là …”. 呢 ne đặt sau một từ để hỏi “còn … thì sao?”: 我很好，你呢？ “Tôi khỏe, còn bạn?”",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-04",
+      "stage": "hsk1",
+      "order": 13,
+      "title": {
+        "en": "China and Chinese",
+        "vi": "Trung Quốc và tiếng Trung"
+      },
+      "theme": "nationality",
+      "wordIds": [
+        "w-人",
+        "w-中国",
+        "w-北京",
+        "w-汉语",
+        "w-会",
+        "w-说话"
+      ],
+      "note": {
+        "en": "A country + 人 means a person from there: 中国人 “Chinese person”. 会 huì + verb is a skill you have learned: 我会说汉语 “I can speak Chinese”.",
+        "vi": "Tên nước + 人 chỉ người nước đó: 中国人 “người Trung Quốc”. 会 huì + động từ chỉ kỹ năng đã học được: 我会说汉语 “Tôi biết nói tiếng Trung”. Âm Hán Việt giúp dễ nhớ: 中国 Trung Quốc, 北京 Bắc Kinh, 汉语 Hán ngữ.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-05",
+      "stage": "hsk1",
+      "order": 14,
+      "title": {
+        "en": "Teachers, students, friends",
+        "vi": "Thầy cô, học sinh, bạn bè"
+      },
+      "theme": "people",
+      "wordIds": [
+        "w-老师",
+        "w-学生",
+        "w-同学",
+        "w-朋友",
+        "w-认识",
+        "w-高兴"
+      ],
+      "note": {
+        "en": "认识你很高兴 is “Nice to meet you” — literally “knowing you, (I'm) very happy”. 同学 is a classmate or schoolmate; 朋友 is a friend.",
+        "vi": "认识你很高兴 là “Rất vui được làm quen với bạn” — nghĩa đen là “quen bạn, rất vui”. 同学 là bạn học; 朋友 là bạn bè. Âm Hán Việt: 学生 học sinh, 同学 đồng học, 高兴 cao hứng.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-06",
+      "stage": "hsk1",
+      "order": 15,
+      "title": {
+        "en": "Please and sorry",
+        "vi": "Xin mời và xin lỗi"
+      },
+      "theme": "politeness",
+      "wordIds": [
+        "w-请",
+        "w-坐",
+        "w-对不起",
+        "w-没关系",
+        "w-先生",
+        "w-小姐"
+      ],
+      "note": {
+        "en": "请 qǐng + verb is a polite invitation: 请坐 “Please sit down”. Answer 对不起 “sorry” with 没关系 “it doesn't matter”. 先生 and 小姐 follow a surname, like “Mr.” and “Miss”: 王先生 “Mr. Wang”.",
+        "vi": "请 qǐng + động từ là lời mời lịch sự: 请坐 “Mời ngồi”. Đáp lại 对不起 “xin lỗi” bằng 没关系 “không sao”. 先生 và 小姐 đứng sau họ, giống “ông” và “cô”: 王先生 “ông Vương”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-07",
+      "stage": "hsk1",
+      "order": 16,
+      "title": {
+        "en": "Numbers 0 to 5",
+        "vi": "Số từ 0 đến 5"
+      },
+      "theme": "numbers",
+      "wordIds": [
+        "w-零",
+        "w-一",
+        "w-二",
+        "w-三",
+        "w-四",
+        "w-五"
+      ],
+      "note": {
+        "en": "一 yī changes its tone in speech: yí before a fourth tone (一个 yí ge), yì before the other tones (一年 yì nián). It stays yī when you count or read out numbers.",
+        "vi": "一 yī đổi thanh khi nói: thành yí trước thanh 4 (一个 yí ge), thành yì trước các thanh khác (一年 yì nián). Khi đếm hoặc đọc số thì giữ nguyên yī.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-08",
+      "stage": "hsk1",
+      "order": 17,
+      "title": {
+        "en": "Numbers 6 to 10",
+        "vi": "Số từ 6 đến 10"
+      },
+      "theme": "numbers",
+      "wordIds": [
+        "w-六",
+        "w-七",
+        "w-八",
+        "w-九",
+        "w-十",
+        "w-几"
+      ],
+      "note": {
+        "en": "Bigger numbers are built from these: 十一 (10 + 1) = 11, 二十 (2 × 10) = 20, 二十一 = 21. 几 jǐ asks “how many?” when you expect a small number, and takes a measure word: 几个？",
+        "vi": "Số lớn hơn được ghép từ các số này: 十一 (10 + 1) = 11, 二十 (2 × 10) = 20, 二十一 = 21. 几 jǐ hỏi “mấy?” khi đoán số lượng nhỏ, và cần lượng từ: 几个？",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-09",
+      "stage": "hsk1",
+      "order": 18,
+      "title": {
+        "en": "This, that, which",
+        "vi": "Này, kia, nào"
+      },
+      "theme": "demonstratives",
+      "wordIds": [
+        "w-这",
+        "w-那",
+        "w-哪",
+        "w-个",
+        "w-些",
+        "w-的"
+      ],
+      "note": {
+        "en": "Between 这 / 那 / 哪 and a noun comes a measure word, most often 个: 这个人 “this person”, 哪个？ “which one?”. 这些 / 那些 mean “these / those”. 的 marks possession: 我的 “my, mine”.",
+        "vi": "Giống tiếng Việt, tiếng Trung dùng lượng từ (个 gần như “cái, người”), nhưng 这 / 那 / 哪 đứng trước: 这个人 “người này”, 哪个？ “cái nào?”. 这些 / 那些 là “những … này / những … kia”. 的 chỉ sở hữu: 我的 “của tôi”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-10",
+      "stage": "hsk1",
+      "order": 19,
+      "title": {
+        "en": "My family",
+        "vi": "Gia đình tôi"
+      },
+      "theme": "family",
+      "wordIds": [
+        "w-家",
+        "w-爸爸",
+        "w-妈妈",
+        "w-儿子",
+        "w-女儿",
+        "w-有",
+        "w-没"
+      ],
+      "note": {
+        "en": "有 yǒu is “to have” or “there is”. Its negative is always 没有 méiyǒu, never 不有. 我家有四个人 “There are four people in my family”.",
+        "vi": "有 yǒu là “có”. Phủ định của 有 luôn là 没有 méiyǒu, không bao giờ là 不有. 我家有四个人 “Nhà tôi có bốn người”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-11",
+      "stage": "hsk1",
+      "order": 20,
+      "title": {
+        "en": "Big and small, how old?",
+        "vi": "Lớn nhỏ, bao nhiêu tuổi?"
+      },
+      "theme": "age",
+      "wordIds": [
+        "w-岁",
+        "w-大",
+        "w-小",
+        "w-多",
+        "w-少",
+        "w-和",
+        "w-都"
+      ],
+      "note": {
+        "en": "Ask a child's age with 你几岁？ and an adult's with 你多大？. 和 hé joins nouns (“A and B”), not sentences. 都 dōu “all, both” goes before the verb: 我们都是学生 “We are all students”.",
+        "vi": "Hỏi tuổi trẻ nhỏ: 你几岁？, hỏi tuổi người lớn: 你多大？. 和 hé nối hai danh từ (“A và B”), không nối hai câu. 都 dōu “đều” đứng trước động từ: 我们都是学生 “Chúng tôi đều là học sinh”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-12",
+      "stage": "hsk1",
+      "order": 21,
+      "title": {
+        "en": "Days and dates",
+        "vi": "Ngày và tháng"
+      },
+      "theme": "dates",
+      "wordIds": [
+        "w-今天",
+        "w-明天",
+        "w-昨天",
+        "w-年",
+        "w-月",
+        "w-日",
+        "w-星期"
+      ],
+      "note": {
+        "en": "Dates go from large to small: 2026年12月22日 “22 December 2026”. Weekdays are 星期 + a number: 星期一 Monday … 星期六 Saturday; Sunday is 星期日 (or 星期天).",
+        "vi": "Ngày tháng viết từ lớn đến nhỏ: 2026年12月22日 “ngày 22 tháng 12 năm 2026”. Thứ trong tuần là 星期 + số: 星期一 thứ Hai … 星期六 thứ Bảy; Chủ nhật là 星期日 (hoặc 星期天). Lưu ý: 星期一 là thứ Hai, không phải “thứ Nhất”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-13",
+      "stage": "hsk1",
+      "order": 22,
+      "title": {
+        "en": "What time is it?",
+        "vi": "Mấy giờ rồi?"
+      },
+      "theme": "time",
+      "wordIds": [
+        "w-现在",
+        "w-点",
+        "w-分钟",
+        "w-上午",
+        "w-中午",
+        "w-下午",
+        "w-时候"
+      ],
+      "note": {
+        "en": "现在几点？ “What time is it now?”. Time words come before the verb, not at the end: 我下午去 “I'm going in the afternoon”. …的时候 means “when …”.",
+        "vi": "现在几点？ “Bây giờ là mấy giờ?”. Từ chỉ thời gian đứng trước động từ: 我下午去 “Buổi chiều tôi đi”. …的时候 nghĩa là “khi …”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-14",
+      "stage": "hsk1",
+      "order": 23,
+      "title": {
+        "en": "Eating and drinking",
+        "vi": "Ăn và uống"
+      },
+      "theme": "food",
+      "wordIds": [
+        "w-吃",
+        "w-喝",
+        "w-想",
+        "w-米饭",
+        "w-菜",
+        "w-茶",
+        "w-水",
+        "w-杯子"
+      ],
+      "note": {
+        "en": "想 xiǎng + verb means “would like to”: 我想喝茶 “I'd like to drink tea”. 菜 is both “vegetable” and “a dish”.",
+        "vi": "想 xiǎng + động từ nghĩa là “muốn”: 我想喝茶 “Tôi muốn uống trà”. 菜 vừa là “rau” vừa là “món ăn”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-15",
+      "stage": "hsk1",
+      "order": 24,
+      "title": {
+        "en": "Things I like",
+        "vi": "Những thứ tôi thích"
+      },
+      "theme": "likes",
+      "wordIds": [
+        "w-喜欢",
+        "w-爱",
+        "w-狗",
+        "w-猫",
+        "w-水果",
+        "w-苹果",
+        "w-太",
+        "w-了"
+      ],
+      "note": {
+        "en": "太…了 means “too …” or, with a positive word, “so …!”: 太好了！ “Great!”. 了 le also shows that something has happened or changed. 喜欢 is everyday “to like”; 爱 “to love” is stronger.",
+        "vi": "太…了 nghĩa là “quá …”: 太好了！ “Tuyệt quá!”. 了 le còn cho biết việc gì đó đã xảy ra hoặc đã thay đổi. 喜欢 là “thích”; 爱 là “yêu”, mạnh hơn.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-16",
+      "stage": "hsk1",
+      "order": 25,
+      "title": {
+        "en": "Shopping",
+        "vi": "Mua sắm"
+      },
+      "theme": "shopping",
+      "wordIds": [
+        "w-买",
+        "w-东西",
+        "w-商店",
+        "w-钱",
+        "w-块",
+        "w-多少",
+        "w-衣服",
+        "w-漂亮"
+      ],
+      "note": {
+        "en": "多少钱？ “How much is it?”. 块 kuài is the everyday word for the yuan: 十块 “ten yuan”. 买东西 means “to go shopping”.",
+        "vi": "多少钱？ “Bao nhiêu tiền?”. 块 kuài là cách nói thông thường của đồng nhân dân tệ: 十块 “mười tệ”. 买东西 là “mua sắm”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-17",
+      "stage": "hsk1",
+      "order": 26,
+      "title": {
+        "en": "Places in town",
+        "vi": "Các nơi trong thành phố"
+      },
+      "theme": "places",
+      "wordIds": [
+        "w-在",
+        "w-学校",
+        "w-医院",
+        "w-医生",
+        "w-饭馆",
+        "w-火车站"
+      ],
+      "note": {
+        "en": "在 zài + place says where someone is: 他在医院 “He is at the hospital”. Before another verb it says where something happens: 我在家喝茶 “I drink tea at home”.",
+        "vi": "在 zài + nơi chốn cho biết ai đó ở đâu: 他在医院 “Anh ấy ở bệnh viện”. Đặt trước một động từ khác, nó cho biết việc xảy ra ở đâu — khác tiếng Việt, nơi chốn đứng trước động từ: 我在家喝茶 “Tôi uống trà ở nhà”. Âm Hán Việt: 医院 y viện, 医生 y sinh, 学校 học hiệu.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-18",
+      "stage": "hsk1",
+      "order": 27,
+      "title": {
+        "en": "Coming and going",
+        "vi": "Đi và đến"
+      },
+      "theme": "travel",
+      "wordIds": [
+        "w-去",
+        "w-来",
+        "w-回",
+        "w-住",
+        "w-出租车",
+        "w-飞机"
+      ],
+      "note": {
+        "en": "坐 zuò + vehicle means “to go by”: 坐飞机 “by plane”, 坐出租车 “by taxi”. 回 huí is “to go back”: 回家 “to go home”. 住在 + place: “to live in”.",
+        "vi": "坐 zuò + phương tiện nghĩa là “đi bằng”: 坐飞机 “đi máy bay”, 坐出租车 “đi taxi”. 回 huí là “về”: 回家 “về nhà”. 住在 + nơi chốn: “sống ở”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-19",
+      "stage": "hsk1",
+      "order": 28,
+      "title": {
+        "en": "Where is it?",
+        "vi": "Nó ở đâu?"
+      },
+      "theme": "position",
+      "wordIds": [
+        "w-上",
+        "w-下",
+        "w-里",
+        "w-前面",
+        "w-后面",
+        "w-桌子",
+        "w-椅子"
+      ],
+      "note": {
+        "en": "Position words come after the noun: 桌子上 “on the table”, 家里 “at home”. So “There is a cup on the table” is 桌子上有一个杯子.",
+        "vi": "Từ chỉ vị trí đứng sau danh từ: 桌子上 “trên bàn”, 家里 “ở nhà”. Vì vậy “Trên bàn có một cái cốc” là 桌子上有一个杯子.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-20",
+      "stage": "hsk1",
+      "order": 29,
+      "title": {
+        "en": "Books, TV and films",
+        "vi": "Sách, ti vi và phim"
+      },
+      "theme": "home",
+      "wordIds": [
+        "w-看",
+        "w-书",
+        "w-本",
+        "w-开",
+        "w-电视",
+        "w-电脑",
+        "w-电影"
+      ],
+      "note": {
+        "en": "本 běn is the measure word for books: 一本书 “a book”. 开 kāi is “to switch on” as well as “to open”: 开电视 “turn on the TV”. 看 covers both watching and reading: 看电影 “watch a film”, 看书 “read a book”.",
+        "vi": "本 běn là lượng từ cho sách: 一本书 “một quyển sách”. 开 kāi vừa là “mở” vừa là “bật”: 开电视 “bật ti vi”. 看 vừa là “xem” vừa là “đọc”: 看电影 “xem phim”, 看书 “đọc sách”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-21",
+      "stage": "hsk1",
+      "order": 30,
+      "title": {
+        "en": "Studying",
+        "vi": "Học tập"
+      },
+      "theme": "study",
+      "wordIds": [
+        "w-学习",
+        "w-听",
+        "w-读",
+        "w-写",
+        "w-字",
+        "w-看见"
+      ],
+      "note": {
+        "en": "看 is “to look”; 看见 is “to see” — the looking succeeded: 我看见他了 “I saw him”. 字 is a written character: 写字 “to write characters”.",
+        "vi": "看 là “nhìn, xem”; 看见 là “nhìn thấy” — có kết quả: 我看见他了 “Tôi đã thấy anh ấy”. 字 là chữ viết: 写字 “viết chữ”.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-22",
+      "stage": "hsk1",
+      "order": 31,
+      "title": {
+        "en": "Work and daily life",
+        "vi": "Công việc và sinh hoạt"
+      },
+      "theme": "daily-life",
+      "wordIds": [
+        "w-工作",
+        "w-做",
+        "w-睡觉",
+        "w-能",
+        "w-打电话",
+        "w-喂"
+      ],
+      "note": {
+        "en": "会 is a skill you have learned; 能 néng is being able, or allowed, in a situation: 我今天不能去 “I can't go today”. 喂 wèi opens a phone call: 喂，你好！ When answering the phone it is very commonly pronounced wéi.",
+        "vi": "会 là biết làm (nhờ học); 能 néng là có thể hoặc được phép trong một hoàn cảnh: 我今天不能去 “Hôm nay tôi không đi được”. 喂 wèi dùng khi nhấc máy điện thoại: 喂，你好！ “A lô, xin chào!”. Khi nghe điện thoại, từ này rất thường được đọc là wéi.",
+        "provenance": "authored"
+      }
+    },
+    {
+      "id": "l-23",
+      "stage": "hsk1",
+      "order": 32,
+      "title": {
+        "en": "The weather",
+        "vi": "Thời tiết"
+      },
+      "theme": "weather",
+      "wordIds": [
+        "w-天气",
+        "w-冷",
+        "w-热",
+        "w-下雨",
+        "w-怎么样",
+        "w-怎么"
+      ],
+      "note": {
+        "en": "Plain descriptions put 很 before the adjective: 天气很冷 “It's cold” (here 很 hardly means “very”). 怎么样？ asks “how is it?”; 怎么 + verb asks “how do you …?”: 怎么去？ “How do I get there?”",
+        "vi": "Câu miêu tả thường đặt 很 trước tính từ: 天气很冷 “Trời lạnh” (ở đây 很 gần như không mang nghĩa “rất”). 怎么样？ hỏi “thế nào?”; 怎么 + động từ hỏi “làm thế nào để …?”: 怎么去？ “Đi đến đó bằng cách nào?”",
+        "provenance": "authored"
+      }
+    }
+  ]
+}

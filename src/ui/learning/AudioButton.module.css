@@ -1,0 +1,139 @@
+.audio {
+  position: relative;
+  width: var(--audio-size);
+  height: var(--audio-size);
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  border: var(--border-w-strong) solid var(--c-ink);
+  transition:
+    background-color var(--dur-quick) var(--ease-standard),
+    transform var(--dur-instant) var(--ease-standard);
+}
+
+.audio:active {
+  transform: scale(0.96);
+}
+
+.sm {
+  width: var(--audio-size-sm);
+  height: var(--audio-size-sm);
+  /* 44 px visual inside a 48 px hit area */
+  margin: 2px;
+}
+
+.sm::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: var(--radius-pill);
+}
+
+.lg {
+  width: 88px;
+  height: 88px;
+  border-width: 2px;
+}
+
+.lg svg {
+  width: 32px;
+  height: 32px;
+}
+
+.playing {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+}
+
+.unavailable {
+  border-style: dashed;
+  border-color: var(--c-rule-strong);
+  color: var(--c-ink-3);
+}
+
+.bars {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  height: 18px;
+}
+
+.lg .bars {
+  height: 28px;
+  gap: 4px;
+}
+
+.bars i {
+  width: 3px;
+  height: 100%;
+  background: currentColor;
+  border-radius: 2px;
+  animation: bar 900ms var(--ease-standard) infinite alternate;
+}
+
+.lg .bars i {
+  width: 4px;
+}
+
+.bars i:nth-child(2) {
+  animation-delay: -300ms;
+}
+
+.bars i:nth-child(3) {
+  animation-delay: -600ms;
+}
+
+@keyframes bar {
+  from {
+    transform: scaleY(0.3);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bars i {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+
+  .audio:active {
+    transform: none;
+  }
+}
+
+.wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  max-width: 100%;
+}
+
+.row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 100%;
+}
+
+.note {
+  min-width: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-ui);
+  color: var(--c-ink-2);
+  text-align: left;
+}
+
+.help {
+  max-width: 22rem;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--c-ink-2);
+  text-align: center;
+}

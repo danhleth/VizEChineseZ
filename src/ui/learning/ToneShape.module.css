@@ -1,0 +1,40 @@
+.contour {
+  flex: none;
+  background: var(--c-sunk);
+  border-radius: var(--radius-cell);
+  color: var(--c-ink);
+}
+
+.lv {
+  stroke: var(--c-rule-strong);
+  stroke-width: 0.75;
+  stroke-dasharray: 2 2;
+}
+
+.c {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.t1 {
+  color: var(--c-tone-1);
+}
+
+.t2 {
+  color: var(--c-tone-2);
+}
+
+.t3 {
+  color: var(--c-tone-3);
+}
+
+.t4 {
+  color: var(--c-tone-4);
+}
+
+.t5 {
+  color: var(--c-tone-5);
+}

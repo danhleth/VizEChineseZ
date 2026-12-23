@@ -1,0 +1,64 @@
+{
+  "lessonTitle": "Lesson {{n}}: {{title}}",
+  "lessonShort": "Lesson {{n}}",
+  "path": {
+    "title": "Learn",
+    "foundation": "Sounds of Mandarin",
+    "hsk1": "HSK 1",
+    "completed": "Completed",
+    "started": "Started",
+    "notStarted": "Not started",
+    "next": "Next",
+    "startHere": "Start here",
+    "credits": "Credits and licences"
+  },
+  "intro": {
+    "newWords_one": "{{count}} new word",
+    "newWords_other": "{{count}} new words",
+    "words_one": "{{count}} word",
+    "words_other": "{{count}} words",
+    "retake": "You’ve completed this lesson. Take it again to practise — your review schedule stays as it is.",
+    "start": "Start lesson",
+    "starting": "Starting…"
+  },
+  "exit": "Exit lesson",
+  "wordOf": "Word {{n}} of {{total}}",
+  "previous": "Previous word",
+  "nextWord": "Next word",
+  "startQuiz": "Start quiz",
+  "quiz": {
+    "heading": "Quiz",
+    "meaning": "What does this mean?",
+    "listening": "Which word did you hear?",
+    "pinyin": "Which pinyin is right?",
+    "character": "Which word means this?",
+    "playPrompt": "Play the word",
+    "cantListen": "Can’t listen now — skip",
+    "means": "means",
+    "again": "You’ll get this one again before the lesson ends.",
+    "progress": "{{current}} of {{total}}",
+    "saving": "Saving your progress…",
+    "toRepeat_one": "{{count}} to repeat",
+    "toRepeat_other": "{{count}} to repeat"
+  },
+  "summary": {
+    "title": "Lesson {{n}} complete",
+    "titleUnnumbered": "Lesson complete",
+    "score": "{{correct}} of {{total}} right first time",
+    "learned": "Words in this lesson",
+    "comeBack": "These come back for review from tomorrow.",
+    "already": "These words were already in your reviews; their schedule hasn’t changed.",
+    "notSaved": "This lesson couldn’t be saved on this device, so these words won’t come back for review.",
+    "backToToday": "Back to Today",
+    "nextLesson": "Next lesson"
+  },
+  "limit": {
+    "title": "You’ve reached today’s new-word limit",
+    "body": "You’ve learned {{count}} of your {{limit}} new words for today. More new words today means more reviews tomorrow — but you can carry on if you want to.",
+    "continue": "Learn anyway",
+    "stop": "Stop for today",
+    "wouldExceedTitle": "This lesson goes past today’s new-word limit",
+    "wouldExceedBody_one": "This lesson has {{count}} new word, and you have {{remaining}} left for today (your limit is {{limit}}). More new words today means more reviews tomorrow — but you can carry on if you want to.",
+    "wouldExceedBody_other": "This lesson has {{count}} new words, and you have {{remaining}} left for today (your limit is {{limit}}). More new words today means more reviews tomorrow — but you can carry on if you want to."
+  }
+}

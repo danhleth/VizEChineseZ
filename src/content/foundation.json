@@ -1,0 +1,3585 @@
+{
+  "units": [
+    {
+      "id": "u-tones",
+      "kind": "tones",
+      "title": {
+        "en": "The four tones",
+        "vi": "Bốn thanh điệu"
+      },
+      "body": {
+        "en": "Mandarin uses the pitch of your voice to tell words apart. The same syllable ma with a different tone is a different word: mā 妈 “mother”, má 麻 “hemp”, mǎ 马 “horse”, mà 骂 “to scold”.\n\n1st tone (ā): high and level. Hold it steady.\n\n2nd tone (á): rises from middle to high, like a surprised “what?”.\n\n3rd tone (ǎ): low. Said on its own it dips and comes back up; inside a phrase it usually just stays low.\n\n4th tone (à): falls sharply from high to low, like a firm “No!”.\n\nThe neutral tone has no mark. It is short and light, like the second syllable of māma.\n\nListen to each tone and copy it out loud.",
+        "vi": "Tiếng Trung dùng cao độ của giọng để phân biệt từ. Cùng âm tiết ma nhưng khác thanh là khác từ: mā 妈 “mẹ”, má 麻 “cây gai dầu”, mǎ 马 “ngựa”, mà 骂 “mắng”.\n\nThanh 1 (ā): cao và đều. Gần giống thanh ngang của tiếng Việt nhưng cao hơn.\n\nThanh 2 (á): đi lên từ trung bình đến cao, gần giống dấu sắc.\n\nThanh 3 (ǎ): thấp. Khi đọc riêng thì xuống rồi hơi lên lại, gần giống dấu hỏi. Trong câu thường chỉ giữ ở mức thấp.\n\nThanh 4 (à): rơi mạnh từ cao xuống thấp, dứt khoát như khi nói “Không!”. Đừng đọc thành dấu huyền: dấu huyền bắt đầu thấp và chỉ đi xuống nhẹ.\n\nThanh nhẹ không có dấu. Đọc ngắn và nhẹ, như âm tiết thứ hai trong māma.\n\nHãy nghe từng thanh và đọc to theo.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "t-1",
+        "t-2",
+        "t-3",
+        "t-4",
+        "t-5"
+      ]
+    },
+    {
+      "id": "u-initials-1",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: b p m f d t n l",
+        "vi": "Phụ âm đầu: b p m f d t n l"
+      },
+      "body": {
+        "en": "An initial is the consonant at the start of a syllable. Each one is practised with a vowel after it: bo, po, mo, fo, de, te, ne, le.\n\nThe key idea is the puff of air. b and d have no puff; p and t have a strong puff. Hold your hand in front of your mouth: you should feel air for p and t only.\n\nPinyin b and d are not English b and d. They are crisp, like the p in “spin” and the t in “stop”.\n\nf, m, n and l are like English. Keep n and l clearly apart.",
+        "vi": "Phụ âm đầu là phụ âm đứng đầu âm tiết. Mỗi phụ âm được luyện kèm một nguyên âm: bo, po, mo, fo, de, te, ne, le.\n\nĐiều quan trọng nhất là luồng hơi. b và d không bật hơi; p và t bật hơi mạnh. Đặt tay trước miệng: chỉ khi đọc p và t mới thấy hơi.\n\nd trong pinyin gần giống t tiếng Việt; t trong pinyin gần giống th tiếng Việt. b trong pinyin không giống b tiếng Việt: đọc gọn, không rung.\n\nf đọc như ph; m, n, l như tiếng Việt. Phải tách bạch n với l.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "i-b",
+        "i-p",
+        "i-m",
+        "i-f",
+        "i-d",
+        "i-t",
+        "i-n",
+        "i-l"
+      ]
+    },
+    {
+      "id": "u-initials-2",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: g k h j q x",
+        "vi": "Phụ âm đầu: g k h j q x"
+      },
+      "body": {
+        "en": "g, k and h are made at the back of the mouth. g has no puff of air, k has a strong puff, and h is rough, like the ch in Scottish “loch”.\n\nj, q and x are made with the flat of the tongue against the front of the roof of the mouth, lips spread as in a smile. j has no puff, q has a strong puff, x is a soft hiss.\n\nq is never “kw” and x is never “ks”.\n\nOnly i or ü can follow j, q and x. After them the dots of ü are left off: ju, qu, xu are really jü, qü, xü.",
+        "vi": "g, k, h phát âm ở cuống lưỡi. g gần giống c/k tiếng Việt (không bật hơi), k là âm đó có bật hơi, h gần giống kh tiếng Việt.\n\nj, q, x phát âm bằng mặt lưỡi áp lên phần trước vòm miệng, môi dẹt như khi cười. j gần giống ch tiếng Việt, q giống j nhưng bật hơi, x gần giống x tiếng Việt.\n\nq không đọc như “qu” của tiếng Việt, x không đọc là “ks”.\n\nSau j, q, x chỉ có i hoặc ü. Khi đó ü được viết bỏ hai chấm: ju, qu, xu thực chất là jü, qü, xü.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "i-g",
+        "i-k",
+        "i-h",
+        "i-j",
+        "i-q",
+        "i-x"
+      ]
+    },
+    {
+      "id": "u-initials-3",
+      "kind": "initials",
+      "title": {
+        "en": "Initials: zh ch sh r z c s",
+        "vi": "Phụ âm đầu: zh ch sh r z c s"
+      },
+      "body": {
+        "en": "zh, ch, sh and r are said with the tip of the tongue curled up and back. zh has no puff of air, ch has a strong puff, sh is like English “sh”, and r is like the s in “pleasure”.\n\nz, c and s are made with the tongue tip behind the top teeth. z is like the “ds” in “kids”, c like the “ts” in “cats” with a puff, and s like English s.\n\nAfter these seven initials, i is not “ee”. In zhi, chi, shi, ri, zi, ci, si you just let the consonant ring on.\n\nz and zh, c and ch, s and sh are different words. Keep them apart.",
+        "vi": "zh, ch, sh, r là âm uốn lưỡi: đầu lưỡi cong lên phía sau.\n\nzh không bật hơi, gần với tr khi đọc uốn lưỡi. ch giống zh nhưng bật hơi mạnh — khác hẳn ch tiếng Việt.\n\nsh gần với s khi đọc uốn lưỡi. r uốn lưỡi như sh nhưng có rung dây thanh.\n\nz, c, s đọc với đầu lưỡi sau răng trên. z không bật hơi, c bật hơi mạnh, s gần giống x tiếng Việt.\n\nSau bảy phụ âm này, chữ i không đọc là “i”. Trong zhi, chi, shi, ri, zi, ci, si chỉ kéo dài âm của phụ âm.\n\nz với zh, c với ch, s với sh là những từ khác nhau. Đừng lẫn.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "i-zh",
+        "i-ch",
+        "i-sh",
+        "i-r",
+        "i-z",
+        "i-c",
+        "i-s"
+      ]
+    },
+    {
+      "id": "u-finals-1",
+      "kind": "finals",
+      "title": {
+        "en": "Simple and compound finals",
+        "vi": "Vần đơn và vần ghép"
+      },
+      "body": {
+        "en": "A final is the rest of the syllable after the initial.\n\nStart with the single vowels a, o, e, i, u and ü. ü has no English equivalent: say “ee”, then round your lips without moving your tongue.\n\nThen the combinations ai, ei, ao, ou, and er, an “uh” with the tongue curled back.\n\nWith no initial in front, i, u and ü are written yi, wu and yu. After j, q, x, ü is written u.\n\nAfter z, c, s, zh, ch, sh and r, the letter i stands for a different sound, the special -i: the consonant simply buzzes on.",
+        "vi": "Vần là phần còn lại của âm tiết sau phụ âm đầu.\n\nBắt đầu với các nguyên âm đơn a, o, e, i, u và ü. Tiếng Việt không có ü: đọc “i” rồi tròn môi như “u”, giữ nguyên lưỡi.\n\nSau đó là các vần ghép ai, ei, ao, ou, và er — âm “ơ” uốn lưỡi.\n\nKhi không có phụ âm đầu, i, u, ü được viết là yi, wu, yu. Sau j, q, x, ü được viết là u.\n\nSau z, c, s, zh, ch, sh, r, chữ i là một âm khác, gọi là -i đặc biệt: chỉ kéo dài âm của phụ âm.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "f-a",
+        "f-o",
+        "f-e",
+        "f-i",
+        "f-apical-i",
+        "f-u",
+        "f-ü",
+        "f-ai",
+        "f-ei",
+        "f-ao",
+        "f-ou",
+        "f-er"
+      ]
+    },
+    {
+      "id": "u-finals-2",
+      "kind": "finals",
+      "title": {
+        "en": "Nasal finals: -n and -ng",
+        "vi": "Vần mũi: -n và -ng"
+      },
+      "body": {
+        "en": "Nasal finals end in -n or -ng, and the ending changes the word.\n\nFor -n, finish with the tip of the tongue touching behind the top teeth. For -ng, raise the back of the tongue, as in “sing”, and keep the tip down.\n\nKeep the pairs apart: an / ang, en / eng, in / ing.\n\nong always follows an initial, as in dōng.",
+        "vi": "Vần mũi kết thúc bằng -n hoặc -ng, và âm cuối làm thay đổi nghĩa của từ.\n\nVới -n, kết thúc bằng đầu lưỡi chạm sau răng trên. Với -ng, nâng cuống lưỡi lên như “ng” trong “sang”, đầu lưỡi để yên.\n\nHãy phân biệt các cặp an / ang, en / eng, in / ing.\n\nong luôn đi sau phụ âm đầu, như dōng.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "f-an",
+        "f-ang",
+        "f-en",
+        "f-eng",
+        "f-ong",
+        "f-in",
+        "f-ing"
+      ]
+    },
+    {
+      "id": "u-finals-3",
+      "kind": "finals",
+      "title": {
+        "en": "Finals with i, u, ü",
+        "vi": "Vần bắt đầu bằng i, u, ü"
+      },
+      "body": {
+        "en": "Many finals begin with a short i, u or ü glide.\n\nWith no initial they are spelled with y or w: ya, ye, yao, you, yan, yang, yong; wa, wo, wai, wei, wan, wen, wang, weng; yue, yuan, yun.\n\nAfter an initial, three are written short: iou → iu (liù), uei → ui (guì), uen → un (lùn). The middle vowel is still heard.\n\nAfter j, q, x, the ü finals drop their dots: jue, quan, xun.\n\nian sounds close to “yen”, not “yan”.",
+        "vi": "Nhiều vần bắt đầu bằng âm lướt i, u hoặc ü.\n\nKhi không có phụ âm đầu, chúng được viết với y hoặc w: ya, ye, yao, you, yan, yang, yong; wa, wo, wai, wei, wan, wen, wang, weng; yue, yuan, yun.\n\nSau phụ âm đầu, ba vần được viết rút gọn: iou → iu (liù), uei → ui (guì), uen → un (lùn). Nguyên âm ở giữa vẫn được đọc.\n\nSau j, q, x, các vần ü bỏ hai chấm: jue, quan, xun.\n\nian đọc gần như “iên”, không phải “ian”; yuan đọc gần như “uyên”.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "f-ia",
+        "f-ie",
+        "f-iao",
+        "f-iou",
+        "f-ian",
+        "f-iang",
+        "f-iong",
+        "f-ua",
+        "f-uo",
+        "f-uai",
+        "f-uei",
+        "f-uan",
+        "f-uen",
+        "f-uang",
+        "f-ueng",
+        "f-üe",
+        "f-üan",
+        "f-ün"
+      ]
+    },
+    {
+      "id": "u-tone-drill",
+      "kind": "tone-drill",
+      "title": {
+        "en": "Tone drill",
+        "vi": "Luyện nghe thanh điệu"
+      },
+      "body": {
+        "en": "You will hear one syllable. Choose which of its four tones you heard.\n\nIf you miss one, play all four and compare them.",
+        "vi": "Bạn sẽ nghe một âm tiết. Hãy chọn thanh điệu bạn vừa nghe trong bốn thanh.\n\nNếu chọn sai, hãy nghe lại cả bốn thanh để so sánh.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "s-ma1",
+        "s-ma2",
+        "s-ma3",
+        "s-ma4",
+        "s-ba1",
+        "s-ba2",
+        "s-ba3",
+        "s-ba4",
+        "s-yi1",
+        "s-yi2",
+        "s-yi3",
+        "s-yi4",
+        "s-shi1",
+        "s-shi2",
+        "s-shi3",
+        "s-shi4",
+        "s-wu1",
+        "s-wu2",
+        "s-wu3",
+        "s-wu4",
+        "s-qi1",
+        "s-qi2",
+        "s-qi3",
+        "s-qi4",
+        "s-xi1",
+        "s-xi2",
+        "s-xi3",
+        "s-xi4",
+        "s-tang1",
+        "s-tang2",
+        "s-tang3",
+        "s-tang4",
+        "s-tong1",
+        "s-tong2",
+        "s-tong3",
+        "s-tong4",
+        "s-tian1",
+        "s-tian2",
+        "s-tian3",
+        "s-tian4"
+      ],
+      "drillPool": [
+        {
+          "id": "d-ma1",
+          "target": "s-ma1",
+          "distractors": [
+            "s-ma2",
+            "s-ma3",
+            "s-ma4"
+          ]
+        },
+        {
+          "id": "d-ma2",
+          "target": "s-ma2",
+          "distractors": [
+            "s-ma1",
+            "s-ma3",
+            "s-ma4"
+          ]
+        },
+        {
+          "id": "d-ma3",
+          "target": "s-ma3",
+          "distractors": [
+            "s-ma1",
+            "s-ma2",
+            "s-ma4"
+          ]
+        },
+        {
+          "id": "d-ma4",
+          "target": "s-ma4",
+          "distractors": [
+            "s-ma1",
+            "s-ma2",
+            "s-ma3"
+          ]
+        },
+        {
+          "id": "d-ba1",
+          "target": "s-ba1",
+          "distractors": [
+            "s-ba2",
+            "s-ba3",
+            "s-ba4"
+          ]
+        },
+        {
+          "id": "d-ba2",
+          "target": "s-ba2",
+          "distractors": [
+            "s-ba1",
+            "s-ba3",
+            "s-ba4"
+          ]
+        },
+        {
+          "id": "d-ba3",
+          "target": "s-ba3",
+          "distractors": [
+            "s-ba1",
+            "s-ba2",
+            "s-ba4"
+          ]
+        },
+        {
+          "id": "d-ba4",
+          "target": "s-ba4",
+          "distractors": [
+            "s-ba1",
+            "s-ba2",
+            "s-ba3"
+          ]
+        },
+        {
+          "id": "d-yi1",
+          "target": "s-yi1",
+          "distractors": [
+            "s-yi2",
+            "s-yi3",
+            "s-yi4"
+          ]
+        },
+        {
+          "id": "d-yi2",
+          "target": "s-yi2",
+          "distractors": [
+            "s-yi1",
+            "s-yi3",
+            "s-yi4"
+          ]
+        },
+        {
+          "id": "d-yi3",
+          "target": "s-yi3",
+          "distractors": [
+            "s-yi1",
+            "s-yi2",
+            "s-yi4"
+          ]
+        },
+        {
+          "id": "d-yi4",
+          "target": "s-yi4",
+          "distractors": [
+            "s-yi1",
+            "s-yi2",
+            "s-yi3"
+          ]
+        },
+        {
+          "id": "d-shi1",
+          "target": "s-shi1",
+          "distractors": [
+            "s-shi2",
+            "s-shi3",
+            "s-shi4"
+          ]
+        },
+        {
+          "id": "d-shi2",
+          "target": "s-shi2",
+          "distractors": [
+            "s-shi1",
+            "s-shi3",
+            "s-shi4"
+          ]
+        },
+        {
+          "id": "d-shi3",
+          "target": "s-shi3",
+          "distractors": [
+            "s-shi1",
+            "s-shi2",
+            "s-shi4"
+          ]
+        },
+        {
+          "id": "d-shi4",
+          "target": "s-shi4",
+          "distractors": [
+            "s-shi1",
+            "s-shi2",
+            "s-shi3"
+          ]
+        },
+        {
+          "id": "d-wu1",
+          "target": "s-wu1",
+          "distractors": [
+            "s-wu2",
+            "s-wu3",
+            "s-wu4"
+          ]
+        },
+        {
+          "id": "d-wu2",
+          "target": "s-wu2",
+          "distractors": [
+            "s-wu1",
+            "s-wu3",
+            "s-wu4"
+          ]
+        },
+        {
+          "id": "d-wu3",
+          "target": "s-wu3",
+          "distractors": [
+            "s-wu1",
+            "s-wu2",
+            "s-wu4"
+          ]
+        },
+        {
+          "id": "d-wu4",
+          "target": "s-wu4",
+          "distractors": [
+            "s-wu1",
+            "s-wu2",
+            "s-wu3"
+          ]
+        },
+        {
+          "id": "d-qi1",
+          "target": "s-qi1",
+          "distractors": [
+            "s-qi2",
+            "s-qi3",
+            "s-qi4"
+          ]
+        },
+        {
+          "id": "d-qi2",
+          "target": "s-qi2",
+          "distractors": [
+            "s-qi1",
+            "s-qi3",
+            "s-qi4"
+          ]
+        },
+        {
+          "id": "d-qi3",
+          "target": "s-qi3",
+          "distractors": [
+            "s-qi1",
+            "s-qi2",
+            "s-qi4"
+          ]
+        },
+        {
+          "id": "d-qi4",
+          "target": "s-qi4",
+          "distractors": [
+            "s-qi1",
+            "s-qi2",
+            "s-qi3"
+          ]
+        },
+        {
+          "id": "d-xi1",
+          "target": "s-xi1",
+          "distractors": [
+            "s-xi2",
+            "s-xi3",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-xi2",
+          "target": "s-xi2",
+          "distractors": [
+            "s-xi1",
+            "s-xi3",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-xi3",
+          "target": "s-xi3",
+          "distractors": [
+            "s-xi1",
+            "s-xi2",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-xi4",
+          "target": "s-xi4",
+          "distractors": [
+            "s-xi1",
+            "s-xi2",
+            "s-xi3"
+          ]
+        },
+        {
+          "id": "d-tang1",
+          "target": "s-tang1",
+          "distractors": [
+            "s-tang2",
+            "s-tang3",
+            "s-tang4"
+          ]
+        },
+        {
+          "id": "d-tang2",
+          "target": "s-tang2",
+          "distractors": [
+            "s-tang1",
+            "s-tang3",
+            "s-tang4"
+          ]
+        },
+        {
+          "id": "d-tang3",
+          "target": "s-tang3",
+          "distractors": [
+            "s-tang1",
+            "s-tang2",
+            "s-tang4"
+          ]
+        },
+        {
+          "id": "d-tang4",
+          "target": "s-tang4",
+          "distractors": [
+            "s-tang1",
+            "s-tang2",
+            "s-tang3"
+          ]
+        },
+        {
+          "id": "d-tong1",
+          "target": "s-tong1",
+          "distractors": [
+            "s-tong2",
+            "s-tong3",
+            "s-tong4"
+          ]
+        },
+        {
+          "id": "d-tong2",
+          "target": "s-tong2",
+          "distractors": [
+            "s-tong1",
+            "s-tong3",
+            "s-tong4"
+          ]
+        },
+        {
+          "id": "d-tong3",
+          "target": "s-tong3",
+          "distractors": [
+            "s-tong1",
+            "s-tong2",
+            "s-tong4"
+          ]
+        },
+        {
+          "id": "d-tong4",
+          "target": "s-tong4",
+          "distractors": [
+            "s-tong1",
+            "s-tong2",
+            "s-tong3"
+          ]
+        },
+        {
+          "id": "d-tian1",
+          "target": "s-tian1",
+          "distractors": [
+            "s-tian2",
+            "s-tian3",
+            "s-tian4"
+          ]
+        },
+        {
+          "id": "d-tian2",
+          "target": "s-tian2",
+          "distractors": [
+            "s-tian1",
+            "s-tian3",
+            "s-tian4"
+          ]
+        },
+        {
+          "id": "d-tian3",
+          "target": "s-tian3",
+          "distractors": [
+            "s-tian1",
+            "s-tian2",
+            "s-tian4"
+          ]
+        },
+        {
+          "id": "d-tian4",
+          "target": "s-tian4",
+          "distractors": [
+            "s-tian1",
+            "s-tian2",
+            "s-tian3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-syllable-drill",
+      "kind": "syllable-drill",
+      "title": {
+        "en": "Sound drill: easily confused pairs",
+        "vi": "Luyện nghe: các cặp âm dễ nhầm"
+      },
+      "body": {
+        "en": "You will hear one syllable. Choose it from syllables that differ by a single sound.\n\nThe tone is always the same, so listen only to the sounds.\n\nThe sets cover the usual traps: zh, ch, sh and r; j, q and x; z, c and s; n and l; b and p; d and t; g and k; an, ang, en and eng; in and ing; u and ü.",
+        "vi": "Bạn sẽ nghe một âm tiết. Hãy chọn đúng âm tiết đó giữa các âm tiết chỉ khác nhau một âm.\n\nThanh điệu luôn giống nhau, nên chỉ cần chú ý đến âm.\n\nCác nhóm luyện những chỗ dễ nhầm: zh, ch, sh, r; j, q, x; z, c, s; n và l; b và p; d và t; g và k; an, ang, en, eng; in và ing; u và ü.",
+        "provenance": "authored"
+      },
+      "soundIds": [
+        "s-zhi1",
+        "s-ji1",
+        "s-zi1",
+        "s-chi1",
+        "s-qi1",
+        "s-ci1",
+        "s-shi1",
+        "s-xi1",
+        "s-si1",
+        "s-zhu1",
+        "s-ju1",
+        "s-zu1",
+        "s-chu1",
+        "s-qu1",
+        "s-cu1",
+        "s-shu1",
+        "s-xu1",
+        "s-su1",
+        "s-zao3",
+        "s-zhao3",
+        "s-cao3",
+        "s-chao3",
+        "s-ci2",
+        "s-chi2",
+        "s-qi2",
+        "s-si4",
+        "s-shi4",
+        "s-xi4",
+        "s-san1",
+        "s-shan1",
+        "s-sang1",
+        "s-shang1",
+        "s-su4",
+        "s-shu4",
+        "s-xu4",
+        "s-ni3",
+        "s-li3",
+        "s-nv3",
+        "s-lv3",
+        "s-nan2",
+        "s-lan2",
+        "s-nang2",
+        "s-lang2",
+        "s-nao3",
+        "s-lao3",
+        "s-niao3",
+        "s-liao3",
+        "s-nian2",
+        "s-lian2",
+        "s-niang2",
+        "s-liang2",
+        "s-nu3",
+        "s-lu3",
+        "s-ba4",
+        "s-pa4",
+        "s-fa4",
+        "s-da4",
+        "s-ta4",
+        "s-na4",
+        "s-la4",
+        "s-ge1",
+        "s-ke1",
+        "s-he1",
+        "s-ban1",
+        "s-bang1",
+        "s-ben1",
+        "s-beng1",
+        "s-fan4",
+        "s-fang4",
+        "s-fen4",
+        "s-feng4",
+        "s-zhan4",
+        "s-zhang4",
+        "s-zhen4",
+        "s-zheng4",
+        "s-men2",
+        "s-meng2",
+        "s-man2",
+        "s-mang2",
+        "s-fen1",
+        "s-feng1",
+        "s-fan1",
+        "s-fang1",
+        "s-xin1",
+        "s-xing1",
+        "s-xun1",
+        "s-jin1",
+        "s-jing1",
+        "s-jun1",
+        "s-qin3",
+        "s-qing3",
+        "s-qian3",
+        "s-lu4",
+        "s-lv4",
+        "s-li4",
+        "s-xian1",
+        "s-xiang1",
+        "s-xuan1",
+        "s-jian4",
+        "s-jiang4",
+        "s-juan4",
+        "s-chuan2",
+        "s-chuang2",
+        "s-chun2",
+        "s-xie4",
+        "s-xue4",
+        "s-xia4",
+        "s-qian2",
+        "s-quan2",
+        "s-qiang2",
+        "s-zhi4",
+        "s-chi4",
+        "s-ri4",
+        "s-ji4",
+        "s-qi4",
+        "s-zi4",
+        "s-ci4",
+        "s-an1",
+        "s-ang1",
+        "s-en1",
+        "s-eng1"
+      ],
+      "drillPool": [
+        {
+          "id": "d-zhi1-ji1-zi1",
+          "target": "s-zhi1",
+          "distractors": [
+            "s-ji1",
+            "s-zi1"
+          ]
+        },
+        {
+          "id": "d-ji1-zhi1-zi1",
+          "target": "s-ji1",
+          "distractors": [
+            "s-zhi1",
+            "s-zi1"
+          ]
+        },
+        {
+          "id": "d-zi1-zhi1-ji1",
+          "target": "s-zi1",
+          "distractors": [
+            "s-zhi1",
+            "s-ji1"
+          ]
+        },
+        {
+          "id": "d-chi1-qi1-ci1",
+          "target": "s-chi1",
+          "distractors": [
+            "s-qi1",
+            "s-ci1"
+          ]
+        },
+        {
+          "id": "d-qi1-chi1-ci1",
+          "target": "s-qi1",
+          "distractors": [
+            "s-chi1",
+            "s-ci1"
+          ]
+        },
+        {
+          "id": "d-ci1-chi1-qi1",
+          "target": "s-ci1",
+          "distractors": [
+            "s-chi1",
+            "s-qi1"
+          ]
+        },
+        {
+          "id": "d-shi1-xi1-si1",
+          "target": "s-shi1",
+          "distractors": [
+            "s-xi1",
+            "s-si1"
+          ]
+        },
+        {
+          "id": "d-xi1-shi1-si1",
+          "target": "s-xi1",
+          "distractors": [
+            "s-shi1",
+            "s-si1"
+          ]
+        },
+        {
+          "id": "d-si1-shi1-xi1",
+          "target": "s-si1",
+          "distractors": [
+            "s-shi1",
+            "s-xi1"
+          ]
+        },
+        {
+          "id": "d-zhu1-ju1",
+          "target": "s-zhu1",
+          "distractors": [
+            "s-ju1",
+            "s-zu1"
+          ]
+        },
+        {
+          "id": "d-ju1-zhu1",
+          "target": "s-ju1",
+          "distractors": [
+            "s-zhu1",
+            "s-zu1"
+          ]
+        },
+        {
+          "id": "d-zu1-zhu1-ju1",
+          "target": "s-zu1",
+          "distractors": [
+            "s-zhu1",
+            "s-ju1"
+          ]
+        },
+        {
+          "id": "d-chu1-qu1",
+          "target": "s-chu1",
+          "distractors": [
+            "s-qu1",
+            "s-cu1"
+          ]
+        },
+        {
+          "id": "d-qu1-chu1",
+          "target": "s-qu1",
+          "distractors": [
+            "s-chu1",
+            "s-cu1"
+          ]
+        },
+        {
+          "id": "d-cu1-chu1-qu1",
+          "target": "s-cu1",
+          "distractors": [
+            "s-chu1",
+            "s-qu1"
+          ]
+        },
+        {
+          "id": "d-shu1-xu1",
+          "target": "s-shu1",
+          "distractors": [
+            "s-xu1",
+            "s-su1"
+          ]
+        },
+        {
+          "id": "d-xu1-shu1",
+          "target": "s-xu1",
+          "distractors": [
+            "s-shu1",
+            "s-su1"
+          ]
+        },
+        {
+          "id": "d-su1-shu1-xu1",
+          "target": "s-su1",
+          "distractors": [
+            "s-shu1",
+            "s-xu1"
+          ]
+        },
+        {
+          "id": "d-zao3-zhao3",
+          "target": "s-zao3",
+          "distractors": [
+            "s-zhao3",
+            "s-cao3",
+            "s-chao3"
+          ]
+        },
+        {
+          "id": "d-zhao3-zao3",
+          "target": "s-zhao3",
+          "distractors": [
+            "s-zao3",
+            "s-cao3",
+            "s-chao3"
+          ]
+        },
+        {
+          "id": "d-cao3-zao3-zhao3-chao3",
+          "target": "s-cao3",
+          "distractors": [
+            "s-zao3",
+            "s-zhao3",
+            "s-chao3"
+          ]
+        },
+        {
+          "id": "d-chao3-zao3-zhao3-cao3",
+          "target": "s-chao3",
+          "distractors": [
+            "s-zao3",
+            "s-zhao3",
+            "s-cao3"
+          ]
+        },
+        {
+          "id": "d-ci2-chi2",
+          "target": "s-ci2",
+          "distractors": [
+            "s-chi2",
+            "s-qi2"
+          ]
+        },
+        {
+          "id": "d-chi2-ci2",
+          "target": "s-chi2",
+          "distractors": [
+            "s-ci2",
+            "s-qi2"
+          ]
+        },
+        {
+          "id": "d-qi2-ci2-chi2",
+          "target": "s-qi2",
+          "distractors": [
+            "s-ci2",
+            "s-chi2"
+          ]
+        },
+        {
+          "id": "d-si4-shi4",
+          "target": "s-si4",
+          "distractors": [
+            "s-shi4",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-shi4-si4",
+          "target": "s-shi4",
+          "distractors": [
+            "s-si4",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-xi4-si4-shi4",
+          "target": "s-xi4",
+          "distractors": [
+            "s-si4",
+            "s-shi4"
+          ]
+        },
+        {
+          "id": "d-san1-shan1",
+          "target": "s-san1",
+          "distractors": [
+            "s-shan1",
+            "s-sang1",
+            "s-shang1"
+          ]
+        },
+        {
+          "id": "d-shan1-san1",
+          "target": "s-shan1",
+          "distractors": [
+            "s-san1",
+            "s-sang1",
+            "s-shang1"
+          ]
+        },
+        {
+          "id": "d-sang1-san1-shan1-shang1",
+          "target": "s-sang1",
+          "distractors": [
+            "s-san1",
+            "s-shan1",
+            "s-shang1"
+          ]
+        },
+        {
+          "id": "d-shang1-san1-shan1-sang1",
+          "target": "s-shang1",
+          "distractors": [
+            "s-san1",
+            "s-shan1",
+            "s-sang1"
+          ]
+        },
+        {
+          "id": "d-su4-shu4",
+          "target": "s-su4",
+          "distractors": [
+            "s-shu4",
+            "s-xu4"
+          ]
+        },
+        {
+          "id": "d-shu4-su4",
+          "target": "s-shu4",
+          "distractors": [
+            "s-su4",
+            "s-xu4"
+          ]
+        },
+        {
+          "id": "d-xu4-su4-shu4",
+          "target": "s-xu4",
+          "distractors": [
+            "s-su4",
+            "s-shu4"
+          ]
+        },
+        {
+          "id": "d-ni3-li3",
+          "target": "s-ni3",
+          "distractors": [
+            "s-li3",
+            "s-nv3",
+            "s-lv3"
+          ]
+        },
+        {
+          "id": "d-li3-ni3",
+          "target": "s-li3",
+          "distractors": [
+            "s-ni3",
+            "s-nv3",
+            "s-lv3"
+          ]
+        },
+        {
+          "id": "d-nv3-ni3-li3-lv3",
+          "target": "s-nv3",
+          "distractors": [
+            "s-ni3",
+            "s-li3",
+            "s-lv3"
+          ]
+        },
+        {
+          "id": "d-lv3-ni3-li3-nv3",
+          "target": "s-lv3",
+          "distractors": [
+            "s-ni3",
+            "s-li3",
+            "s-nv3"
+          ]
+        },
+        {
+          "id": "d-nan2-lan2",
+          "target": "s-nan2",
+          "distractors": [
+            "s-lan2",
+            "s-nang2",
+            "s-lang2"
+          ]
+        },
+        {
+          "id": "d-lan2-nan2",
+          "target": "s-lan2",
+          "distractors": [
+            "s-nan2",
+            "s-nang2",
+            "s-lang2"
+          ]
+        },
+        {
+          "id": "d-nang2-nan2-lan2-lang2",
+          "target": "s-nang2",
+          "distractors": [
+            "s-nan2",
+            "s-lan2",
+            "s-lang2"
+          ]
+        },
+        {
+          "id": "d-lang2-nan2-lan2-nang2",
+          "target": "s-lang2",
+          "distractors": [
+            "s-nan2",
+            "s-lan2",
+            "s-nang2"
+          ]
+        },
+        {
+          "id": "d-nao3-lao3",
+          "target": "s-nao3",
+          "distractors": [
+            "s-lao3",
+            "s-niao3",
+            "s-liao3"
+          ]
+        },
+        {
+          "id": "d-lao3-nao3",
+          "target": "s-lao3",
+          "distractors": [
+            "s-nao3",
+            "s-niao3",
+            "s-liao3"
+          ]
+        },
+        {
+          "id": "d-niao3-nao3-lao3-liao3",
+          "target": "s-niao3",
+          "distractors": [
+            "s-nao3",
+            "s-lao3",
+            "s-liao3"
+          ]
+        },
+        {
+          "id": "d-liao3-nao3-lao3-niao3",
+          "target": "s-liao3",
+          "distractors": [
+            "s-nao3",
+            "s-lao3",
+            "s-niao3"
+          ]
+        },
+        {
+          "id": "d-nian2-lian2",
+          "target": "s-nian2",
+          "distractors": [
+            "s-lian2",
+            "s-niang2",
+            "s-liang2"
+          ]
+        },
+        {
+          "id": "d-lian2-nian2",
+          "target": "s-lian2",
+          "distractors": [
+            "s-nian2",
+            "s-niang2",
+            "s-liang2"
+          ]
+        },
+        {
+          "id": "d-niang2-nian2-lian2-liang2",
+          "target": "s-niang2",
+          "distractors": [
+            "s-nian2",
+            "s-lian2",
+            "s-liang2"
+          ]
+        },
+        {
+          "id": "d-liang2-nian2-lian2-niang2",
+          "target": "s-liang2",
+          "distractors": [
+            "s-nian2",
+            "s-lian2",
+            "s-niang2"
+          ]
+        },
+        {
+          "id": "d-nv3-lv3",
+          "target": "s-nv3",
+          "distractors": [
+            "s-lv3",
+            "s-nu3",
+            "s-lu3"
+          ]
+        },
+        {
+          "id": "d-lv3-nv3",
+          "target": "s-lv3",
+          "distractors": [
+            "s-nv3",
+            "s-nu3",
+            "s-lu3"
+          ]
+        },
+        {
+          "id": "d-nu3-nv3-lv3-lu3",
+          "target": "s-nu3",
+          "distractors": [
+            "s-nv3",
+            "s-lv3",
+            "s-lu3"
+          ]
+        },
+        {
+          "id": "d-lu3-nv3-lv3-nu3",
+          "target": "s-lu3",
+          "distractors": [
+            "s-nv3",
+            "s-lv3",
+            "s-nu3"
+          ]
+        },
+        {
+          "id": "d-ba4-pa4",
+          "target": "s-ba4",
+          "distractors": [
+            "s-pa4",
+            "s-fa4"
+          ]
+        },
+        {
+          "id": "d-pa4-ba4",
+          "target": "s-pa4",
+          "distractors": [
+            "s-ba4",
+            "s-fa4"
+          ]
+        },
+        {
+          "id": "d-fa4-ba4-pa4",
+          "target": "s-fa4",
+          "distractors": [
+            "s-ba4",
+            "s-pa4"
+          ]
+        },
+        {
+          "id": "d-da4-ta4",
+          "target": "s-da4",
+          "distractors": [
+            "s-ta4",
+            "s-na4",
+            "s-la4"
+          ]
+        },
+        {
+          "id": "d-ta4-da4",
+          "target": "s-ta4",
+          "distractors": [
+            "s-da4",
+            "s-na4",
+            "s-la4"
+          ]
+        },
+        {
+          "id": "d-na4-da4-ta4-la4",
+          "target": "s-na4",
+          "distractors": [
+            "s-da4",
+            "s-ta4",
+            "s-la4"
+          ]
+        },
+        {
+          "id": "d-la4-da4-ta4-na4",
+          "target": "s-la4",
+          "distractors": [
+            "s-da4",
+            "s-ta4",
+            "s-na4"
+          ]
+        },
+        {
+          "id": "d-ge1-ke1",
+          "target": "s-ge1",
+          "distractors": [
+            "s-ke1",
+            "s-he1"
+          ]
+        },
+        {
+          "id": "d-ke1-ge1",
+          "target": "s-ke1",
+          "distractors": [
+            "s-ge1",
+            "s-he1"
+          ]
+        },
+        {
+          "id": "d-he1-ge1-ke1",
+          "target": "s-he1",
+          "distractors": [
+            "s-ge1",
+            "s-ke1"
+          ]
+        },
+        {
+          "id": "d-ban1-bang1",
+          "target": "s-ban1",
+          "distractors": [
+            "s-bang1",
+            "s-ben1",
+            "s-beng1"
+          ]
+        },
+        {
+          "id": "d-bang1-ban1",
+          "target": "s-bang1",
+          "distractors": [
+            "s-ban1",
+            "s-ben1",
+            "s-beng1"
+          ]
+        },
+        {
+          "id": "d-ben1-ban1-bang1-beng1",
+          "target": "s-ben1",
+          "distractors": [
+            "s-ban1",
+            "s-bang1",
+            "s-beng1"
+          ]
+        },
+        {
+          "id": "d-beng1-ban1-bang1-ben1",
+          "target": "s-beng1",
+          "distractors": [
+            "s-ban1",
+            "s-bang1",
+            "s-ben1"
+          ]
+        },
+        {
+          "id": "d-fan4-fang4",
+          "target": "s-fan4",
+          "distractors": [
+            "s-fang4",
+            "s-fen4",
+            "s-feng4"
+          ]
+        },
+        {
+          "id": "d-fang4-fan4",
+          "target": "s-fang4",
+          "distractors": [
+            "s-fan4",
+            "s-fen4",
+            "s-feng4"
+          ]
+        },
+        {
+          "id": "d-fen4-fan4-fang4-feng4",
+          "target": "s-fen4",
+          "distractors": [
+            "s-fan4",
+            "s-fang4",
+            "s-feng4"
+          ]
+        },
+        {
+          "id": "d-feng4-fan4-fang4-fen4",
+          "target": "s-feng4",
+          "distractors": [
+            "s-fan4",
+            "s-fang4",
+            "s-fen4"
+          ]
+        },
+        {
+          "id": "d-zhan4-zhang4",
+          "target": "s-zhan4",
+          "distractors": [
+            "s-zhang4",
+            "s-zhen4",
+            "s-zheng4"
+          ]
+        },
+        {
+          "id": "d-zhang4-zhan4",
+          "target": "s-zhang4",
+          "distractors": [
+            "s-zhan4",
+            "s-zhen4",
+            "s-zheng4"
+          ]
+        },
+        {
+          "id": "d-zhen4-zhan4-zhang4-zheng4",
+          "target": "s-zhen4",
+          "distractors": [
+            "s-zhan4",
+            "s-zhang4",
+            "s-zheng4"
+          ]
+        },
+        {
+          "id": "d-zheng4-zhan4-zhang4-zhen4",
+          "target": "s-zheng4",
+          "distractors": [
+            "s-zhan4",
+            "s-zhang4",
+            "s-zhen4"
+          ]
+        },
+        {
+          "id": "d-men2-meng2",
+          "target": "s-men2",
+          "distractors": [
+            "s-meng2",
+            "s-man2",
+            "s-mang2"
+          ]
+        },
+        {
+          "id": "d-meng2-men2",
+          "target": "s-meng2",
+          "distractors": [
+            "s-men2",
+            "s-man2",
+            "s-mang2"
+          ]
+        },
+        {
+          "id": "d-man2-men2-meng2-mang2",
+          "target": "s-man2",
+          "distractors": [
+            "s-men2",
+            "s-meng2",
+            "s-mang2"
+          ]
+        },
+        {
+          "id": "d-mang2-men2-meng2-man2",
+          "target": "s-mang2",
+          "distractors": [
+            "s-men2",
+            "s-meng2",
+            "s-man2"
+          ]
+        },
+        {
+          "id": "d-fen1-feng1",
+          "target": "s-fen1",
+          "distractors": [
+            "s-feng1",
+            "s-fan1",
+            "s-fang1"
+          ]
+        },
+        {
+          "id": "d-feng1-fen1",
+          "target": "s-feng1",
+          "distractors": [
+            "s-fen1",
+            "s-fan1",
+            "s-fang1"
+          ]
+        },
+        {
+          "id": "d-fan1-fen1-feng1-fang1",
+          "target": "s-fan1",
+          "distractors": [
+            "s-fen1",
+            "s-feng1",
+            "s-fang1"
+          ]
+        },
+        {
+          "id": "d-fang1-fen1-feng1-fan1",
+          "target": "s-fang1",
+          "distractors": [
+            "s-fen1",
+            "s-feng1",
+            "s-fan1"
+          ]
+        },
+        {
+          "id": "d-xin1-xing1",
+          "target": "s-xin1",
+          "distractors": [
+            "s-xing1",
+            "s-xun1"
+          ]
+        },
+        {
+          "id": "d-xing1-xin1",
+          "target": "s-xing1",
+          "distractors": [
+            "s-xin1",
+            "s-xun1"
+          ]
+        },
+        {
+          "id": "d-xun1-xin1-xing1",
+          "target": "s-xun1",
+          "distractors": [
+            "s-xin1",
+            "s-xing1"
+          ]
+        },
+        {
+          "id": "d-jin1-jing1",
+          "target": "s-jin1",
+          "distractors": [
+            "s-jing1",
+            "s-jun1"
+          ]
+        },
+        {
+          "id": "d-jing1-jin1",
+          "target": "s-jing1",
+          "distractors": [
+            "s-jin1",
+            "s-jun1"
+          ]
+        },
+        {
+          "id": "d-jun1-jin1-jing1",
+          "target": "s-jun1",
+          "distractors": [
+            "s-jin1",
+            "s-jing1"
+          ]
+        },
+        {
+          "id": "d-qin3-qing3",
+          "target": "s-qin3",
+          "distractors": [
+            "s-qing3",
+            "s-qian3"
+          ]
+        },
+        {
+          "id": "d-qing3-qin3",
+          "target": "s-qing3",
+          "distractors": [
+            "s-qin3",
+            "s-qian3"
+          ]
+        },
+        {
+          "id": "d-qian3-qin3-qing3",
+          "target": "s-qian3",
+          "distractors": [
+            "s-qin3",
+            "s-qing3"
+          ]
+        },
+        {
+          "id": "d-lu4-lv4",
+          "target": "s-lu4",
+          "distractors": [
+            "s-lv4",
+            "s-li4"
+          ]
+        },
+        {
+          "id": "d-lv4-lu4",
+          "target": "s-lv4",
+          "distractors": [
+            "s-lu4",
+            "s-li4"
+          ]
+        },
+        {
+          "id": "d-li4-lu4-lv4",
+          "target": "s-li4",
+          "distractors": [
+            "s-lu4",
+            "s-lv4"
+          ]
+        },
+        {
+          "id": "d-nu3-nv3",
+          "target": "s-nu3",
+          "distractors": [
+            "s-nv3",
+            "s-ni3"
+          ]
+        },
+        {
+          "id": "d-nv3-nu3",
+          "target": "s-nv3",
+          "distractors": [
+            "s-nu3",
+            "s-ni3"
+          ]
+        },
+        {
+          "id": "d-ni3-nu3-nv3",
+          "target": "s-ni3",
+          "distractors": [
+            "s-nu3",
+            "s-nv3"
+          ]
+        },
+        {
+          "id": "d-xian1-xiang1",
+          "target": "s-xian1",
+          "distractors": [
+            "s-xiang1",
+            "s-xuan1"
+          ]
+        },
+        {
+          "id": "d-xiang1-xian1",
+          "target": "s-xiang1",
+          "distractors": [
+            "s-xian1",
+            "s-xuan1"
+          ]
+        },
+        {
+          "id": "d-xuan1-xian1-xiang1",
+          "target": "s-xuan1",
+          "distractors": [
+            "s-xian1",
+            "s-xiang1"
+          ]
+        },
+        {
+          "id": "d-jian4-jiang4",
+          "target": "s-jian4",
+          "distractors": [
+            "s-jiang4",
+            "s-juan4"
+          ]
+        },
+        {
+          "id": "d-jiang4-jian4",
+          "target": "s-jiang4",
+          "distractors": [
+            "s-jian4",
+            "s-juan4"
+          ]
+        },
+        {
+          "id": "d-juan4-jian4-jiang4",
+          "target": "s-juan4",
+          "distractors": [
+            "s-jian4",
+            "s-jiang4"
+          ]
+        },
+        {
+          "id": "d-chuan2-chuang2",
+          "target": "s-chuan2",
+          "distractors": [
+            "s-chuang2",
+            "s-chun2"
+          ]
+        },
+        {
+          "id": "d-chuang2-chuan2",
+          "target": "s-chuang2",
+          "distractors": [
+            "s-chuan2",
+            "s-chun2"
+          ]
+        },
+        {
+          "id": "d-chun2-chuan2-chuang2",
+          "target": "s-chun2",
+          "distractors": [
+            "s-chuan2",
+            "s-chuang2"
+          ]
+        },
+        {
+          "id": "d-xie4-xue4",
+          "target": "s-xie4",
+          "distractors": [
+            "s-xue4",
+            "s-xia4"
+          ]
+        },
+        {
+          "id": "d-xue4-xie4",
+          "target": "s-xue4",
+          "distractors": [
+            "s-xie4",
+            "s-xia4"
+          ]
+        },
+        {
+          "id": "d-xia4-xie4-xue4",
+          "target": "s-xia4",
+          "distractors": [
+            "s-xie4",
+            "s-xue4"
+          ]
+        },
+        {
+          "id": "d-qian2-quan2",
+          "target": "s-qian2",
+          "distractors": [
+            "s-quan2",
+            "s-qiang2"
+          ]
+        },
+        {
+          "id": "d-quan2-qian2",
+          "target": "s-quan2",
+          "distractors": [
+            "s-qian2",
+            "s-qiang2"
+          ]
+        },
+        {
+          "id": "d-qiang2-qian2-quan2",
+          "target": "s-qiang2",
+          "distractors": [
+            "s-qian2",
+            "s-quan2"
+          ]
+        },
+        {
+          "id": "d-zhi4-chi4-shi4-ri4",
+          "target": "s-zhi4",
+          "distractors": [
+            "s-chi4",
+            "s-shi4",
+            "s-ri4"
+          ]
+        },
+        {
+          "id": "d-chi4-zhi4-shi4-ri4",
+          "target": "s-chi4",
+          "distractors": [
+            "s-zhi4",
+            "s-shi4",
+            "s-ri4"
+          ]
+        },
+        {
+          "id": "d-shi4-zhi4-chi4-ri4",
+          "target": "s-shi4",
+          "distractors": [
+            "s-zhi4",
+            "s-chi4",
+            "s-ri4"
+          ]
+        },
+        {
+          "id": "d-ri4-zhi4-chi4-shi4",
+          "target": "s-ri4",
+          "distractors": [
+            "s-zhi4",
+            "s-chi4",
+            "s-shi4"
+          ]
+        },
+        {
+          "id": "d-ji4-qi4-xi4",
+          "target": "s-ji4",
+          "distractors": [
+            "s-qi4",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-qi4-ji4-xi4",
+          "target": "s-qi4",
+          "distractors": [
+            "s-ji4",
+            "s-xi4"
+          ]
+        },
+        {
+          "id": "d-xi4-ji4-qi4",
+          "target": "s-xi4",
+          "distractors": [
+            "s-ji4",
+            "s-qi4"
+          ]
+        },
+        {
+          "id": "d-zi4-ci4-si4",
+          "target": "s-zi4",
+          "distractors": [
+            "s-ci4",
+            "s-si4"
+          ]
+        },
+        {
+          "id": "d-ci4-zi4-si4",
+          "target": "s-ci4",
+          "distractors": [
+            "s-zi4",
+            "s-si4"
+          ]
+        },
+        {
+          "id": "d-si4-zi4-ci4",
+          "target": "s-si4",
+          "distractors": [
+            "s-zi4",
+            "s-ci4"
+          ]
+        },
+        {
+          "id": "d-an1-ang1-en1-eng1",
+          "target": "s-an1",
+          "distractors": [
+            "s-ang1",
+            "s-en1",
+            "s-eng1"
+          ]
+        },
+        {
+          "id": "d-ang1-an1-en1-eng1",
+          "target": "s-ang1",
+          "distractors": [
+            "s-an1",
+            "s-en1",
+            "s-eng1"
+          ]
+        },
+        {
+          "id": "d-en1-an1-ang1-eng1",
+          "target": "s-en1",
+          "distractors": [
+            "s-an1",
+            "s-ang1",
+            "s-eng1"
+          ]
+        },
+        {
+          "id": "d-eng1-an1-ang1-en1",
+          "target": "s-eng1",
+          "distractors": [
+            "s-an1",
+            "s-ang1",
+            "s-en1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sounds": [
+    {
+      "id": "t-1",
+      "kind": "tone",
+      "label": "1st tone",
+      "pinyin": "mā",
+      "audio": "/audio/syllables/ma1.mp3",
+      "hint": {
+        "en": "High and level",
+        "vi": "Cao và đều"
+      }
+    },
+    {
+      "id": "t-2",
+      "kind": "tone",
+      "label": "2nd tone",
+      "pinyin": "má",
+      "audio": "/audio/syllables/ma2.mp3",
+      "hint": {
+        "en": "Rising",
+        "vi": "Đi lên"
+      }
+    },
+    {
+      "id": "t-3",
+      "kind": "tone",
+      "label": "3rd tone",
+      "pinyin": "mǎ",
+      "audio": "/audio/syllables/ma3.mp3",
+      "hint": {
+        "en": "Low, dipping",
+        "vi": "Thấp, xuống rồi lên"
+      }
+    },
+    {
+      "id": "t-4",
+      "kind": "tone",
+      "label": "4th tone",
+      "pinyin": "mà",
+      "audio": "/audio/syllables/ma4.mp3",
+      "hint": {
+        "en": "Falling sharply",
+        "vi": "Rơi mạnh xuống"
+      }
+    },
+    {
+      "id": "t-5",
+      "kind": "tone",
+      "label": "Neutral tone",
+      "pinyin": "māma",
+      "audio": "/audio/words/妈妈.mp3",
+      "hint": {
+        "en": "Short and light — listen to the second ma of māma",
+        "vi": "Ngắn và nhẹ — nghe âm ma thứ hai trong māma"
+      }
+    },
+    {
+      "id": "i-b",
+      "kind": "initial",
+      "label": "b",
+      "pinyin": "bō",
+      "audio": "/audio/syllables/bo1.mp3",
+      "hint": {
+        "en": "Close the lips and release them gently, with no puff of air. Close to the p in “spin” — not English b.",
+        "vi": "Mím môi rồi bật nhẹ, không bật hơi, không rung. Gần với p trong “pin” (cục pin), không phải b tiếng Việt."
+      }
+    },
+    {
+      "id": "i-p",
+      "kind": "initial",
+      "label": "p",
+      "pinyin": "pō",
+      "audio": "/audio/syllables/po1.mp3",
+      "hint": {
+        "en": "Like b, but with a strong puff of air — like the p in “pie”. Hold a hand in front of your mouth to feel it.",
+        "vi": "Như b nhưng có luồng hơi mạnh. Tiếng Việt không có âm này — đặt tay trước miệng để cảm nhận hơi."
+      }
+    },
+    {
+      "id": "i-m",
+      "kind": "initial",
+      "label": "m",
+      "pinyin": "mō",
+      "audio": "/audio/syllables/mo1.mp3",
+      "hint": {
+        "en": "Like the m in “me”.",
+        "vi": "Như m tiếng Việt."
+      }
+    },
+    {
+      "id": "i-f",
+      "kind": "initial",
+      "label": "f",
+      "pinyin": "fō",
+      "audio": "/audio/syllables/fo1.mp3",
+      "hint": {
+        "en": "Like the f in “fan”: top teeth on the lower lip.",
+        "vi": "Như ph tiếng Việt: răng trên chạm môi dưới."
+      }
+    },
+    {
+      "id": "i-d",
+      "kind": "initial",
+      "label": "d",
+      "pinyin": "dē",
+      "audio": "/audio/syllables/de1.mp3",
+      "hint": {
+        "en": "Tongue tip behind the top teeth, no puff of air — like the t in “stop”, not English d.",
+        "vi": "Như t tiếng Việt (không bật hơi), không phải đ."
+      }
+    },
+    {
+      "id": "i-t",
+      "kind": "initial",
+      "label": "t",
+      "pinyin": "tē",
+      "audio": "/audio/syllables/te1.mp3",
+      "hint": {
+        "en": "Like d, but with a strong puff of air — like the t in “top”.",
+        "vi": "Như th tiếng Việt: có bật hơi."
+      }
+    },
+    {
+      "id": "i-n",
+      "kind": "initial",
+      "label": "n",
+      "pinyin": "nē",
+      "audio": "/audio/syllables/ne1.mp3",
+      "hint": {
+        "en": "Like the n in “no”: tongue tip on the gum ridge, air through the nose.",
+        "vi": "Như n tiếng Việt: đầu lưỡi chạm lợi trên, hơi ra mũi. Đừng lẫn với l."
+      }
+    },
+    {
+      "id": "i-l",
+      "kind": "initial",
+      "label": "l",
+      "pinyin": "lē",
+      "audio": "/audio/syllables/le1.mp3",
+      "hint": {
+        "en": "Like the l in “leaf”: air flows round the sides of the tongue, not through the nose.",
+        "vi": "Như l tiếng Việt: hơi đi hai bên lưỡi, không ra mũi. Đừng đọc thành n."
+      }
+    },
+    {
+      "id": "i-g",
+      "kind": "initial",
+      "label": "g",
+      "pinyin": "gē",
+      "audio": "/audio/syllables/ge1.mp3",
+      "hint": {
+        "en": "Back of the tongue against the soft palate, no puff of air — like the k in “skin”, not English g.",
+        "vi": "Như c/k tiếng Việt (không bật hơi), không phải g tiếng Việt."
+      }
+    },
+    {
+      "id": "i-k",
+      "kind": "initial",
+      "label": "k",
+      "pinyin": "kē",
+      "audio": "/audio/syllables/ke1.mp3",
+      "hint": {
+        "en": "Like g, but with a strong puff of air — like the k in “kite”.",
+        "vi": "Như c/k tiếng Việt nhưng bật hơi mạnh. Không phải kh."
+      }
+    },
+    {
+      "id": "i-h",
+      "kind": "initial",
+      "label": "h",
+      "pinyin": "hē",
+      "audio": "/audio/syllables/he1.mp3",
+      "hint": {
+        "en": "A rough h from the back of the mouth, like the ch in Scottish “loch”.",
+        "vi": "Như kh tiếng Việt."
+      }
+    },
+    {
+      "id": "i-j",
+      "kind": "initial",
+      "label": "j",
+      "pinyin": "jī",
+      "audio": "/audio/syllables/ji1.mp3",
+      "hint": {
+        "en": "Flat tongue against the front of the roof of the mouth, lips spread, no puff — close to the j in “jeep”.",
+        "vi": "Gần giống ch tiếng Việt: mặt lưỡi áp vòm miệng, môi dẹt, không bật hơi."
+      }
+    },
+    {
+      "id": "i-q",
+      "kind": "initial",
+      "label": "q",
+      "pinyin": "qī",
+      "audio": "/audio/syllables/qi1.mp3",
+      "hint": {
+        "en": "Like j with a strong puff of air, close to the ch in “cheese”. It is never “kw”.",
+        "vi": "Như j nhưng bật hơi mạnh. Không đọc như “qu” của tiếng Việt."
+      }
+    },
+    {
+      "id": "i-x",
+      "kind": "initial",
+      "label": "x",
+      "pinyin": "xī",
+      "audio": "/audio/syllables/xi1.mp3",
+      "hint": {
+        "en": "A soft hiss with the tongue flat and lips spread, between s and sh. It is never “ks”.",
+        "vi": "Gần giống x tiếng Việt nhưng mặt lưỡi nâng cao, môi dẹt như cười. Không đọc là “ks”."
+      }
+    },
+    {
+      "id": "i-zh",
+      "kind": "initial",
+      "label": "zh",
+      "pinyin": "zhī",
+      "audio": "/audio/syllables/zhi1.mp3",
+      "hint": {
+        "en": "Curl the tongue tip up and back, no puff of air — like the j in “judge” said with a curled tongue.",
+        "vi": "Uốn đầu lưỡi lên phía sau, không bật hơi — gần với tr khi đọc uốn lưỡi."
+      }
+    },
+    {
+      "id": "i-ch",
+      "kind": "initial",
+      "label": "ch",
+      "pinyin": "chī",
+      "audio": "/audio/syllables/chi1.mp3",
+      "hint": {
+        "en": "Like zh, with a strong puff of air — the ch in “church” with the tongue curled back.",
+        "vi": "Như zh nhưng bật hơi mạnh. Khác hẳn ch tiếng Việt."
+      }
+    },
+    {
+      "id": "i-sh",
+      "kind": "initial",
+      "label": "sh",
+      "pinyin": "shī",
+      "audio": "/audio/syllables/shi1.mp3",
+      "hint": {
+        "en": "Like the sh in “shoe”, with the tongue tip curled back.",
+        "vi": "Uốn lưỡi, gần với s khi đọc uốn lưỡi (phân biệt s với x)."
+      }
+    },
+    {
+      "id": "i-r",
+      "kind": "initial",
+      "label": "r",
+      "pinyin": "rì",
+      "audio": "/audio/syllables/ri4.mp3",
+      "hint": {
+        "en": "Tongue curled back as for sh, but with the voice on — close to the s in “pleasure”. Not a rolled r.",
+        "vi": "Uốn lưỡi như sh nhưng có rung dây thanh, không rung lưỡi. Tiếng Việt không có âm tương đương — hãy nghe và bắt chước."
+      }
+    },
+    {
+      "id": "i-z",
+      "kind": "initial",
+      "label": "z",
+      "pinyin": "zī",
+      "audio": "/audio/syllables/zi1.mp3",
+      "hint": {
+        "en": "Tongue tip behind the top teeth, no puff of air — like the ds in “kids”.",
+        "vi": "Đầu lưỡi sau răng trên, không bật hơi — như “t” nối liền với “x”. Tiếng Việt không có âm này."
+      }
+    },
+    {
+      "id": "i-c",
+      "kind": "initial",
+      "label": "c",
+      "pinyin": "cī",
+      "audio": "/audio/syllables/ci1.mp3",
+      "hint": {
+        "en": "Like z with a strong puff of air — like the ts in “cats”. It is never “k”.",
+        "vi": "Như z nhưng bật hơi mạnh. Không đọc như c (k) của tiếng Việt."
+      }
+    },
+    {
+      "id": "i-s",
+      "kind": "initial",
+      "label": "s",
+      "pinyin": "sī",
+      "audio": "/audio/syllables/si1.mp3",
+      "hint": {
+        "en": "Like the s in “sun”.",
+        "vi": "Như x tiếng Việt."
+      }
+    },
+    {
+      "id": "f-a",
+      "kind": "final",
+      "label": "a",
+      "pinyin": "ā",
+      "audio": "/audio/syllables/a1.mp3",
+      "hint": {
+        "en": "Mouth wide open, like the a in “father”.",
+        "vi": "Mở miệng rộng, như a tiếng Việt."
+      }
+    },
+    {
+      "id": "f-o",
+      "kind": "final",
+      "label": "o",
+      "pinyin": "ō",
+      "audio": "/audio/syllables/o1.mp3",
+      "hint": {
+        "en": "Rounded lips, like the aw in “law”. After b, p, m, f there is a slight w before it.",
+        "vi": "Tròn môi, gần như “ô”. Sau b, p, m, f có âm lướt u nhẹ."
+      }
+    },
+    {
+      "id": "f-e",
+      "kind": "final",
+      "label": "e",
+      "pinyin": "ē",
+      "audio": "/audio/syllables/e1.mp3",
+      "hint": {
+        "en": "Lips spread, tongue pulled back — like the u in “duh”. Not the e in “bed”.",
+        "vi": "Gần giống “ơ”, không phải e tiếng Việt."
+      }
+    },
+    {
+      "id": "f-i",
+      "kind": "final",
+      "label": "i",
+      "pinyin": "yī",
+      "audio": "/audio/syllables/yi1.mp3",
+      "hint": {
+        "en": "Like the ee in “see”. Written yi when there is no initial; after z, c, s, zh, ch, sh, r it is the special -i.",
+        "vi": "Như i. Viết là yi khi không có phụ âm đầu; sau z, c, s, zh, ch, sh, r là âm -i đặc biệt."
+      }
+    },
+    {
+      "id": "f-apical-i",
+      "kind": "final",
+      "label": "-i (zi, zhi)",
+      "pinyin": "zī",
+      "audio": "/audio/syllables/zi1.mp3",
+      "hint": {
+        "en": "After z, c, s and zh, ch, sh, r, the letter i is not “ee”: hold the consonant and let it buzz on, with no new vowel.",
+        "vi": "Sau z, c, s và zh, ch, sh, r, chữ i không đọc là “i”: giữ nguyên vị trí của phụ âm và kéo dài âm đó, không thêm nguyên âm mới."
+      }
+    },
+    {
+      "id": "f-u",
+      "kind": "final",
+      "label": "u",
+      "pinyin": "wū",
+      "audio": "/audio/syllables/wu1.mp3",
+      "hint": {
+        "en": "Rounded lips, like the oo in “food”. Written wu when there is no initial.",
+        "vi": "Như u, tròn môi. Viết là wu khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-ü",
+      "kind": "final",
+      "label": "ü",
+      "pinyin": "yū",
+      "audio": "/audio/syllables/yu1.mp3",
+      "hint": {
+        "en": "Say “ee”, then round your lips without moving your tongue. Written yu alone and u after j, q, x.",
+        "vi": "Đọc “i” rồi tròn môi như “u”, giữ nguyên lưỡi — tiếng Việt không có âm này. Viết là yu khi đứng một mình, là u sau j, q, x."
+      }
+    },
+    {
+      "id": "f-ai",
+      "kind": "final",
+      "label": "ai",
+      "pinyin": "āi",
+      "audio": "/audio/syllables/ai1.mp3",
+      "hint": {
+        "en": "Like “eye”.",
+        "vi": "Như “ai”."
+      }
+    },
+    {
+      "id": "f-ei",
+      "kind": "final",
+      "label": "ei",
+      "pinyin": "ēi",
+      "audio": "/audio/syllables/ei1.mp3",
+      "hint": {
+        "en": "Like the ay in “day”.",
+        "vi": "Gần như “ây”."
+      }
+    },
+    {
+      "id": "f-ao",
+      "kind": "final",
+      "label": "ao",
+      "pinyin": "āo",
+      "audio": "/audio/syllables/ao1.mp3",
+      "hint": {
+        "en": "Like the ow in “cow”.",
+        "vi": "Như “ao”."
+      }
+    },
+    {
+      "id": "f-ou",
+      "kind": "final",
+      "label": "ou",
+      "pinyin": "ōu",
+      "audio": "/audio/syllables/ou1.mp3",
+      "hint": {
+        "en": "Like the o in “go”.",
+        "vi": "Gần như “âu”."
+      }
+    },
+    {
+      "id": "f-er",
+      "kind": "final",
+      "label": "er",
+      "pinyin": "ér",
+      "audio": "/audio/syllables/er2.mp3",
+      "hint": {
+        "en": "An “uh” with the tongue tip curled up, like American “er”.",
+        "vi": "Đọc “ơ” rồi uốn đầu lưỡi lên. Tiếng Việt không có âm này."
+      }
+    },
+    {
+      "id": "f-an",
+      "kind": "final",
+      "label": "an",
+      "pinyin": "ān",
+      "audio": "/audio/syllables/an1.mp3",
+      "hint": {
+        "en": "a + n: finish with the tongue tip behind the top teeth. Keep it apart from ang.",
+        "vi": "Như “an”: kết thúc với đầu lưỡi chạm sau răng trên. Đừng lẫn với ang."
+      }
+    },
+    {
+      "id": "f-ang",
+      "kind": "final",
+      "label": "ang",
+      "pinyin": "āng",
+      "audio": "/audio/syllables/ang1.mp3",
+      "hint": {
+        "en": "a + ng, as in “sung” but with an open a: the back of the tongue rises, the tip stays down.",
+        "vi": "Như “ang”: cuống lưỡi nâng lên, đầu lưỡi không chạm răng."
+      }
+    },
+    {
+      "id": "f-en",
+      "kind": "final",
+      "label": "en",
+      "pinyin": "ēn",
+      "audio": "/audio/syllables/en1.mp3",
+      "hint": {
+        "en": "A short “uh” + n, like the un in “fun”.",
+        "vi": "Gần giống “ân”."
+      }
+    },
+    {
+      "id": "f-eng",
+      "kind": "final",
+      "label": "eng",
+      "pinyin": "ēng",
+      "audio": "/audio/syllables/eng1.mp3",
+      "hint": {
+        "en": "A short “uh” + ng, like the ung in “lung”.",
+        "vi": "Gần giống “âng”."
+      }
+    },
+    {
+      "id": "f-ong",
+      "kind": "final",
+      "label": "ong",
+      "pinyin": "dōng",
+      "audio": "/audio/syllables/dong1.mp3",
+      "hint": {
+        "en": "“oo” + ng, with rounded lips. It always comes after an initial: dōng.",
+        "vi": "Gần giống “ung”, tròn môi. Luôn đi sau phụ âm đầu: dōng."
+      }
+    },
+    {
+      "id": "f-in",
+      "kind": "final",
+      "label": "in",
+      "pinyin": "yīn",
+      "audio": "/audio/syllables/yin1.mp3",
+      "hint": {
+        "en": "“ee” + n, like the een in “seen”. Written yin with no initial.",
+        "vi": "Như “in”. Viết là yin khi không có phụ âm đầu. Đừng lẫn với ing."
+      }
+    },
+    {
+      "id": "f-ing",
+      "kind": "final",
+      "label": "ing",
+      "pinyin": "yīng",
+      "audio": "/audio/syllables/ying1.mp3",
+      "hint": {
+        "en": "“ee” + ng, like the ing in “sing”. Written ying with no initial.",
+        "vi": "Gần giống “inh”. Viết là ying khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-ia",
+      "kind": "final",
+      "label": "ia",
+      "pinyin": "yā",
+      "audio": "/audio/syllables/ya1.mp3",
+      "hint": {
+        "en": "A quick i gliding into a, like the ya in “yard”. Written ya with no initial.",
+        "vi": "i lướt nhanh sang a. Viết là ya khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-ie",
+      "kind": "final",
+      "label": "ie",
+      "pinyin": "yē",
+      "audio": "/audio/syllables/ye1.mp3",
+      "hint": {
+        "en": "Like the ye in “yes”. Written ye with no initial.",
+        "vi": "Gần như “iê”. Viết là ye khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-iao",
+      "kind": "final",
+      "label": "iao",
+      "pinyin": "yāo",
+      "audio": "/audio/syllables/yao1.mp3",
+      "hint": {
+        "en": "i gliding into ao, like “yow”. Written yao with no initial.",
+        "vi": "i lướt sang ao, đọc liền một hơi. Viết là yao khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-iou",
+      "kind": "final",
+      "label": "iou (iu)",
+      "pinyin": "yōu",
+      "audio": "/audio/syllables/you1.mp3",
+      "hint": {
+        "en": "Like the yo in “yoke”. Written iu after an initial (liù), but the o is still heard.",
+        "vi": "i lướt sang ou. Sau phụ âm đầu viết là iu (liù) nhưng vẫn nghe âm o ở giữa."
+      }
+    },
+    {
+      "id": "f-ian",
+      "kind": "final",
+      "label": "ian",
+      "pinyin": "yān",
+      "audio": "/audio/syllables/yan1.mp3",
+      "hint": {
+        "en": "Sounds like “yen”, not “yan”.",
+        "vi": "Đọc gần như “iên”, không phải “ian”."
+      }
+    },
+    {
+      "id": "f-iang",
+      "kind": "final",
+      "label": "iang",
+      "pinyin": "yāng",
+      "audio": "/audio/syllables/yang1.mp3",
+      "hint": {
+        "en": "i gliding into ang, like “yahng”. Written yang with no initial.",
+        "vi": "i lướt sang ang. Viết là yang khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-iong",
+      "kind": "final",
+      "label": "iong",
+      "pinyin": "yōng",
+      "audio": "/audio/syllables/yong1.mp3",
+      "hint": {
+        "en": "i gliding into ong, like “yoong”. Written yong with no initial.",
+        "vi": "i lướt sang ong, tròn môi. Viết là yong khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-ua",
+      "kind": "final",
+      "label": "ua",
+      "pinyin": "wā",
+      "audio": "/audio/syllables/wa1.mp3",
+      "hint": {
+        "en": "Like the wa in “wah”. Written wa with no initial.",
+        "vi": "Gần như “oa”. Viết là wa khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-uo",
+      "kind": "final",
+      "label": "uo",
+      "pinyin": "wō",
+      "audio": "/audio/syllables/wo1.mp3",
+      "hint": {
+        "en": "Like “waw”: rounded lips throughout. Written wo with no initial.",
+        "vi": "Gần như “uô”. Viết là wo khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-uai",
+      "kind": "final",
+      "label": "uai",
+      "pinyin": "wāi",
+      "audio": "/audio/syllables/wai1.mp3",
+      "hint": {
+        "en": "Like “why”. Written wai with no initial.",
+        "vi": "Gần như “oai”. Viết là wai khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-uei",
+      "kind": "final",
+      "label": "uei (ui)",
+      "pinyin": "wēi",
+      "audio": "/audio/syllables/wei1.mp3",
+      "hint": {
+        "en": "Like “way”. Written ui after an initial (guì), wei with none.",
+        "vi": "Gần như “uây”. Sau phụ âm đầu viết là ui (guì); khi đứng một mình viết wei."
+      }
+    },
+    {
+      "id": "f-uan",
+      "kind": "final",
+      "label": "uan",
+      "pinyin": "wān",
+      "audio": "/audio/syllables/wan1.mp3",
+      "hint": {
+        "en": "Like the wan in “want”. After j, q, x, y the same spelling is üan.",
+        "vi": "Gần như “oan”. Sau j, q, x, y cách viết này là üan."
+      }
+    },
+    {
+      "id": "f-uen",
+      "kind": "final",
+      "label": "uen (un)",
+      "pinyin": "wēn",
+      "audio": "/audio/syllables/wen1.mp3",
+      "hint": {
+        "en": "w + a short “uh” + n, like “one”. Written un after an initial (lùn), wen with none.",
+        "vi": "Gần như “uân”. Sau phụ âm đầu viết là un (lùn); khi đứng một mình viết wen."
+      }
+    },
+    {
+      "id": "f-uang",
+      "kind": "final",
+      "label": "uang",
+      "pinyin": "wāng",
+      "audio": "/audio/syllables/wang1.mp3",
+      "hint": {
+        "en": "Like “wahng”. Written wang with no initial.",
+        "vi": "Gần như “oang”. Viết là wang khi không có phụ âm đầu."
+      }
+    },
+    {
+      "id": "f-ueng",
+      "kind": "final",
+      "label": "ueng",
+      "pinyin": "wēng",
+      "audio": "/audio/syllables/weng1.mp3",
+      "hint": {
+        "en": "w + eng. It only occurs on its own, as weng.",
+        "vi": "w + eng. Chỉ xuất hiện khi đứng một mình: weng."
+      }
+    },
+    {
+      "id": "f-üe",
+      "kind": "final",
+      "label": "üe",
+      "pinyin": "yuē",
+      "audio": "/audio/syllables/yue1.mp3",
+      "hint": {
+        "en": "Round your lips for ü, then open into “eh”. Written yue alone and ue after j, q, x.",
+        "vi": "Gần như “uyê”. Viết là yue khi đứng một mình, là ue sau j, q, x."
+      }
+    },
+    {
+      "id": "f-üan",
+      "kind": "final",
+      "label": "üan",
+      "pinyin": "yuān",
+      "audio": "/audio/syllables/yuan1.mp3",
+      "hint": {
+        "en": "ü gliding into a short “en”. Written yuan alone and uan after j, q, x.",
+        "vi": "Gần như “uyên”. Viết là yuan khi đứng một mình, là uan sau j, q, x."
+      }
+    },
+    {
+      "id": "f-ün",
+      "kind": "final",
+      "label": "ün",
+      "pinyin": "yūn",
+      "audio": "/audio/syllables/yun1.mp3",
+      "hint": {
+        "en": "ü + n, lips rounded. Written yun alone and un after j, q, x.",
+        "vi": "ü + n, tròn môi. Tiếng Việt không có vần tương đương — hãy nghe và bắt chước. Viết là yun khi đứng một mình, là un sau j, q, x."
+      }
+    },
+    {
+      "id": "s-ma1",
+      "kind": "syllable",
+      "label": "mā",
+      "pinyin": "mā",
+      "audio": "/audio/syllables/ma1.mp3"
+    },
+    {
+      "id": "s-ma2",
+      "kind": "syllable",
+      "label": "má",
+      "pinyin": "má",
+      "audio": "/audio/syllables/ma2.mp3"
+    },
+    {
+      "id": "s-ma3",
+      "kind": "syllable",
+      "label": "mǎ",
+      "pinyin": "mǎ",
+      "audio": "/audio/syllables/ma3.mp3"
+    },
+    {
+      "id": "s-ma4",
+      "kind": "syllable",
+      "label": "mà",
+      "pinyin": "mà",
+      "audio": "/audio/syllables/ma4.mp3"
+    },
+    {
+      "id": "s-ba1",
+      "kind": "syllable",
+      "label": "bā",
+      "pinyin": "bā",
+      "audio": "/audio/syllables/ba1.mp3"
+    },
+    {
+      "id": "s-ba2",
+      "kind": "syllable",
+      "label": "bá",
+      "pinyin": "bá",
+      "audio": "/audio/syllables/ba2.mp3"
+    },
+    {
+      "id": "s-ba3",
+      "kind": "syllable",
+      "label": "bǎ",
+      "pinyin": "bǎ",
+      "audio": "/audio/syllables/ba3.mp3"
+    },
+    {
+      "id": "s-ba4",
+      "kind": "syllable",
+      "label": "bà",
+      "pinyin": "bà",
+      "audio": "/audio/syllables/ba4.mp3"
+    },
+    {
+      "id": "s-yi1",
+      "kind": "syllable",
+      "label": "yī",
+      "pinyin": "yī",
+      "audio": "/audio/syllables/yi1.mp3"
+    },
+    {
+      "id": "s-yi2",
+      "kind": "syllable",
+      "label": "yí",
+      "pinyin": "yí",
+      "audio": "/audio/syllables/yi2.mp3"
+    },
+    {
+      "id": "s-yi3",
+      "kind": "syllable",
+      "label": "yǐ",
+      "pinyin": "yǐ",
+      "audio": "/audio/syllables/yi3.mp3"
+    },
+    {
+      "id": "s-yi4",
+      "kind": "syllable",
+      "label": "yì",
+      "pinyin": "yì",
+      "audio": "/audio/syllables/yi4.mp3"
+    },
+    {
+      "id": "s-shi1",
+      "kind": "syllable",
+      "label": "shī",
+      "pinyin": "shī",
+      "audio": "/audio/syllables/shi1.mp3"
+    },
+    {
+      "id": "s-shi2",
+      "kind": "syllable",
+      "label": "shí",
+      "pinyin": "shí",
+      "audio": "/audio/syllables/shi2.mp3"
+    },
+    {
+      "id": "s-shi3",
+      "kind": "syllable",
+      "label": "shǐ",
+      "pinyin": "shǐ",
+      "audio": "/audio/syllables/shi3.mp3"
+    },
+    {
+      "id": "s-shi4",
+      "kind": "syllable",
+      "label": "shì",
+      "pinyin": "shì",
+      "audio": "/audio/syllables/shi4.mp3"
+    },
+    {
+      "id": "s-wu1",
+      "kind": "syllable",
+      "label": "wū",
+      "pinyin": "wū",
+      "audio": "/audio/syllables/wu1.mp3"
+    },
+    {
+      "id": "s-wu2",
+      "kind": "syllable",
+      "label": "wú",
+      "pinyin": "wú",
+      "audio": "/audio/syllables/wu2.mp3"
+    },
+    {
+      "id": "s-wu3",
+      "kind": "syllable",
+      "label": "wǔ",
+      "pinyin": "wǔ",
+      "audio": "/audio/syllables/wu3.mp3"
+    },
+    {
+      "id": "s-wu4",
+      "kind": "syllable",
+      "label": "wù",
+      "pinyin": "wù",
+      "audio": "/audio/syllables/wu4.mp3"
+    },
+    {
+      "id": "s-qi1",
+      "kind": "syllable",
+      "label": "qī",
+      "pinyin": "qī",
+      "audio": "/audio/syllables/qi1.mp3"
+    },
+    {
+      "id": "s-qi2",
+      "kind": "syllable",
+      "label": "qí",
+      "pinyin": "qí",
+      "audio": "/audio/syllables/qi2.mp3"
+    },
+    {
+      "id": "s-qi3",
+      "kind": "syllable",
+      "label": "qǐ",
+      "pinyin": "qǐ",
+      "audio": "/audio/syllables/qi3.mp3"
+    },
+    {
+      "id": "s-qi4",
+      "kind": "syllable",
+      "label": "qì",
+      "pinyin": "qì",
+      "audio": "/audio/syllables/qi4.mp3"
+    },
+    {
+      "id": "s-xi1",
+      "kind": "syllable",
+      "label": "xī",
+      "pinyin": "xī",
+      "audio": "/audio/syllables/xi1.mp3"
+    },
+    {
+      "id": "s-xi2",
+      "kind": "syllable",
+      "label": "xí",
+      "pinyin": "xí",
+      "audio": "/audio/syllables/xi2.mp3"
+    },
+    {
+      "id": "s-xi3",
+      "kind": "syllable",
+      "label": "xǐ",
+      "pinyin": "xǐ",
+      "audio": "/audio/syllables/xi3.mp3"
+    },
+    {
+      "id": "s-xi4",
+      "kind": "syllable",
+      "label": "xì",
+      "pinyin": "xì",
+      "audio": "/audio/syllables/xi4.mp3"
+    },
+    {
+      "id": "s-tang1",
+      "kind": "syllable",
+      "label": "tāng",
+      "pinyin": "tāng",
+      "audio": "/audio/syllables/tang1.mp3"
+    },
+    {
+      "id": "s-tang2",
+      "kind": "syllable",
+      "label": "táng",
+      "pinyin": "táng",
+      "audio": "/audio/syllables/tang2.mp3"
+    },
+    {
+      "id": "s-tang3",
+      "kind": "syllable",
+      "label": "tǎng",
+      "pinyin": "tǎng",
+      "audio": "/audio/syllables/tang3.mp3"
+    },
+    {
+      "id": "s-tang4",
+      "kind": "syllable",
+      "label": "tàng",
+      "pinyin": "tàng",
+      "audio": "/audio/syllables/tang4.mp3"
+    },
+    {
+      "id": "s-tong1",
+      "kind": "syllable",
+      "label": "tōng",
+      "pinyin": "tōng",
+      "audio": "/audio/syllables/tong1.mp3"
+    },
+    {
+      "id": "s-tong2",
+      "kind": "syllable",
+      "label": "tóng",
+      "pinyin": "tóng",
+      "audio": "/audio/syllables/tong2.mp3"
+    },
+    {
+      "id": "s-tong3",
+      "kind": "syllable",
+      "label": "tǒng",
+      "pinyin": "tǒng",
+      "audio": "/audio/syllables/tong3.mp3"
+    },
+    {
+      "id": "s-tong4",
+      "kind": "syllable",
+      "label": "tòng",
+      "pinyin": "tòng",
+      "audio": "/audio/syllables/tong4.mp3"
+    },
+    {
+      "id": "s-tian1",
+      "kind": "syllable",
+      "label": "tiān",
+      "pinyin": "tiān",
+      "audio": "/audio/syllables/tian1.mp3"
+    },
+    {
+      "id": "s-tian2",
+      "kind": "syllable",
+      "label": "tián",
+      "pinyin": "tián",
+      "audio": "/audio/syllables/tian2.mp3"
+    },
+    {
+      "id": "s-tian3",
+      "kind": "syllable",
+      "label": "tiǎn",
+      "pinyin": "tiǎn",
+      "audio": "/audio/syllables/tian3.mp3"
+    },
+    {
+      "id": "s-tian4",
+      "kind": "syllable",
+      "label": "tiàn",
+      "pinyin": "tiàn",
+      "audio": "/audio/syllables/tian4.mp3"
+    },
+    {
+      "id": "s-zhi1",
+      "kind": "syllable",
+      "label": "zhī",
+      "pinyin": "zhī",
+      "audio": "/audio/syllables/zhi1.mp3"
+    },
+    {
+      "id": "s-ji1",
+      "kind": "syllable",
+      "label": "jī",
+      "pinyin": "jī",
+      "audio": "/audio/syllables/ji1.mp3"
+    },
+    {
+      "id": "s-zi1",
+      "kind": "syllable",
+      "label": "zī",
+      "pinyin": "zī",
+      "audio": "/audio/syllables/zi1.mp3"
+    },
+    {
+      "id": "s-chi1",
+      "kind": "syllable",
+      "label": "chī",
+      "pinyin": "chī",
+      "audio": "/audio/syllables/chi1.mp3"
+    },
+    {
+      "id": "s-ci1",
+      "kind": "syllable",
+      "label": "cī",
+      "pinyin": "cī",
+      "audio": "/audio/syllables/ci1.mp3"
+    },
+    {
+      "id": "s-si1",
+      "kind": "syllable",
+      "label": "sī",
+      "pinyin": "sī",
+      "audio": "/audio/syllables/si1.mp3"
+    },
+    {
+      "id": "s-zhu1",
+      "kind": "syllable",
+      "label": "zhū",
+      "pinyin": "zhū",
+      "audio": "/audio/syllables/zhu1.mp3"
+    },
+    {
+      "id": "s-ju1",
+      "kind": "syllable",
+      "label": "jū",
+      "pinyin": "jū",
+      "audio": "/audio/syllables/ju1.mp3"
+    },
+    {
+      "id": "s-zu1",
+      "kind": "syllable",
+      "label": "zū",
+      "pinyin": "zū",
+      "audio": "/audio/syllables/zu1.mp3"
+    },
+    {
+      "id": "s-chu1",
+      "kind": "syllable",
+      "label": "chū",
+      "pinyin": "chū",
+      "audio": "/audio/syllables/chu1.mp3"
+    },
+    {
+      "id": "s-qu1",
+      "kind": "syllable",
+      "label": "qū",
+      "pinyin": "qū",
+      "audio": "/audio/syllables/qu1.mp3"
+    },
+    {
+      "id": "s-cu1",
+      "kind": "syllable",
+      "label": "cū",
+      "pinyin": "cū",
+      "audio": "/audio/syllables/cu1.mp3"
+    },
+    {
+      "id": "s-shu1",
+      "kind": "syllable",
+      "label": "shū",
+      "pinyin": "shū",
+      "audio": "/audio/syllables/shu1.mp3"
+    },
+    {
+      "id": "s-xu1",
+      "kind": "syllable",
+      "label": "xū",
+      "pinyin": "xū",
+      "audio": "/audio/syllables/xu1.mp3"
+    },
+    {
+      "id": "s-su1",
+      "kind": "syllable",
+      "label": "sū",
+      "pinyin": "sū",
+      "audio": "/audio/syllables/su1.mp3"
+    },
+    {
+      "id": "s-zao3",
+      "kind": "syllable",
+      "label": "zǎo",
+      "pinyin": "zǎo",
+      "audio": "/audio/syllables/zao3.mp3"
+    },
+    {
+      "id": "s-zhao3",
+      "kind": "syllable",
+      "label": "zhǎo",
+      "pinyin": "zhǎo",
+      "audio": "/audio/syllables/zhao3.mp3"
+    },
+    {
+      "id": "s-cao3",
+      "kind": "syllable",
+      "label": "cǎo",
+      "pinyin": "cǎo",
+      "audio": "/audio/syllables/cao3.mp3"
+    },
+    {
+      "id": "s-chao3",
+      "kind": "syllable",
+      "label": "chǎo",
+      "pinyin": "chǎo",
+      "audio": "/audio/syllables/chao3.mp3"
+    },
+    {
+      "id": "s-ci2",
+      "kind": "syllable",
+      "label": "cí",
+      "pinyin": "cí",
+      "audio": "/audio/syllables/ci2.mp3"
+    },
+    {
+      "id": "s-chi2",
+      "kind": "syllable",
+      "label": "chí",
+      "pinyin": "chí",
+      "audio": "/audio/syllables/chi2.mp3"
+    },
+    {
+      "id": "s-si4",
+      "kind": "syllable",
+      "label": "sì",
+      "pinyin": "sì",
+      "audio": "/audio/syllables/si4.mp3"
+    },
+    {
+      "id": "s-san1",
+      "kind": "syllable",
+      "label": "sān",
+      "pinyin": "sān",
+      "audio": "/audio/syllables/san1.mp3"
+    },
+    {
+      "id": "s-shan1",
+      "kind": "syllable",
+      "label": "shān",
+      "pinyin": "shān",
+      "audio": "/audio/syllables/shan1.mp3"
+    },
+    {
+      "id": "s-sang1",
+      "kind": "syllable",
+      "label": "sāng",
+      "pinyin": "sāng",
+      "audio": "/audio/syllables/sang1.mp3"
+    },
+    {
+      "id": "s-shang1",
+      "kind": "syllable",
+      "label": "shāng",
+      "pinyin": "shāng",
+      "audio": "/audio/syllables/shang1.mp3"
+    },
+    {
+      "id": "s-su4",
+      "kind": "syllable",
+      "label": "sù",
+      "pinyin": "sù",
+      "audio": "/audio/syllables/su4.mp3"
+    },
+    {
+      "id": "s-shu4",
+      "kind": "syllable",
+      "label": "shù",
+      "pinyin": "shù",
+      "audio": "/audio/syllables/shu4.mp3"
+    },
+    {
+      "id": "s-xu4",
+      "kind": "syllable",
+      "label": "xù",
+      "pinyin": "xù",
+      "audio": "/audio/syllables/xu4.mp3"
+    },
+    {
+      "id": "s-ni3",
+      "kind": "syllable",
+      "label": "nǐ",
+      "pinyin": "nǐ",
+      "audio": "/audio/syllables/ni3.mp3"
+    },
+    {
+      "id": "s-li3",
+      "kind": "syllable",
+      "label": "lǐ",
+      "pinyin": "lǐ",
+      "audio": "/audio/syllables/li3.mp3"
+    },
+    {
+      "id": "s-nv3",
+      "kind": "syllable",
+      "label": "nǚ",
+      "pinyin": "nǚ",
+      "audio": "/audio/syllables/nv3.mp3"
+    },
+    {
+      "id": "s-lv3",
+      "kind": "syllable",
+      "label": "lǚ",
+      "pinyin": "lǚ",
+      "audio": "/audio/syllables/lv3.mp3"
+    },
+    {
+      "id": "s-nan2",
+      "kind": "syllable",
+      "label": "nán",
+      "pinyin": "nán",
+      "audio": "/audio/syllables/nan2.mp3"
+    },
+    {
+      "id": "s-lan2",
+      "kind": "syllable",
+      "label": "lán",
+      "pinyin": "lán",
+      "audio": "/audio/syllables/lan2.mp3"
+    },
+    {
+      "id": "s-nang2",
+      "kind": "syllable",
+      "label": "náng",
+      "pinyin": "náng",
+      "audio": "/audio/syllables/nang2.mp3"
+    },
+    {
+      "id": "s-lang2",
+      "kind": "syllable",
+      "label": "láng",
+      "pinyin": "láng",
+      "audio": "/audio/syllables/lang2.mp3"
+    },
+    {
+      "id": "s-nao3",
+      "kind": "syllable",
+      "label": "nǎo",
+      "pinyin": "nǎo",
+      "audio": "/audio/syllables/nao3.mp3"
+    },
+    {
+      "id": "s-lao3",
+      "kind": "syllable",
+      "label": "lǎo",
+      "pinyin": "lǎo",
+      "audio": "/audio/syllables/lao3.mp3"
+    },
+    {
+      "id": "s-niao3",
+      "kind": "syllable",
+      "label": "niǎo",
+      "pinyin": "niǎo",
+      "audio": "/audio/syllables/niao3.mp3"
+    },
+    {
+      "id": "s-liao3",
+      "kind": "syllable",
+      "label": "liǎo",
+      "pinyin": "liǎo",
+      "audio": "/audio/syllables/liao3.mp3"
+    },
+    {
+      "id": "s-nian2",
+      "kind": "syllable",
+      "label": "nián",
+      "pinyin": "nián",
+      "audio": "/audio/syllables/nian2.mp3"
+    },
+    {
+      "id": "s-lian2",
+      "kind": "syllable",
+      "label": "lián",
+      "pinyin": "lián",
+      "audio": "/audio/syllables/lian2.mp3"
+    },
+    {
+      "id": "s-niang2",
+      "kind": "syllable",
+      "label": "niáng",
+      "pinyin": "niáng",
+      "audio": "/audio/syllables/niang2.mp3"
+    },
+    {
+      "id": "s-liang2",
+      "kind": "syllable",
+      "label": "liáng",
+      "pinyin": "liáng",
+      "audio": "/audio/syllables/liang2.mp3"
+    },
+    {
+      "id": "s-nu3",
+      "kind": "syllable",
+      "label": "nǔ",
+      "pinyin": "nǔ",
+      "audio": "/audio/syllables/nu3.mp3"
+    },
+    {
+      "id": "s-lu3",
+      "kind": "syllable",
+      "label": "lǔ",
+      "pinyin": "lǔ",
+      "audio": "/audio/syllables/lu3.mp3"
+    },
+    {
+      "id": "s-pa4",
+      "kind": "syllable",
+      "label": "pà",
+      "pinyin": "pà",
+      "audio": "/audio/syllables/pa4.mp3"
+    },
+    {
+      "id": "s-fa4",
+      "kind": "syllable",
+      "label": "fà",
+      "pinyin": "fà",
+      "audio": "/audio/syllables/fa4.mp3"
+    },
+    {
+      "id": "s-da4",
+      "kind": "syllable",
+      "label": "dà",
+      "pinyin": "dà",
+      "audio": "/audio/syllables/da4.mp3"
+    },
+    {
+      "id": "s-ta4",
+      "kind": "syllable",
+      "label": "tà",
+      "pinyin": "tà",
+      "audio": "/audio/syllables/ta4.mp3"
+    },
+    {
+      "id": "s-na4",
+      "kind": "syllable",
+      "label": "nà",
+      "pinyin": "nà",
+      "audio": "/audio/syllables/na4.mp3"
+    },
+    {
+      "id": "s-la4",
+      "kind": "syllable",
+      "label": "là",
+      "pinyin": "là",
+      "audio": "/audio/syllables/la4.mp3"
+    },
+    {
+      "id": "s-ge1",
+      "kind": "syllable",
+      "label": "gē",
+      "pinyin": "gē",
+      "audio": "/audio/syllables/ge1.mp3"
+    },
+    {
+      "id": "s-ke1",
+      "kind": "syllable",
+      "label": "kē",
+      "pinyin": "kē",
+      "audio": "/audio/syllables/ke1.mp3"
+    },
+    {
+      "id": "s-he1",
+      "kind": "syllable",
+      "label": "hē",
+      "pinyin": "hē",
+      "audio": "/audio/syllables/he1.mp3"
+    },
+    {
+      "id": "s-ban1",
+      "kind": "syllable",
+      "label": "bān",
+      "pinyin": "bān",
+      "audio": "/audio/syllables/ban1.mp3"
+    },
+    {
+      "id": "s-bang1",
+      "kind": "syllable",
+      "label": "bāng",
+      "pinyin": "bāng",
+      "audio": "/audio/syllables/bang1.mp3"
+    },
+    {
+      "id": "s-ben1",
+      "kind": "syllable",
+      "label": "bēn",
+      "pinyin": "bēn",
+      "audio": "/audio/syllables/ben1.mp3"
+    },
+    {
+      "id": "s-beng1",
+      "kind": "syllable",
+      "label": "bēng",
+      "pinyin": "bēng",
+      "audio": "/audio/syllables/beng1.mp3"
+    },
+    {
+      "id": "s-fan4",
+      "kind": "syllable",
+      "label": "fàn",
+      "pinyin": "fàn",
+      "audio": "/audio/syllables/fan4.mp3"
+    },
+    {
+      "id": "s-fang4",
+      "kind": "syllable",
+      "label": "fàng",
+      "pinyin": "fàng",
+      "audio": "/audio/syllables/fang4.mp3"
+    },
+    {
+      "id": "s-fen4",
+      "kind": "syllable",
+      "label": "fèn",
+      "pinyin": "fèn",
+      "audio": "/audio/syllables/fen4.mp3"
+    },
+    {
+      "id": "s-feng4",
+      "kind": "syllable",
+      "label": "fèng",
+      "pinyin": "fèng",
+      "audio": "/audio/syllables/feng4.mp3"
+    },
+    {
+      "id": "s-zhan4",
+      "kind": "syllable",
+      "label": "zhàn",
+      "pinyin": "zhàn",
+      "audio": "/audio/syllables/zhan4.mp3"
+    },
+    {
+      "id": "s-zhang4",
+      "kind": "syllable",
+      "label": "zhàng",
+      "pinyin": "zhàng",
+      "audio": "/audio/syllables/zhang4.mp3"
+    },
+    {
+      "id": "s-zhen4",
+      "kind": "syllable",
+      "label": "zhèn",
+      "pinyin": "zhèn",
+      "audio": "/audio/syllables/zhen4.mp3"
+    },
+    {
+      "id": "s-zheng4",
+      "kind": "syllable",
+      "label": "zhèng",
+      "pinyin": "zhèng",
+      "audio": "/audio/syllables/zheng4.mp3"
+    },
+    {
+      "id": "s-men2",
+      "kind": "syllable",
+      "label": "mén",
+      "pinyin": "mén",
+      "audio": "/audio/syllables/men2.mp3"
+    },
+    {
+      "id": "s-meng2",
+      "kind": "syllable",
+      "label": "méng",
+      "pinyin": "méng",
+      "audio": "/audio/syllables/meng2.mp3"
+    },
+    {
+      "id": "s-man2",
+      "kind": "syllable",
+      "label": "mán",
+      "pinyin": "mán",
+      "audio": "/audio/syllables/man2.mp3"
+    },
+    {
+      "id": "s-mang2",
+      "kind": "syllable",
+      "label": "máng",
+      "pinyin": "máng",
+      "audio": "/audio/syllables/mang2.mp3"
+    },
+    {
+      "id": "s-fen1",
+      "kind": "syllable",
+      "label": "fēn",
+      "pinyin": "fēn",
+      "audio": "/audio/syllables/fen1.mp3"
+    },
+    {
+      "id": "s-feng1",
+      "kind": "syllable",
+      "label": "fēng",
+      "pinyin": "fēng",
+      "audio": "/audio/syllables/feng1.mp3"
+    },
+    {
+      "id": "s-fan1",
+      "kind": "syllable",
+      "label": "fān",
+      "pinyin": "fān",
+      "audio": "/audio/syllables/fan1.mp3"
+    },
+    {
+      "id": "s-fang1",
+      "kind": "syllable",
+      "label": "fāng",
+      "pinyin": "fāng",
+      "audio": "/audio/syllables/fang1.mp3"
+    },
+    {
+      "id": "s-xin1",
+      "kind": "syllable",
+      "label": "xīn",
+      "pinyin": "xīn",
+      "audio": "/audio/syllables/xin1.mp3"
+    },
+    {
+      "id": "s-xing1",
+      "kind": "syllable",
+      "label": "xīng",
+      "pinyin": "xīng",
+      "audio": "/audio/syllables/xing1.mp3"
+    },
+    {
+      "id": "s-xun1",
+      "kind": "syllable",
+      "label": "xūn",
+      "pinyin": "xūn",
+      "audio": "/audio/syllables/xun1.mp3"
+    },
+    {
+      "id": "s-jin1",
+      "kind": "syllable",
+      "label": "jīn",
+      "pinyin": "jīn",
+      "audio": "/audio/syllables/jin1.mp3"
+    },
+    {
+      "id": "s-jing1",
+      "kind": "syllable",
+      "label": "jīng",
+      "pinyin": "jīng",
+      "audio": "/audio/syllables/jing1.mp3"
+    },
+    {
+      "id": "s-jun1",
+      "kind": "syllable",
+      "label": "jūn",
+      "pinyin": "jūn",
+      "audio": "/audio/syllables/jun1.mp3"
+    },
+    {
+      "id": "s-qin3",
+      "kind": "syllable",
+      "label": "qǐn",
+      "pinyin": "qǐn",
+      "audio": "/audio/syllables/qin3.mp3"
+    },
+    {
+      "id": "s-qing3",
+      "kind": "syllable",
+      "label": "qǐng",
+      "pinyin": "qǐng",
+      "audio": "/audio/syllables/qing3.mp3"
+    },
+    {
+      "id": "s-qian3",
+      "kind": "syllable",
+      "label": "qiǎn",
+      "pinyin": "qiǎn",
+      "audio": "/audio/syllables/qian3.mp3"
+    },
+    {
+      "id": "s-lu4",
+      "kind": "syllable",
+      "label": "lù",
+      "pinyin": "lù",
+      "audio": "/audio/syllables/lu4.mp3"
+    },
+    {
+      "id": "s-lv4",
+      "kind": "syllable",
+      "label": "lǜ",
+      "pinyin": "lǜ",
+      "audio": "/audio/syllables/lv4.mp3"
+    },
+    {
+      "id": "s-li4",
+      "kind": "syllable",
+      "label": "lì",
+      "pinyin": "lì",
+      "audio": "/audio/syllables/li4.mp3"
+    },
+    {
+      "id": "s-xian1",
+      "kind": "syllable",
+      "label": "xiān",
+      "pinyin": "xiān",
+      "audio": "/audio/syllables/xian1.mp3"
+    },
+    {
+      "id": "s-xiang1",
+      "kind": "syllable",
+      "label": "xiāng",
+      "pinyin": "xiāng",
+      "audio": "/audio/syllables/xiang1.mp3"
+    },
+    {
+      "id": "s-xuan1",
+      "kind": "syllable",
+      "label": "xuān",
+      "pinyin": "xuān",
+      "audio": "/audio/syllables/xuan1.mp3"
+    },
+    {
+      "id": "s-jian4",
+      "kind": "syllable",
+      "label": "jiàn",
+      "pinyin": "jiàn",
+      "audio": "/audio/syllables/jian4.mp3"
+    },
+    {
+      "id": "s-jiang4",
+      "kind": "syllable",
+      "label": "jiàng",
+      "pinyin": "jiàng",
+      "audio": "/audio/syllables/jiang4.mp3"
+    },
+    {
+      "id": "s-juan4",
+      "kind": "syllable",
+      "label": "juàn",
+      "pinyin": "juàn",
+      "audio": "/audio/syllables/juan4.mp3"
+    },
+    {
+      "id": "s-chuan2",
+      "kind": "syllable",
+      "label": "chuán",
+      "pinyin": "chuán",
+      "audio": "/audio/syllables/chuan2.mp3"
+    },
+    {
+      "id": "s-chuang2",
+      "kind": "syllable",
+      "label": "chuáng",
+      "pinyin": "chuáng",
+      "audio": "/audio/syllables/chuang2.mp3"
+    },
+    {
+      "id": "s-chun2",
+      "kind": "syllable",
+      "label": "chún",
+      "pinyin": "chún",
+      "audio": "/audio/syllables/chun2.mp3"
+    },
+    {
+      "id": "s-xie4",
+      "kind": "syllable",
+      "label": "xiè",
+      "pinyin": "xiè",
+      "audio": "/audio/syllables/xie4.mp3"
+    },
+    {
+      "id": "s-xue4",
+      "kind": "syllable",
+      "label": "xuè",
+      "pinyin": "xuè",
+      "audio": "/audio/syllables/xue4.mp3"
+    },
+    {
+      "id": "s-xia4",
+      "kind": "syllable",
+      "label": "xià",
+      "pinyin": "xià",
+      "audio": "/audio/syllables/xia4.mp3"
+    },
+    {
+      "id": "s-qian2",
+      "kind": "syllable",
+      "label": "qián",
+      "pinyin": "qián",
+      "audio": "/audio/syllables/qian2.mp3"
+    },
+    {
+      "id": "s-quan2",
+      "kind": "syllable",
+      "label": "quán",
+      "pinyin": "quán",
+      "audio": "/audio/syllables/quan2.mp3"
+    },
+    {
+      "id": "s-qiang2",
+      "kind": "syllable",
+      "label": "qiáng",
+      "pinyin": "qiáng",
+      "audio": "/audio/syllables/qiang2.mp3"
+    },
+    {
+      "id": "s-zhi4",
+      "kind": "syllable",
+      "label": "zhì",
+      "pinyin": "zhì",
+      "audio": "/audio/syllables/zhi4.mp3"
+    },
+    {
+      "id": "s-chi4",
+      "kind": "syllable",
+      "label": "chì",
+      "pinyin": "chì",
+      "audio": "/audio/syllables/chi4.mp3"
+    },
+    {
+      "id": "s-ri4",
+      "kind": "syllable",
+      "label": "rì",
+      "pinyin": "rì",
+      "audio": "/audio/syllables/ri4.mp3"
+    },
+    {
+      "id": "s-ji4",
+      "kind": "syllable",
+      "label": "jì",
+      "pinyin": "jì",
+      "audio": "/audio/syllables/ji4.mp3"
+    },
+    {
+      "id": "s-zi4",
+      "kind": "syllable",
+      "label": "zì",
+      "pinyin": "zì",
+      "audio": "/audio/syllables/zi4.mp3"
+    },
+    {
+      "id": "s-ci4",
+      "kind": "syllable",
+      "label": "cì",
+      "pinyin": "cì",
+      "audio": "/audio/syllables/ci4.mp3"
+    },
+    {
+      "id": "s-an1",
+      "kind": "syllable",
+      "label": "ān",
+      "pinyin": "ān",
+      "audio": "/audio/syllables/an1.mp3"
+    },
+    {
+      "id": "s-ang1",
+      "kind": "syllable",
+      "label": "āng",
+      "pinyin": "āng",
+      "audio": "/audio/syllables/ang1.mp3"
+    },
+    {
+      "id": "s-en1",
+      "kind": "syllable",
+      "label": "ēn",
+      "pinyin": "ēn",
+      "audio": "/audio/syllables/en1.mp3"
+    },
+    {
+      "id": "s-eng1",
+      "kind": "syllable",
+      "label": "ēng",
+      "pinyin": "ēng",
+      "audio": "/audio/syllables/eng1.mp3"
+    }
+  ]
+}

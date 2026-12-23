@@ -1,0 +1,97 @@
+{
+  "title": "Cài đặt",
+  "groups": {
+    "language": "Ngôn ngữ",
+    "study": "Học tập",
+    "data": "Dữ liệu của bạn"
+  },
+  "gloss": {
+    "label": "Hiển thị nghĩa bằng",
+    "en": "Tiếng Anh",
+    "vi": "Tiếng Việt",
+    "both": "Cả hai"
+  },
+  "uiLanguage": {
+    "label": "Ngôn ngữ ứng dụng"
+  },
+  "dailyNewWords": {
+    "label": "Số từ mới mỗi ngày",
+    "help": "Bạn vẫn có thể chọn học thêm.",
+    "fewer": "Giảm số từ mới mỗi ngày",
+    "more": "Tăng số từ mới mỗi ngày"
+  },
+  "sessionSize": {
+    "label": "Số từ mỗi lượt ôn",
+    "help": "Khi có nhiều từ cần ôn, chúng được chia thành từng lượt với số từ này.",
+    "fewer": "Giảm số từ mỗi lượt ôn",
+    "more": "Tăng số từ mỗi lượt ôn"
+  },
+  "showPinyin": {
+    "label": "Hiện pinyin",
+    "help": "Khi tắt, chạm để hiện."
+  },
+  "audioRate": {
+    "label": "Tốc độ âm thanh",
+    "rate": "{{rate}}×",
+    "sample": "Nghe thử tốc độ này",
+    "sampleName": "Phát {{word}} ở tốc độ này"
+  },
+  "saveError": {
+    "range": "{{setting}} phải từ {{min}} đến {{max}}. Lựa chọn trước đó vẫn được giữ.",
+    "glossEmpty": "Hãy chọn ít nhất một ngôn ngữ để hiển thị nghĩa. Lựa chọn trước đó vẫn được giữ.",
+    "generic": "Không lưu được thay đổi này trên thiết bị. Lựa chọn trước đó vẫn được giữ.",
+    "storage": "Trình duyệt này hiện không cho lưu cài đặt, nên các thay đổi sẽ không được ghi nhớ."
+  },
+  "data": {
+    "intro": "Mọi thứ chỉ lưu trên thiết bị này. Thỉnh thoảng hãy lưu ra tệp để có thể khôi phục trên thiết bị khác.",
+    "export": "Lưu tiến độ ra tệp",
+    "exporting": "Đang lưu…",
+    "import": "Khôi phục từ tệp",
+    "importing": "Đang khôi phục…",
+    "lastSaved": "Lần lưu gần nhất: {{when}}",
+    "neverSaved": "Chưa lưu ra tệp lần nào.",
+    "nudge": "Bạn đã có tiến độ đáng giữ lại. Hãy lưu ra tệp để không bị mất khi xóa dữ liệu trình duyệt hoặc đổi điện thoại.",
+    "savedToast": "Đã lưu {{file}}",
+    "exportFailed": "Không tạo được tệp. Tiến độ của bạn vẫn an toàn trên thiết bị này; hãy thử lại.",
+    "offlineReady": "Sẵn sàng dùng khi không có mạng",
+    "offlinePreparing": "Đang chuẩn bị để dùng khi không có mạng…",
+    "offlineUnavailable": "Trình duyệt này không thể lưu ứng dụng để dùng khi không có mạng."
+  },
+  "restore": {
+    "confirmTitle": "Thay thế tiến độ của bạn?",
+    "confirmBody": "Khôi phục tệp này sẽ thay thế mọi thứ trên thiết bị này: {{progress}} và phần cài đặt. Hãy lưu tiến độ hiện tại trước nếu bạn có thể muốn lấy lại.",
+    "progressWords_other": "{{count}} từ đã học",
+    "progressStreak_other": "chuỗi {{count}} ngày",
+    "progressSome": "các bài học và lượt ôn của bạn",
+    "fileFrom": "Tệp được lưu vào {{date}}.",
+    "replace": "Thay thế tiến độ",
+    "restored": "Đã khôi phục. Tiến độ của bạn từ {{date}} đã trở lại.",
+    "restoredDropped_other": "Đã khôi phục. Bỏ qua {{count}} mục từ phiên bản cũ.",
+    "errorTitle": "Không thể khôi phục tệp này",
+    "unchanged": "Tiến độ của bạn không thay đổi.",
+    "ok": "OK",
+    "errors": {
+      "not-json": "Đây không phải tệp sao lưu, hoặc tệp đã bị hỏng — ví dụ bị cắt ngang khi sao chép.",
+      "wrong-format": "Tệp đọc được, nhưng không phải tệp sao lưu EChineseZ.",
+      "future-version": "Tệp được tạo bởi phiên bản EChineseZ mới hơn. Hãy tải lại ứng dụng khi có mạng để cập nhật rồi thử lại.",
+      "invalid-record": "Tệp có vẻ là bản sao lưu EChineseZ, nhưng một phần đã bị hỏng nên không phần nào được dùng.",
+      "write-failed": "Tệp không có lỗi, nhưng thiết bị không lưu được — bộ nhớ có thể đã đầy hoặc bị chặn. Không có gì bị thay thế.",
+      "too-large": "Tệp quá lớn để là bản sao lưu EChineseZ.",
+      "read-failed": "Không mở được tệp. Hãy thử chọn lại.",
+      "storage": "Trình duyệt này hiện không cho EChineseZ lưu dữ liệu, nên không thể khôi phục ở đây."
+    }
+  },
+  "credits": "Nguồn dữ liệu và giấy phép",
+  "update": {
+    "ready": "Đã có phiên bản EChineseZ mới.",
+    "reload": "Tải lại"
+  },
+  "studyTime": {
+    "label": "Thời gian học mỗi ngày",
+    "option": "{{count}} phút",
+    "help": "Trang Hôm nay dựa vào đây để biết lúc nào phần ôn tập còn chỗ cho một bài mới. Bạn luôn có thể học thêm.",
+    "m15": "15 phút: ôn tập trước, học bài mới khi còn thời gian. Học xong HSK 1 mất khoảng 6–7 tuần; lâu hơn nếu bạn trả lời chậm.",
+    "m20": "20 phút: học bài mới hầu hết các ngày. Học xong HSK 1 mất khoảng 4 tuần; khoảng 7 tuần nếu bạn trả lời chậm.",
+    "m30": "30 phút: học bài mới mỗi ngày. Học xong HSK 1 mất khoảng 4 tuần."
+  }
+}

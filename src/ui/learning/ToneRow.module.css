@@ -1,0 +1,91 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.row {
+  /* Shape, syllable, then the text; with very large text the text wraps under the first two
+     instead of being squeezed into a sliver (design.md §9: 200 % without loss). */
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  width: 100%;
+  min-height: 84px;
+  padding: var(--space-3);
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  border: var(--border-w) solid var(--c-rule);
+  border-radius: var(--radius-control);
+  text-align: left;
+  transition: border-color var(--dur-quick) var(--ease-standard);
+}
+
+.row:hover {
+  border-color: var(--c-rule-strong);
+}
+
+.playing,
+.playing:hover {
+  border: 2px solid var(--c-ink);
+  padding: calc(var(--space-3) - 1px);
+}
+
+.row > svg,
+.row > :first-child {
+  flex: none;
+}
+
+.py {
+  flex: 0 0 4.2rem;
+  font-family: var(--font-pinyin);
+  font-size: var(--text-3xl);
+  line-height: 1.2;
+  letter-spacing: var(--tracking-pinyin);
+}
+
+.t1 {
+  color: var(--c-tone-1);
+}
+
+.t2 {
+  color: var(--c-tone-2);
+}
+
+.t3 {
+  color: var(--c-tone-3);
+}
+
+.t4 {
+  color: var(--c-tone-4);
+}
+
+.t5 {
+  color: var(--c-tone-5);
+}
+
+.text {
+  display: flex;
+  flex: 1 1 9rem;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.name {
+  font-size: var(--text-md);
+}
+
+.desc {
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  color: var(--c-ink-2);
+}
+
+.ex {
+  margin-top: 2px;
+  font-family: var(--font-gloss);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}

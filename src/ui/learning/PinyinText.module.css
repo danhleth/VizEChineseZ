@@ -1,0 +1,95 @@
+.py {
+  font-family: var(--font-pinyin);
+  letter-spacing: var(--tracking-pinyin);
+  line-height: var(--leading-pinyin);
+  font-weight: var(--weight-regular);
+}
+
+/* A syllable never breaks. Between syllables a word may break (<wbr>), but only when it can't
+   fit on the line at all — large text on a narrow screen (design.md §9: 200 % without loss). */
+.word > span {
+  white-space: nowrap;
+}
+
+.sentence {
+  color: var(--c-ink-2);
+}
+
+.size-md {
+  font-size: var(--text-md);
+}
+
+.size-lg {
+  font-size: var(--text-lg);
+}
+
+.size-xl {
+  font-size: var(--text-xl);
+}
+
+.size-2xl {
+  font-size: var(--text-2xl);
+}
+
+.size-3xl {
+  font-size: var(--text-3xl);
+  line-height: 1.2;
+}
+
+.t1 {
+  color: var(--c-tone-1);
+}
+
+.t2 {
+  color: var(--c-tone-2);
+}
+
+.t3 {
+  color: var(--c-tone-3);
+}
+
+.t4 {
+  color: var(--c-tone-4);
+}
+
+.t5 {
+  color: var(--c-tone-5);
+}
+
+/* On a state surface (correct / wrong option, feedback), pinyin takes the state's text colour. */
+:global([data-on-state]) .t1,
+:global([data-on-state]) .t2,
+:global([data-on-state]) .t3,
+:global([data-on-state]) .t4,
+:global([data-on-state]) .t5 {
+  color: inherit;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.reveal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target-min);
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--c-ink);
+  font-family: var(--font-ui);
+  line-height: var(--leading-pinyin);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The button keeps the pinyin line's height but uses UI text size. */
+.reveal > span {
+  font-size: var(--text-md);
+}

@@ -1,0 +1,114 @@
+.gloss {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.line {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  min-width: 0;
+  font-family: var(--font-gloss);
+  font-size: var(--text-xl);
+  line-height: var(--leading-body);
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+
+.text {
+  min-width: 0;
+}
+
+.tag {
+  flex: none;
+  position: relative;
+  top: -1px;
+  min-width: 1.6em;
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  line-height: var(--leading-tight);
+  color: var(--c-ink-3);
+}
+
+.card .line {
+  font-size: var(--text-xl);
+}
+
+.list .line,
+.example .line {
+  font-size: var(--text-lg);
+}
+
+.example {
+  gap: var(--space-1);
+}
+
+.option {
+  gap: 0;
+}
+
+.option .line {
+  font-size: var(--text-lg);
+  line-height: 1.4;
+}
+
+.row {
+  gap: 0;
+}
+
+.row .line {
+  font-size: var(--text-md);
+  line-height: 1.4;
+}
+
+/* ≈ machine-translated marker */
+.mtWrap {
+  display: inline;
+}
+
+.mt {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 4px;
+  padding: 0;
+  vertical-align: 2px;
+  border-radius: var(--radius-pill);
+  border: var(--border-w) dashed var(--c-ink-3);
+  background: transparent;
+  color: var(--c-mt);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: var(--weight-bold);
+  line-height: 1;
+  cursor: help;
+}
+
+/* 20 px visual, 48 px hit area. */
+.mtButton {
+  position: relative;
+}
+
+.mtButton::after {
+  content: '';
+  position: absolute;
+  inset: -14px;
+}
+
+.tip {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-ui);
+  color: var(--c-ink-2);
+}

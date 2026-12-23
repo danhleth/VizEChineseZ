@@ -1,0 +1,15 @@
+/* Global stylesheet entry, imported once from src/app/main.tsx (owner: UI, T007).
+   Order matters: self-hosted fonts first (design.md §2.1), then the design tokens (copied
+   unchanged from specs/001-beginner-hsk1-app/design/tokens.css), then base element styles.
+   Component styles live next to each component as CSS modules. */
+
+/* Andika (interface + pinyin) and Charis SIL (meanings, titles), 400 + 700. Each file declares
+   latin, latin-ext, vietnamese, cyrillic and greek subsets with unicode-range, so the browser
+   downloads only the subsets a page uses. */
+@import '@fontsource/andika/400.css';
+@import '@fontsource/andika/700.css';
+@import '@fontsource/charis-sil/400.css';
+@import '@fontsource/charis-sil/700.css';
+
+@import './tokens.css';
+@import './base.css';

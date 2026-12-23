@@ -1,0 +1,62 @@
+{
+  "title": "Words",
+  "total": "{{count}} in HSK 1",
+  "search": {
+    "label": "Search words",
+    "placeholder": "Search hanzi, pinyin or meaning"
+  },
+  "filter": {
+    "label": "Filter by status",
+    "all": "All",
+    "notStarted": "Not started",
+    "learned": "Learned",
+    "learning": "Learning",
+    "wellKnown": "Well known"
+  },
+  "results": {
+    "all_one": "{{count}} word",
+    "all_other": "{{count}} words",
+    "match_one": "{{count}} word matches “{{query}}”",
+    "match_other": "{{count}} words match “{{query}}”",
+    "parts": "No single word matches “{{query}}”. HSK 1 teaches it as separate words:",
+    "none": "No words match “{{query}}”.",
+    "noneHint": "Try pinyin without tones, like xuexi, or a meaning in English or Vietnamese.",
+    "noneInFilter": "No words with this status match “{{query}}”.",
+    "showAll": "Search all words"
+  },
+  "empty": {
+    "learned": {
+      "title": "No words learned yet",
+      "body": "Finish a lesson and its words show up here."
+    },
+    "wellKnown": {
+      "title": "No well-known words yet",
+      "body": "A word becomes well known after about three weeks of good reviews."
+    },
+    "notStarted": {
+      "title": "You’ve started every word",
+      "body": "Every HSK 1 word is in your reviews now."
+    },
+    "toLessons": "Go to lessons"
+  },
+  "lessonHits": "Lessons",
+  "detail": {
+    "back": "Words",
+    "reviewTitle": "Review status",
+    "status": {
+      "learning": "You’re learning this word",
+      "wellKnown": "You know this word well"
+    },
+    "dueToday": "Due today",
+    "dueNow": "Due now",
+    "first": "First review: {{when}}",
+    "next": "Next review: {{when}}",
+    "locked": "Not yet — opens when “{{previous}}” is a week or more between reviews",
+    "taughtIn": "Taught in {{lesson}}",
+    "lessonN": "Lesson {{n}}",
+    "notLearned": "Not learned yet — it’s in {{lesson}}",
+    "openLesson": "Open {{lesson}}",
+    "today": "today",
+    "tomorrow": "tomorrow"
+  }
+}

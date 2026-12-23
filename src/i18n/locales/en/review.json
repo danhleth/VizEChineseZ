@@ -1,0 +1,51 @@
+{
+  "heading": "Review",
+  "exit": "End review (grades so far are saved)",
+  "progress": "{{current}} of {{total}}",
+  "toRepeat_one": "{{count}} to repeat",
+  "toRepeat_other": "{{count}} to repeat",
+  "playPrompt": "Play the word",
+  "playAgain": "Play again",
+  "cantListen": "Can’t listen now — skip",
+  "interval": {
+    "minute_one": "{{n}} min",
+    "minute_other": "{{n}} min",
+    "hour_one": "{{n}} hour",
+    "hour_other": "{{n}} hours",
+    "day_one": "{{n}} day",
+    "day_other": "{{n}} days",
+    "month_one": "{{n}} month",
+    "month_other": "{{n}} months",
+    "year_one": "{{n}} year",
+    "year_other": "{{n}} years"
+  },
+  "summary": {
+    "title": "Review complete",
+    "result": "{{reviewed}} reviewed, {{recalled}} recalled",
+    "skipped_one": "{{count}} skipped — it stays in your reviews.",
+    "skipped_other": "{{count}} skipped — they stay in your reviews.",
+    "next": "Next review: {{when}}",
+    "more": "Review {{count}} more",
+    "backToToday": "Back to Today"
+  },
+  "empty": {
+    "title": "Nothing to review right now",
+    "next": "Next review: {{when}}.",
+    "noCards": "Words you learn in lessons come back here when it’s time to review them.",
+    "backToToday": "Back to Today"
+  },
+  "error": {
+    "title": "This review couldn’t continue",
+    "body": "Every grade you gave is saved. Go back to Today and try again.",
+    "backToToday": "Back to Today"
+  },
+  "ambiguity": {
+    "sharedSound_one": "{{count}} course word has this sound. Recalling it counts.",
+    "sharedSound_other": "{{count}} course words have exactly this sound. Recalling any of them counts as right.",
+    "allCount": "Any of these is right:",
+    "fromLesson": "from {{lesson}}",
+    "sameMeaning_one": "Another course word is shown with the same meaning:",
+    "sameMeaning_other": "Other course words are shown with the same meaning:",
+    "taughtIn": "({{lesson}})"
+  }
+}

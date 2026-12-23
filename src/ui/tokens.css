@@ -1,0 +1,266 @@
+/* EChineseZ design tokens — "Copybook" direction.
+ * Source of truth: specs/001-beginner-hsk1-app/design/design.md
+ * Copy into the app unchanged (src/ui/tokens.css). Fonts are self-hosted via
+ * @fontsource/andika and @fontsource/charis-sil (400 + 700, subsets latin,
+ * latin-ext, vietnamese) — import their CSS before this file.
+ *
+ * Theme: follows the OS (prefers-color-scheme). [data-theme="light"|"dark"]
+ * on <html> forces one (used by the prototype and by tests).
+ * Every text/background pairing listed in design.md §3 meets WCAG 2.1 AA.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- Colour: surfaces (light, "paper") ---------- */
+  --c-paper: #E8EFEA;          /* app background: cool celadon copybook paper */
+  --c-sheet: #F9FBF8;          /* raised sheet: word card, list, dialogs */
+  --c-sunk: #DFE7E1;           /* wells: inputs, segmented tracks, empty cells */
+  --c-rule: #CBD5CD;           /* decorative hairlines, dividers */
+  --c-rule-strong: #738078;    /* control borders: 3.53 paper, 3.97 sheet, 3.27 sunk (>= 3:1) */
+  --c-grid: #B4CABC;           /* tianzige guide lines (decorative) */
+  --c-grid-strong: #8DAD99;    /* tianzige outer frame */
+  --c-scrim: rgb(26 34 56 / 0.45);
+
+  /* ---------- Colour: ink (text and primary action) ---------- */
+  --c-ink: #1A2238;            /* body text, hanzi, primary button fill. 13.51:1 on paper */
+  --c-ink-2: #47516A;          /* secondary text. 6.77:1 on paper */
+  --c-ink-3: #5B6578;          /* tertiary text, placeholders. 5.02:1 on paper, 4.66:1 on sunk */
+  --c-on-ink: #F9FBF8;         /* text on ink fill. 15.18:1 */
+  --c-focus: #2A3FB8;          /* focus ring. 7.42:1 on paper */
+
+  /* ---------- Colour: seal (streak + lesson completion only) ---------- */
+  --c-seal: #A8361F;           /* cinnabar fill. 5.59:1 on paper */
+  --c-on-seal: #FFF7F2;        /* 6.18:1 on seal */
+  --c-seal-ink: #A8361F;       /* seal colour used as text/outline (pending streak) */
+
+  /* ---------- Colour: tones (text on paper/sheet/sunk; all >= 4.5:1) ---------- */
+  --c-tone-1: #B42318;         /* ā high level  — red      */
+  --c-tone-2: #8A4F00;         /* á rising      — ochre    */
+  --c-tone-3: #136E45;         /* ǎ dipping     — green    */
+  --c-tone-4: #2B4FC0;         /* à falling     — blue     */
+  --c-tone-5: #5B6374;         /* neutral       — slate    */
+
+  /* ---------- Colour: states (fg on its own bg >= 4.5:1; border >= 3:1 on sheet) ---------- */
+  --c-correct: #1D6A36;
+  --c-correct-bg: #DCEFE2;
+  --c-correct-border: #2F8A4C;
+  --c-wrong: #A3262E;
+  --c-wrong-bg: #F8E2E2;
+  --c-wrong-border: #C2414A;
+  --c-due: #984509;            /* persimmon */
+  --c-due-bg: #F6E5D5;
+  --c-new: #33489E;
+  --c-new-bg: #E1E6F6;
+  --c-learning: #735400;
+  --c-learning-bg: #F2EACF;
+  --c-known: var(--c-correct); /* well-known / learned uses the correct family */
+  --c-known-bg: var(--c-correct-bg);
+  --c-mt: var(--c-ink-3);      /* machine-translated marker: never a hue */
+
+  /* ---------- Hanzi Writer (pass via getComputedStyle; it takes JS options) ---------- */
+  --hw-stroke: var(--c-ink);         /* strokeColor */
+  --hw-outline: #C3CEC6;             /* outlineColor (ghost of the character) */
+  --hw-drawing: var(--c-focus);      /* drawingColor (learner's pen) */
+  --hw-highlight: var(--c-seal);     /* highlightColor (hint stroke after mistakes) */
+  --hw-radical: var(--c-tone-3);     /* radicalColor when showing the radical */
+
+  /* ---------- Shadow (light only; dark uses borders) ---------- */
+  --shadow-0: none;
+  --shadow-1: 0 1px 0 rgb(26 34 56 / 0.06), 0 10px 24px -14px rgb(26 34 56 / 0.28);
+  --shadow-2: 0 2px 0 rgb(26 34 56 / 0.05), 0 22px 48px -18px rgb(26 34 56 / 0.40);
+  --sheet-border: 1px solid var(--c-rule);
+}
+
+/* ---------- Dark: "inkstone" ---------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --c-paper: #131924;
+    --c-sheet: #1B2230;
+    --c-sunk: #0E131B;
+    --c-rule: #2B3445;
+    --c-rule-strong: #6A758C;
+    --c-grid: #2E4A3F;
+    --c-grid-strong: #43695A;
+    --c-scrim: rgb(5 8 14 / 0.62);
+    --c-ink: #E6EAF0;
+    --c-ink-2: #B2BACA;
+    --c-ink-3: #8F99AC;
+    --c-on-ink: #131924;
+    --c-focus: #8FA8FF;
+    --c-seal: #C2452D;
+    --c-seal-ink: #F07A62;
+    --c-on-seal: #FFFFFF;
+    --c-tone-1: #FF8A7A;
+    --c-tone-2: #EDB25A;
+    --c-tone-3: #62C98F;
+    --c-tone-4: #93A9FF;
+    --c-tone-5: #9EA7B7;
+    --c-correct: #7AD39E;
+    --c-correct-bg: #173020;
+    --c-correct-border: #3F9A63;
+    --c-wrong: #FF9C9C;
+    --c-wrong-bg: #3B1D22;
+    --c-wrong-border: #C85A62;
+    --c-due: #F2A86C;
+    --c-due-bg: #392617;
+    --c-new: #AEBBFF;
+    --c-new-bg: #1F2748;
+    --c-learning: #E8C66C;
+    --c-learning-bg: #33290F;
+    --hw-outline: #3A4558;
+    --shadow-1: none;
+    --shadow-2: 0 24px 60px -20px rgb(0 0 0 / 0.7);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-paper: #131924;
+  --c-sheet: #1B2230;
+  --c-sunk: #0E131B;
+  --c-rule: #2B3445;
+  --c-rule-strong: #6A758C;
+  --c-grid: #2E4A3F;
+  --c-grid-strong: #43695A;
+  --c-scrim: rgb(5 8 14 / 0.62);
+  --c-ink: #E6EAF0;
+  --c-ink-2: #B2BACA;
+  --c-ink-3: #8F99AC;
+  --c-on-ink: #131924;
+  --c-focus: #8FA8FF;
+  --c-seal: #C2452D;
+  --c-seal-ink: #F07A62;
+  --c-on-seal: #FFFFFF;
+  --c-tone-1: #FF8A7A;
+  --c-tone-2: #EDB25A;
+  --c-tone-3: #62C98F;
+  --c-tone-4: #93A9FF;
+  --c-tone-5: #9EA7B7;
+  --c-correct: #7AD39E;
+  --c-correct-bg: #173020;
+  --c-correct-border: #3F9A63;
+  --c-wrong: #FF9C9C;
+  --c-wrong-bg: #3B1D22;
+  --c-wrong-border: #C85A62;
+  --c-due: #F2A86C;
+  --c-due-bg: #392617;
+  --c-new: #AEBBFF;
+  --c-new-bg: #1F2748;
+  --c-learning: #E8C66C;
+  --c-learning-bg: #33290F;
+  --hw-outline: #3A4558;
+  --shadow-1: none;
+  --shadow-2: 0 24px 60px -20px rgb(0 0 0 / 0.7);
+}
+
+:root {
+  /* ---------- Typography: families ---------- */
+  /* Interface + pinyin. Andika: single-storey a/g as in Chinese textbook pinyin;
+     full pinyin (ǎ ǐ ǒ ǔ ǖ ǘ ǚ ǜ) and Vietnamese coverage verified. */
+  --font-ui: "Andika", "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-pinyin: var(--font-ui);
+  /* Meanings, example translations, screen titles. */
+  --font-gloss: "Charis SIL", "Noto Serif", "Times New Roman", serif;
+  /* Chinese, small and medium sizes (lists, options, sentences). System fonts only.
+     Always pair with lang="zh-Hans" so the OS picks Simplified glyph forms. */
+  --font-hanzi: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC",
+    "Source Han Sans SC", "Microsoft YaHei", "WenQuanYi Micro Hei", "Heiti SC", sans-serif;
+  /* Chinese, large display fallback when stroke data is missing (hero glyphs are
+     normally drawn from Hanzi Writer stroke data as SVG — see design.md §2.3). */
+  --font-hanzi-kai: "Kaiti SC", "STKaiti", "KaiTi", "楷体", "AR PL UKai CN", "LXGW WenKai",
+    "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+
+  /* ---------- Typography: scale (Bringhurst's classic scale, in rem @16px) ---------- */
+  --text-xs: 0.75rem;     /* 12 — nav labels, key hints, legend */
+  --text-sm: 0.875rem;    /* 14 — secondary UI, row meta, interval under grade */
+  --text-md: 1rem;        /* 16 — body UI, buttons */
+  --text-lg: 1.125rem;    /* 18 — gloss in lists, example translation */
+  --text-xl: 1.3125rem;   /* 21 — gloss on cards, section titles */
+  --text-2xl: 1.5rem;     /* 24 — pinyin on cards, screen titles */
+  --text-3xl: 2.25rem;    /* 36 — stat numbers, quiz hanzi options */
+  --text-4xl: 3rem;       /* 48 — tones view pinyin */
+  --text-5xl: 4.5rem;     /* 72 — rare: completion moment */
+
+  --weight-regular: 400;
+  --weight-bold: 700;
+
+  /* Vietnamese stacks two marks (ệ, ặ, ữ): never set Latin tighter than 1.25. */
+  --leading-tight: 1.25;  /* titles, numbers */
+  --leading-ui: 1.4;      /* buttons, rows, labels */
+  --leading-body: 1.55;   /* glosses, notes (serif) */
+  --leading-pinyin: 1.6;
+  --leading-hanzi: 1.5;   /* running Chinese text */
+
+  --tracking-ui: 0;
+  --tracking-pinyin: 0.01em;
+
+  /* Hanzi display sizes */
+  --hz-inline: 1.15em;    /* hanzi inside Latin text */
+  --hz-row: 1.875rem;     /* 30 — word list row */
+  --hz-option: 2.5rem;    /* 40 — quiz option showing hanzi */
+  --hz-cell-1: 10.5rem;   /* 168 — tianzige square, 1-char word */
+  --hz-cell-2: 8.5rem;    /* 136 — 2-char word */
+  --hz-cell-3: 6.25rem;   /* 100 — 3-char word */
+  --hz-cell-4: 4.75rem;   /* 76 — 4-char word */
+  --hz-cell-quiz: 6rem;   /* 96 — quiz / compact prompt */
+  --hz-cell-mini: 2.25rem;/* 36 — previews, Today strip */
+  --hz-glyph-ratio: 0.86; /* glyph box inside its cell */
+
+  /* ---------- Space (4px base) ---------- */
+  --space-1: 0.25rem;  /* 4 */
+  --space-2: 0.5rem;   /* 8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 — phone gutter */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 3rem;     /* 48 */
+  --space-8: 4rem;     /* 64 */
+  --gutter: var(--space-4);
+  --gutter-wide: var(--space-6);
+
+  /* ---------- Radii (hierarchy, not one radius for everything) ---------- */
+  --radius-cell: 2px;      /* tianzige squares, progress cells: crisp paper */
+  --radius-seal: 5px;      /* seal stamp */
+  --radius-control: 12px;  /* buttons, options, inputs, grade buttons */
+  --radius-sheet: 20px;    /* word card, dialogs, bottom sheets */
+  --radius-pill: 999px;    /* chips, audio button, toggles */
+
+  /* ---------- Size / touch ---------- */
+  --target-min: 48px;      /* every tappable thing */
+  --target-primary: 56px;  /* primary buttons, grade buttons, quiz options */
+  --audio-size: 56px;
+  --audio-size-sm: 44px;   /* inline in rows: hit area padded to 48 */
+  --nav-height: 64px;      /* + env(safe-area-inset-bottom) */
+  --rail-width: 96px;
+  --content-max: 40rem;    /* 640 — study flows */
+  --content-wide-max: 72rem;
+  --bp-wide: 840px;        /* side rail from here (use in media queries literally) */
+  --border-w: 1px;
+  --border-w-strong: 1.5px;
+  --focus-w: 3px;
+  --focus-offset: 2px;
+
+  /* ---------- Motion ---------- */
+  --dur-instant: 90ms;     /* press feedback */
+  --dur-quick: 160ms;      /* option state change, toggles */
+  --dur-base: 240ms;       /* reveal, sheet in */
+  --dur-slow: 360ms;       /* screen transition in flows */
+  --dur-stamp: 520ms;      /* seal stamp on lesson complete (the one orchestrated moment) */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-stamp: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --distance-sheet: 24px;  /* slide distance for sheets / cards */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-quick: 1ms;
+    --dur-base: 120ms;     /* cross-fade only; components drop transforms */
+    --dur-slow: 120ms;
+    --dur-stamp: 1ms;
+    --distance-sheet: 0px;
+    --ease-stamp: linear;
+  }
+}

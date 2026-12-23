@@ -1,0 +1,43 @@
+{
+  "title": "Chữ Hán",
+  "area": "Khu vực tập viết chữ {{char}}",
+  "watch": "Xem",
+  "write": "Viết",
+  "restart": "Làm lại",
+  "drawNote": "Cần màn hình cảm ứng, bút hoặc chuột để tập viết. Bạn vẫn có thể xem thứ tự nét, và dòng trạng thái sẽ đọc từng nét khi nét đó được vẽ.",
+  "status": {
+    "loading": "Đang tải các nét…",
+    "ready": "Bấm Xem để xem thứ tự các nét",
+    "watching": "Nét {{n}}/{{total}}",
+    "watched": "Thứ tự nét là như vậy. Giờ hãy bấm Viết và tự viết thử.",
+    "write": "Nét {{n}}/{{total}}: viết nét này vào ô",
+    "wrong": "Nét {{n}}/{{total}}: chưa đúng, thử lại nhé",
+    "backwards": "Nét {{n}}/{{total}}: đúng chỗ nhưng ngược chiều",
+    "hint": "Nét {{n}}/{{total}}: viết theo nét được tô sáng",
+    "done_zero": "Xong! Không sai lần nào.",
+    "done_other": "Xong! Sai {{count}} lần.",
+    "unavailable": "Chưa có thứ tự nét cho chữ này."
+  },
+  "mistakesSoFar_zero": "Chưa sai lần nào",
+  "mistakesSoFar_other": "Đã sai {{count}} lần",
+  "practice": {
+    "never": "Chưa tập viết lần nào",
+    "summary": "{{times}}, {{best}}",
+    "times_other": "Đã tập {{count}} lần",
+    "best_zero": "tốt nhất: không sai lần nào",
+    "best_other": "tốt nhất: sai {{count}} lần",
+    "notSaved": "Không lưu được lần tập này trên thiết bị."
+  },
+  "isRadical": "{{char}} tự nó là một bộ thủ",
+  "builtFrom": "Cấu tạo",
+  "role": {
+    "radical": "bộ thủ",
+    "meaning": "gợi nghĩa",
+    "sound": "gợi âm"
+  },
+  "hint": "Mẹo ghi nhớ:",
+  "hintTitle": "Mẹo ghi nhớ",
+  "means": "{{char}} nghĩa là:",
+  "inEnglish": "(bằng tiếng Anh)",
+  "wordsWith": "Từ có chữ {{char}}"
+}

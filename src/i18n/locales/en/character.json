@@ -1,0 +1,47 @@
+{
+  "title": "Character",
+  "area": "Writing area for {{char}}",
+  "watch": "Watch",
+  "write": "Write",
+  "restart": "Restart",
+  "drawNote": "Writing needs a touch screen, a pen or a mouse. You can still watch the stroke order, and the status line tells you each stroke as it is drawn.",
+  "status": {
+    "loading": "Loading the strokes…",
+    "ready": "Press Watch to see the stroke order",
+    "watching": "Stroke {{n}} of {{total}}",
+    "watched": "That’s the order. Now press Write and try it yourself.",
+    "write": "Stroke {{n}} of {{total}}: draw it in the square",
+    "wrong": "Stroke {{n}} of {{total}}: not quite, try again",
+    "backwards": "Stroke {{n}} of {{total}}: right place, wrong direction",
+    "hint": "Stroke {{n}} of {{total}}: follow the highlighted stroke",
+    "done_zero": "Done! No mistakes.",
+    "done_one": "Done! 1 mistake.",
+    "done_other": "Done! {{count}} mistakes.",
+    "unavailable": "Stroke order not available for this character yet."
+  },
+  "mistakesSoFar_zero": "No mistakes so far",
+  "mistakesSoFar_one": "1 mistake so far",
+  "mistakesSoFar_other": "{{count}} mistakes so far",
+  "practice": {
+    "never": "Not practised yet",
+    "summary": "{{times}}, {{best}}",
+    "times_one": "Practised once",
+    "times_other": "Practised {{count}} times",
+    "best_zero": "best: no mistakes",
+    "best_one": "best: 1 mistake",
+    "best_other": "best: {{count}} mistakes",
+    "notSaved": "This practice could not be saved on this device."
+  },
+  "isRadical": "{{char}} is a radical itself",
+  "builtFrom": "Built from",
+  "role": {
+    "radical": "radical",
+    "meaning": "meaning",
+    "sound": "sound hint"
+  },
+  "hint": "Memory hint:",
+  "hintTitle": "Memory hint",
+  "means": "{{char}} means:",
+  "inEnglish": "(in English)",
+  "wordsWith": "Words with {{char}}"
+}

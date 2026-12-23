@@ -1,0 +1,30 @@
+.st {
+  display: inline-block;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: var(--border-w-strong) solid var(--status-border, var(--c-rule-strong));
+  border-radius: var(--radius-cell);
+  background: var(--c-sheet);
+}
+
+.sm {
+  width: 14px;
+  height: 14px;
+  border-width: var(--border-w);
+}
+
+.lg {
+  width: 22px;
+  height: 22px;
+}
+
+.learning {
+  border-color: var(--status-border, var(--c-ink-2));
+  background: linear-gradient(to top right, var(--status-fill, var(--c-ink-2)) 50%, transparent 50%);
+}
+
+.known {
+  border-color: var(--status-border, var(--c-ink));
+  background: var(--status-fill, var(--c-ink));
+}

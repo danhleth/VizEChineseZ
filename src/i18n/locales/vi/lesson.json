@@ -1,0 +1,60 @@
+{
+  "lessonTitle": "Bài {{n}}: {{title}}",
+  "lessonShort": "Bài {{n}}",
+  "path": {
+    "title": "Học",
+    "foundation": "Âm tiếng Trung",
+    "hsk1": "HSK 1",
+    "completed": "Đã hoàn thành",
+    "started": "Đang học",
+    "notStarted": "Chưa bắt đầu",
+    "next": "Tiếp theo",
+    "startHere": "Bắt đầu từ đây",
+    "credits": "Nguồn dữ liệu và giấy phép"
+  },
+  "intro": {
+    "newWords_other": "{{count}} từ mới",
+    "words_other": "{{count}} từ",
+    "retake": "Bạn đã hoàn thành bài này. Học lại để luyện tập — lịch ôn tập của bạn vẫn giữ nguyên.",
+    "start": "Bắt đầu bài học",
+    "starting": "Đang bắt đầu…"
+  },
+  "exit": "Thoát bài học",
+  "wordOf": "Từ {{n}}/{{total}}",
+  "previous": "Từ trước",
+  "nextWord": "Từ tiếp theo",
+  "startQuiz": "Làm bài kiểm tra",
+  "quiz": {
+    "heading": "Kiểm tra",
+    "meaning": "Từ này nghĩa là gì?",
+    "listening": "Bạn vừa nghe từ nào?",
+    "pinyin": "Pinyin nào đúng?",
+    "character": "Từ nào có nghĩa này?",
+    "playPrompt": "Nghe từ",
+    "cantListen": "Không nghe được lúc này — bỏ qua",
+    "means": "nghĩa là",
+    "again": "Câu này sẽ được hỏi lại trước khi hết bài.",
+    "progress": "{{current}}/{{total}}",
+    "saving": "Đang lưu tiến độ…",
+    "toRepeat_other": "{{count}} câu cần làm lại"
+  },
+  "summary": {
+    "title": "Hoàn thành Bài {{n}}",
+    "titleUnnumbered": "Hoàn thành bài học",
+    "score": "Đúng ngay lần đầu {{correct}}/{{total}} câu",
+    "learned": "Các từ trong bài",
+    "comeBack": "Những từ này sẽ quay lại để ôn từ ngày mai.",
+    "already": "Những từ này đã có trong lịch ôn; lịch ôn không thay đổi.",
+    "notSaved": "Không lưu được bài học này trên thiết bị, nên các từ này sẽ không quay lại để ôn.",
+    "backToToday": "Về trang Hôm nay",
+    "nextLesson": "Bài tiếp theo"
+  },
+  "limit": {
+    "title": "Bạn đã đạt giới hạn từ mới hôm nay",
+    "body": "Hôm nay bạn đã học {{count}}/{{limit}} từ mới. Học thêm từ mới hôm nay thì ngày mai sẽ có nhiều từ cần ôn hơn — nhưng bạn vẫn có thể học tiếp nếu muốn.",
+    "continue": "Vẫn học tiếp",
+    "stop": "Hôm nay dừng ở đây",
+    "wouldExceedTitle": "Bài này vượt quá giới hạn từ mới hôm nay",
+    "wouldExceedBody_other": "Bài này có {{count}} từ mới, còn hôm nay bạn chỉ còn {{remaining}} từ trong giới hạn {{limit}} từ. Học thêm từ mới hôm nay thì ngày mai sẽ có nhiều từ cần ôn hơn — nhưng bạn vẫn có thể học tiếp nếu muốn."
+  }
+}

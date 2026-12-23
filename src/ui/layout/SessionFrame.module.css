@@ -1,0 +1,91 @@
+.flow {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--c-paper);
+  padding: var(--space-2) var(--gutter);
+  padding-top: calc(var(--space-2) + env(safe-area-inset-top));
+}
+
+.top > .inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 44px;
+}
+
+.exit {
+  margin-left: -12px;
+}
+
+.progress {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--space-2) var(--gutter) var(--space-5);
+}
+
+.foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  padding: var(--space-3) var(--gutter) calc(var(--space-4) + env(safe-area-inset-bottom));
+  background: var(--c-paper);
+  border-top: var(--border-w) solid var(--c-rule);
+}
+
+.footStatic {
+  position: static;
+}
+
+.footRow {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.footRow > :last-child {
+  flex: 1;
+}
+
+/* Phone: the feedback sheet docks at the bottom of the viewport, full bleed. */
+.feedback {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  margin: var(--space-5) calc(var(--gutter) * -1) calc(var(--space-5) * -1);
+}
+
+@media (min-width: 840px) {
+  .top {
+    padding-top: var(--space-4);
+  }
+
+  .body {
+    padding-top: var(--space-4);
+  }
+
+  .feedback {
+    position: static;
+    margin: var(--space-5) 0 0;
+  }
+}

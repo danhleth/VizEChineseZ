@@ -1,0 +1,78 @@
+{
+  "dateHeading": "Today, {{date}}",
+  "when": {
+    "today": "today, {{time}}",
+    "tomorrow": "tomorrow",
+    "tomorrowAt": "tomorrow, {{time}}",
+    "dateAt": "{{date}}, {{time}}"
+  },
+  "due": {
+    "words_one": "word to review",
+    "words_other": "words to review",
+    "start": "Start review",
+    "startSome": "Review {{count}} now",
+    "backlog": "Review in sessions of {{size}}: one now, more later.",
+    "minutes_one": "About {{count}} minute of review.",
+    "minutes_other": "About {{count}} minutes of review."
+  },
+  "reviews": {
+    "noneYet": "No reviews yet.",
+    "noneYetHint": "Words you learn come back here when it’s time to review them.",
+    "notYet": "No reviews due yet. Next reviews: {{when}}",
+    "done": "Reviews done. Next: {{when}}",
+    "doneNoNext": "Reviews done for now.",
+    "next": "Next reviews: {{when}}"
+  },
+  "next": {
+    "label": "Next lesson",
+    "newWords_one": "{{count}} new word",
+    "newWords_other": "{{count}} new words",
+    "start": "Start lesson",
+    "startNamed": "Start {{title}}",
+    "recommendedFirst": "Recommended first: {{title}}",
+    "newToday": "New words today: {{count}} of {{total}}",
+    "optionalLabel": "Next lesson · optional today",
+    "busyDay_one": "Busy review day: about {{count}} minute of reviews. This lesson can wait until tomorrow.",
+    "busyDay_other": "Busy review day: about {{count}} minutes of reviews. This lesson can wait until tomorrow.",
+    "startOptional": "Start it anyway",
+    "revisitSounds": "Revisit the sounds: {{title}}",
+    "limitReached": "You’ve reached today’s new-word limit ({{count}} of {{limit}}). New words stick better with a night’s sleep in between."
+  },
+  "first": {
+    "lead_one": "This is your first word. Start by hearing how Mandarin sounds — its tones change what a word means. Then learn {{word}} and {{count}} more word in {{lesson}}.",
+    "lead_other": "This is your first word. Start by hearing how Mandarin sounds — its tones change what a word means. Then learn {{word}} and {{count}} more words in {{lesson}}.",
+    "startSounds": "Start with sounds and tones",
+    "skipToLesson": "Or go straight to {{title}}",
+    "startLesson": "Start {{title}}",
+    "deviceOnly": "Your progress is saved on this device only.",
+    "restore": "Restore from a backup file",
+    "credits": "Where our words and sounds come from"
+  },
+  "done": {
+    "title": "Done for today",
+    "body_one": "You’ve learned {{count}} new word today.",
+    "body_other": "You’ve learned {{count}} new words today.",
+    "rest": "Your daily limit is {{limit}}. New words stick better with a night’s sleep in between.",
+    "learnAnyway": "Learn anyway"
+  },
+  "allDone": {
+    "title": "You’ve finished every HSK 1 lesson.",
+    "body": "Keep reviewing and the words stay with you. Reviews will keep coming back here.",
+    "seal": "All HSK 1 lessons complete"
+  },
+  "storage": {
+    "title": "Your progress can’t be saved in this browser",
+    "body": "This browser isn’t letting EChineseZ keep data on this device — often because of private browsing or blocked site data. You can still learn, but nothing will be remembered after you close the page. If you have a backup file, you can restore it once saving works again."
+  },
+  "toast": {
+    "lessonExit": "Lesson closed. Start it again whenever you like.",
+    "reviewExit": "Saved. Pick up from Today."
+  },
+  "busyDone": {
+    "title": "Reviews done — that was a full day",
+    "body_one": "You reviewed for about {{count}} minute today: a full day for your {{budget}} minutes of study.",
+    "body_other": "You reviewed for about {{count}} minutes today: a full day for your {{budget}} minutes of study.",
+    "tomorrow": "{{title}} is waiting for you tomorrow.",
+    "learnAnyway": "Learn it anyway"
+  }
+}

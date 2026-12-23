@@ -1,0 +1,124 @@
+{
+  "appName": "EChineseZ",
+  "nav": {
+    "label": "Điều hướng chính",
+    "today": "Hôm nay",
+    "learn": "Học",
+    "words": "Từ vựng",
+    "progress": "Tiến độ",
+    "settings": "Cài đặt"
+  },
+  "actions": {
+    "start": "Bắt đầu",
+    "continue": "Tiếp tục",
+    "next": "Tiếp theo",
+    "back": "Quay lại",
+    "done": "Xong",
+    "skip": "Bỏ qua",
+    "retry": "Thử lại",
+    "exit": "Thoát",
+    "close": "Đóng",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "save": "Lưu",
+    "show": "Hiện",
+    "hide": "Ẩn",
+    "playAudio": "Phát âm thanh"
+  },
+  "status": {
+    "loading": "Đang tải…"
+  },
+  "languages": {
+    "en": "English",
+    "vi": "Tiếng Việt"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "body": "Trang này không tồn tại hoặc đã được chuyển đi.",
+    "backToToday": "Về trang Hôm nay"
+  },
+  "error": {
+    "title": "Đã xảy ra lỗi",
+    "body": "Tiến độ học của bạn vẫn được lưu trên thiết bị này. Hãy thử tải lại trang.",
+    "reload": "Tải lại"
+  },
+  "ui": {
+    "audio": {
+      "play": "Phát {{text}}",
+      "playExample": "Phát câu ví dụ",
+      "playAgain": "Nghe lại",
+      "unavailable": "Thiết bị không phát được âm thanh",
+      "unavailableHelp": "Hãy tắt chế độ im lặng và kiểm tra âm lượng. Nếu vẫn không nghe được, hãy cài giọng đọc tiếng Trung (phổ thông) trong phần cài đặt giọng nói của thiết bị."
+    },
+    "gloss": {
+      "machineTranslated": "Dịch máy",
+      "machineTranslatedExplain": "Dịch máy — có thể chưa chính xác"
+    },
+    "pinyin": {
+      "show": "Hiện pinyin",
+      "tone": "thanh {{n}}",
+      "neutral": "thanh nhẹ"
+    },
+    "tone": {
+      "name": "Thanh {{n}}",
+      "neutral": "Thanh nhẹ"
+    },
+    "word": {
+      "example": "Ví dụ",
+      "watchAndWrite": "Xem và tập viết {{char}}",
+      "strokes_other": "{{count}} nét",
+      "noStrokeOrder": "Chưa có thứ tự nét",
+      "note": "Ghi chú"
+    },
+    "quiz": {
+      "answers": "Các đáp án",
+      "correct": "Đúng",
+      "yourAnswer": "Bạn chọn",
+      "feedbackCorrect": "Đúng rồi",
+      "feedbackWrong": "Chưa đúng"
+    },
+    "review": {
+      "question": "Bạn nhớ từ này đến mức nào?",
+      "showAnswer": "Xem đáp án",
+      "again": "Quên",
+      "hard": "Khó",
+      "good": "Nhớ",
+      "easy": "Dễ",
+      "directionRecognition": "Nhớ lại nghĩa",
+      "directionListening": "Nghe và nhớ lại",
+      "directionProduction": "Nhớ lại chữ Hán"
+    },
+    "status": {
+      "notStarted": "Chưa học",
+      "learning": "Đang học",
+      "known": "Đã thuộc",
+      "heard": "Đã nghe"
+    },
+    "streak": {
+      "days_other": "Chuỗi {{count}} ngày",
+      "studiedToday": "Hôm nay bạn đã học",
+      "keepGoing": "Học hôm nay để giữ chuỗi",
+      "welcome": "Chào mừng bạn",
+      "startStreak": "Học hôm nay để bắt đầu chuỗi ngày",
+      "startNew": "Bắt đầu chuỗi mới từ hôm nay",
+      "welcomeBack": "Chào mừng bạn quay lại"
+    },
+    "search": {
+      "label": "Tìm kiếm",
+      "clear": "Xóa tìm kiếm"
+    },
+    "stepper": {
+      "decrease": "Bớt",
+      "increase": "Thêm"
+    },
+    "progress": {
+      "count": "{{current}}/{{total}}",
+      "sheet": "{{total}} từ: {{known}} đã thuộc, {{learning}} đang học, {{notStarted}} chưa học"
+    },
+    "more": "+{{count}} từ nữa",
+    "keys": {
+      "enter": "Enter",
+      "space": "Phím cách"
+    }
+  }
+}

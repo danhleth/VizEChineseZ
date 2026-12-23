@@ -1,0 +1,110 @@
+.wrap {
+  min-width: 0;
+  /* Font-relative container query: with large text the four buttons no longer fit in a row
+     and go 2 × 2 (never 3 + 1). */
+  container: grades / inline-size;
+}
+
+.question {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+  text-align: center;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+@container grades (min-width: 18em) {
+  .grades {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.grade {
+  position: relative;
+  min-height: 64px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: var(--space-2) var(--space-1);
+  background: var(--c-sheet);
+  color: var(--c-ink);
+  border: var(--border-w-strong) solid var(--c-rule-strong);
+  border-radius: var(--radius-control);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  text-align: center;
+  /* Whole words only: "Quên", "phút" never break mid-syllable. */
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+  transition: transform var(--dur-instant) var(--ease-standard);
+}
+
+.grade:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.grade:hover:not(:disabled) {
+  border-color: var(--c-ink);
+}
+
+.label {
+  overflow-wrap: anywhere;
+}
+
+.interval {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  color: var(--c-ink-2);
+  overflow-wrap: anywhere;
+}
+
+.again {
+  border-color: var(--c-wrong-border);
+  color: var(--c-wrong);
+}
+
+.again:hover:not(:disabled) {
+  border-color: var(--c-wrong);
+}
+
+.good {
+  background: var(--c-ink);
+  color: var(--c-on-ink);
+  border-color: var(--c-ink);
+}
+
+.good .interval,
+.good .k {
+  color: var(--c-on-ink);
+}
+
+.k {
+  display: none;
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  font-size: 11px;
+  font-weight: var(--weight-regular);
+  color: var(--c-ink-3);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .k {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grade:active:not(:disabled) {
+    transform: none;
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Settings",
+  "groups": {
+    "language": "Language",
+    "study": "Study",
+    "data": "Your data"
+  },
+  "gloss": {
+    "label": "Show meanings in",
+    "en": "English",
+    "vi": "Vietnamese",
+    "both": "Both"
+  },
+  "uiLanguage": {
+    "label": "App language"
+  },
+  "dailyNewWords": {
+    "label": "New words per day",
+    "help": "You can always choose to learn more.",
+    "fewer": "Fewer new words per day",
+    "more": "More new words per day"
+  },
+  "sessionSize": {
+    "label": "Reviews per session",
+    "help": "A long backlog is split into sessions this size.",
+    "fewer": "Fewer reviews per session",
+    "more": "More reviews per session"
+  },
+  "showPinyin": {
+    "label": "Show pinyin",
+    "help": "When off, tap to reveal it."
+  },
+  "audioRate": {
+    "label": "Audio speed",
+    "rate": "{{rate}}×",
+    "sample": "Listen at this speed",
+    "sampleName": "Play {{word}} at this speed"
+  },
+  "saveError": {
+    "range": "{{setting}} must be between {{min}} and {{max}}. Your previous choice is kept.",
+    "glossEmpty": "Choose at least one language for meanings. Your previous choice is kept.",
+    "generic": "That change couldn’t be saved on this device. Your previous choice is kept.",
+    "storage": "Settings can’t be saved in this browser right now, so changes won’t be remembered."
+  },
+  "data": {
+    "intro": "Everything stays on this device. Save a file now and then so you can restore it on another device.",
+    "export": "Save progress to a file",
+    "exporting": "Saving…",
+    "import": "Restore from a file",
+    "importing": "Restoring…",
+    "lastSaved": "Last saved: {{when}}",
+    "neverSaved": "Not saved to a file yet.",
+    "nudge": "You’ve made progress worth keeping. Save it to a file, so clearing this browser or changing phones doesn’t lose it.",
+    "savedToast": "Saved {{file}}",
+    "exportFailed": "The file couldn’t be created. Your progress is still safe on this device; try again.",
+    "offlineReady": "Ready to use offline",
+    "offlinePreparing": "Preparing offline use…",
+    "offlineUnavailable": "This browser can’t keep the app for offline use."
+  },
+  "restore": {
+    "confirmTitle": "Replace your progress?",
+    "confirmBody": "Restoring this file replaces everything on this device: {{progress}}, and your settings. Save your current progress first if you might want it back.",
+    "progressWords_one": "{{count}} word learned",
+    "progressWords_other": "{{count}} words learned",
+    "progressStreak_one": "a {{count}}-day streak",
+    "progressStreak_other": "a {{count}}-day streak",
+    "progressSome": "your lessons and reviews",
+    "fileFrom": "The file was saved on {{date}}.",
+    "replace": "Replace progress",
+    "restored": "Restored. Your progress from {{date}} is back.",
+    "restoredDropped_one": "Restored. {{count}} item from an older version was skipped.",
+    "restoredDropped_other": "Restored. {{count}} items from an older version were skipped.",
+    "errorTitle": "This file can’t be restored",
+    "unchanged": "Your progress hasn’t changed.",
+    "ok": "OK",
+    "errors": {
+      "not-json": "It isn’t a backup file, or it’s damaged — for example, cut short while copying.",
+      "wrong-format": "It’s a readable file, but not an EChineseZ backup.",
+      "future-version": "It was made by a newer version of EChineseZ. Reload the app while online to update it, then try again.",
+      "invalid-record": "It looks like an EChineseZ backup, but part of it is damaged, so none of it was used.",
+      "write-failed": "The file is fine, but this device couldn’t save it — storage may be full or blocked. Nothing was replaced.",
+      "too-large": "It’s far too large to be an EChineseZ backup.",
+      "read-failed": "The file couldn’t be opened. Try choosing it again.",
+      "storage": "This browser isn’t letting EChineseZ save data right now, so nothing can be restored here."
+    }
+  },
+  "credits": "Credits and licences",
+  "update": {
+    "ready": "A new version of EChineseZ is ready.",
+    "reload": "Reload"
+  },
+  "studyTime": {
+    "label": "Daily study time",
+    "option": "{{count}} min",
+    "help": "Today uses this to decide when your reviews leave room for a new lesson. You can always learn more.",
+    "m15": "15 min: reviews first, and a new lesson when they leave room. HSK 1 takes roughly 6–7 weeks; longer if you answer slowly.",
+    "m20": "20 min: a new lesson on most days. HSK 1 takes roughly 4 weeks; about 7 if you answer slowly.",
+    "m30": "30 min: a new lesson every day. HSK 1 takes roughly 4 weeks."
+  }
+}

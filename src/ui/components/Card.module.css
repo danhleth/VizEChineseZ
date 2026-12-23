@@ -1,0 +1,38 @@
+.card {
+  min-width: 0;
+  background: var(--c-sheet);
+  border: var(--sheet-border);
+  border-radius: var(--radius-sheet);
+  box-shadow: var(--shadow-1);
+  padding: var(--space-5) var(--space-4);
+}
+
+.flat {
+  box-shadow: none;
+}
+
+.noPad {
+  padding: 0;
+}
+
+.divider {
+  height: 1px;
+  margin: var(--space-5) 0;
+  border: 0;
+  background: var(--c-rule);
+}
+
+.dashed {
+  height: 0;
+  background: none;
+  border-top: var(--border-w) dashed var(--c-rule-strong);
+}
+
+.sectionLabel {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-ui);
+  color: var(--c-ink-2);
+}

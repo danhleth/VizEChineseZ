@@ -1,0 +1,126 @@
+{
+  "appName": "EChineseZ",
+  "nav": {
+    "label": "Primary",
+    "today": "Today",
+    "learn": "Learn",
+    "words": "Words",
+    "progress": "Progress",
+    "settings": "Settings"
+  },
+  "actions": {
+    "start": "Start",
+    "continue": "Continue",
+    "next": "Next",
+    "back": "Back",
+    "done": "Done",
+    "skip": "Skip",
+    "retry": "Try again",
+    "exit": "Exit",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "show": "Show",
+    "hide": "Hide",
+    "playAudio": "Play audio"
+  },
+  "status": {
+    "loading": "Loading…"
+  },
+  "languages": {
+    "en": "English",
+    "vi": "Tiếng Việt"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page doesn’t exist or has moved.",
+    "backToToday": "Back to Today"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "Your progress is saved on this device. Try reloading the page.",
+    "reload": "Reload"
+  },
+  "ui": {
+    "audio": {
+      "play": "Play {{text}}",
+      "playExample": "Play example sentence",
+      "playAgain": "Play again",
+      "unavailable": "No audio on this device",
+      "unavailableHelp": "Turn off silent mode and check the volume. If it still doesn’t play, install a Chinese (Mandarin) voice in your device’s speech settings."
+    },
+    "gloss": {
+      "machineTranslated": "Machine-translated",
+      "machineTranslatedExplain": "Machine-translated — may be imperfect"
+    },
+    "pinyin": {
+      "show": "Show pinyin",
+      "tone": "tone {{n}}",
+      "neutral": "neutral tone"
+    },
+    "tone": {
+      "name": "Tone {{n}}",
+      "neutral": "Neutral tone"
+    },
+    "word": {
+      "example": "Example",
+      "watchAndWrite": "Watch and write {{char}}",
+      "strokes_one": "{{count}} stroke",
+      "strokes_other": "{{count}} strokes",
+      "noStrokeOrder": "Stroke order not available",
+      "note": "Note"
+    },
+    "quiz": {
+      "answers": "Answers",
+      "correct": "Correct",
+      "yourAnswer": "Your answer",
+      "feedbackCorrect": "Correct",
+      "feedbackWrong": "Not quite"
+    },
+    "review": {
+      "question": "How well did you remember?",
+      "showAnswer": "Show answer",
+      "again": "Again",
+      "hard": "Hard",
+      "good": "Good",
+      "easy": "Easy",
+      "directionRecognition": "Recall the meaning",
+      "directionListening": "Listen and recall",
+      "directionProduction": "Recall the characters"
+    },
+    "status": {
+      "notStarted": "Not started",
+      "learning": "Learning",
+      "known": "Well known",
+      "heard": "Heard"
+    },
+    "streak": {
+      "days_one": "{{count}}-day streak",
+      "days_other": "{{count}}-day streak",
+      "studiedToday": "You studied today",
+      "keepGoing": "Study today to keep it going",
+      "welcome": "Welcome",
+      "startStreak": "Study today to start a streak",
+      "startNew": "Start a new streak today",
+      "welcomeBack": "Welcome back"
+    },
+    "search": {
+      "label": "Search",
+      "clear": "Clear search"
+    },
+    "stepper": {
+      "decrease": "Fewer",
+      "increase": "More"
+    },
+    "progress": {
+      "count": "{{current}} of {{total}}",
+      "sheet": "{{total}} words: {{known}} well known, {{learning}} learning, {{notStarted}} not started"
+    },
+    "more": "+{{count}} more",
+    "keys": {
+      "enter": "Enter",
+      "space": "Space"
+    }
+  }
+}

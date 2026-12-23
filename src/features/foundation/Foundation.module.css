@@ -1,0 +1,271 @@
+/* Foundation unit and drill (design.md §6). Layout only; surfaces and controls come from the
+   design system. */
+
+/* ── Unit screen ── */
+
+.completed {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin: calc(-1 * var(--space-2)) 0 var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--c-correct);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+}
+
+.instruction {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-md);
+  line-height: var(--leading-body);
+  color: var(--c-ink);
+}
+
+.line {
+  display: block;
+  overflow-wrap: break-word;
+}
+
+.hintWrap {
+  position: sticky;
+  bottom: var(--space-2);
+}
+
+/* Hints run to two or three lines per language: keep the sticky panel from covering the grid on
+   short screens (and at large text sizes), where it scrolls with the page instead. */
+.hintWrap > * {
+  max-height: 45vh;
+  overflow-y: auto;
+}
+
+@media (max-height: 560px) {
+  .hintWrap {
+    position: static;
+  }
+
+  .hintWrap > * {
+    max-height: none;
+  }
+}
+
+.line + .line {
+  margin-top: var(--space-1);
+}
+
+.hintHead {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: 2px;
+}
+
+.hintLabel {
+  font-family: var(--font-pinyin);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+}
+
+.hintAsIn {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.actions {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.lastScore {
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  line-height: var(--leading-body);
+}
+
+.best {
+  display: block;
+  font-family: var(--font-ui, inherit);
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+/* ── Drill ── */
+
+.question {
+  display: flex;
+  flex-direction: column;
+}
+
+.prompt {
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+  margin: var(--space-4) 0 var(--space-4);
+}
+
+.listen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) 0 var(--space-5);
+}
+
+.playAgain {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.skip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.py {
+  font-family: var(--font-pinyin);
+  white-space: nowrap;
+}
+
+.compare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.compareLabel {
+  display: block;
+}
+
+.chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  gap: var(--space-2) var(--space-3);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.chipPy {
+  font-family: var(--font-pinyin);
+  font-size: var(--text-xl);
+  white-space: nowrap;
+  color: var(--c-ink);
+}
+
+.chipMark {
+  flex: none;
+}
+
+/* ── Result ── */
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  text-align: center;
+  padding: var(--space-5) 0 var(--space-6);
+}
+
+.summary > :first-child {
+  margin-bottom: var(--space-4);
+}
+
+.title {
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-tight);
+  overflow-wrap: break-word;
+}
+
+.score {
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-3xl);
+  line-height: 1.2;
+}
+
+.scoreWord {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+  color: var(--c-ink-2);
+}
+
+.meta {
+  font-size: var(--text-sm);
+  color: var(--c-ink-2);
+}
+
+.saved {
+  margin-top: var(--space-2);
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  line-height: var(--leading-body);
+  max-width: 30em;
+}
+
+.perfect {
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  color: var(--c-ink-2);
+}
+
+.misses {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.miss {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 64px;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.missText {
+  min-width: 0;
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  line-height: var(--leading-body);
+}
+
+/* Tones: the authored explanation after the rows */
+
+.about {
+  margin-top: var(--space-6);
+}
+
+.aboutTitle {
+  margin-bottom: var(--space-2);
+  font-family: var(--font-gloss);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+}
+
+.aboutText {
+  max-width: 34em;
+  font-family: var(--font-gloss);
+  font-size: var(--text-lg);
+  line-height: var(--leading-body);
+  color: var(--c-ink-2);
+}
+
+.aboutText + .aboutText {
+  margin-top: var(--space-3);
+}

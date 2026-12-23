@@ -1,0 +1,53 @@
+{
+  "contentVersion": "2026.12.22-13",
+  "contentHash": "e2b0e8d53bdec84f3746277625320ba4e1a7b221885b5f52592416c8bcca65d1",
+  "words": {
+    "total": 150,
+    "inLessons": 150,
+    "withRecordedAudio": 142,
+    "withFallbackAudioOnly": 8,
+    "fallbackWords": [
+      "北京",
+      "不客气",
+      "出租车",
+      "打电话",
+      "火车站",
+      "说话",
+      "下雨",
+      "中国"
+    ],
+    "withAtLeastOneExample": 135
+  },
+  "characters": {
+    "total": 178,
+    "withStrokeData": 178,
+    "withoutStrokeData": [],
+    "strokeDataPercent": 100
+  },
+  "examples": {
+    "total": 254,
+    "withEn": 254,
+    "withVi": 23,
+    "withBoth": 23
+  },
+  "glosses": {
+    "en": {
+      "source": 144,
+      "mt": 0,
+      "authored": 6
+    },
+    "vi": {
+      "source": 0,
+      "mt": 130,
+      "authored": 20
+    }
+  },
+  "assets": {
+    "audioFiles": 420,
+    "audioBytes": 1807124,
+    "hanziFiles": 178,
+    "hanziBytes": 369779,
+    "totalBytes": 2176903,
+    "budgetBytes": 15728640
+  }
+}

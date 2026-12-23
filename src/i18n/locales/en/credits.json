@@ -1,0 +1,25 @@
+{
+  "title": "Credits and licences",
+  "back": "Settings",
+  "intro": "EChineseZ is built on open data and open-source software that many people chose to share. Here is every source, what we use it for, and the licence it’s shared under.",
+  "sourcesLabel": "Sources",
+  "count_one": "{{count}} source",
+  "count_other": "{{count}} sources",
+  "usedFor": "Used for",
+  "licence": "Licence",
+  "attribution": "Attribution",
+  "project": "Project page",
+  "projectNone": "Written for this app; no separate project page.",
+  "modified": "Adapted: the app ships an extract or a transformation of the original.",
+  "newTab": "(opens in a new tab)",
+  "markers": {
+    "title": "What the marks in the app mean",
+    "intro": "Meanings and notes in EChineseZ come from different places, and two marks tell you which is which.",
+    "mtTitle": "Machine-translated meanings",
+    "mtBody": "A meaning with this mark comes from CVDICT, a Vietnamese dictionary translated mostly by machine and only partly checked by hand. Most are right, but some may be clumsy, too narrow, or wrong.",
+    "mtAdvice": "Treat them as a helpful hint: compare with the English meaning and the example sentence, and when something seems off, trust a teacher or a checked dictionary.",
+    "authoredTitle": "Written by the EChineseZ team",
+    "authoredBody": "Notes shown with a green line on the left, lesson titles and order, and the explanations of sounds and tones were written for this app by the EChineseZ team with the help of AI. They are open to review and correction.",
+    "example": "Example"
+  }
+}
